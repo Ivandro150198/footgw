@@ -5,7 +5,7 @@ FootGW - atualiza as notícias.
 Descarrega os feeds RSS das fontes, mantém só notícias de futebol, marca as da
 Guiné-Bissau e grava dados/noticias.js (que o site lê).
 
-O site chama este programa sozinho (atualizar.php), no máximo de 15 em 15 minutos.
+Corre sozinho de 15 em 15 minutos neste computador, ou de 6 em 6 horas no GitHub.
 Também pode correr à mão:  python atualizar.py
 Usa apenas a biblioteca padrão do Python (não precisa de pip).
 """
@@ -686,12 +686,10 @@ def adquirir_lock() -> bool:
             fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
         except FileExistsError:
             try:
-                texto = LOCK.read_text(encoding="utf-8").strip()
                 idade = time.time() - LOCK.stat().st_mtime
             except OSError:
                 return False
-            # "pedido" é a marca que o site deixa antes de arrancar este programa.
-            if texto != "pedido" and idade < LOCK_MAXIMO:
+            if idade < LOCK_MAXIMO:
                 return False
             try:
                 LOCK.unlink()

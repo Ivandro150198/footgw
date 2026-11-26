@@ -410,10 +410,8 @@
         if (el) el.textContent = FG.dataExtensa(Math.floor(Date.now() / 1000));
     }
 
-    // A procura das fontes corre no servidor. A página só pede que comece e, quando
-    // houver dados novos, avisa. Não recarrega sozinha, para não interromper a leitura.
+    // Quando os dados mudam, avisa. Não recarrega sozinha, para não interromper a leitura.
     let ultimoAtualizado = (window.FOOTGW && window.FOOTGW.atualizado_em) || 0;
-    let aEsperarDados = false;
 
     FG.verificarNovidades = () => {
         const script = document.createElement('script');
@@ -422,7 +420,6 @@
             const novo = (window.FOOTGW && window.FOOTGW.atualizado_em) || 0;
             if (novo > ultimoAtualizado) {
                 ultimoAtualizado = novo;
-                aEsperarDados = false;
                 const aviso = document.getElementById('novidades');
                 if (aviso) aviso.hidden = false;
                 mostrarAtualizacao();
@@ -433,45 +430,9 @@
         document.head.appendChild(script);
     };
 
-    function marcarProcura() {
-        const el = document.getElementById('atualizacao');
-        if (el) el.textContent = 'A procurar notícias…';
-    }
-
-    function acompanharProcura() {
-        if (aEsperarDados) return;
-        aEsperarDados = true;
-        marcarProcura();
-        let tentativas = 0;
-        const id = setInterval(() => {
-            tentativas += 1;
-            if (!aEsperarDados || tentativas > 15) {
-                clearInterval(id);
-                if (aEsperarDados) {
-                    aEsperarDados = false;
-                    mostrarAtualizacao();
-                }
-                return;
-            }
-            FG.verificarNovidades();
-        }, 20000);
-    }
-
-    function pedirAtualizacao() {
-        fetch('atualizar.php', { cache: 'no-store', headers: { Accept: 'application/json' } })
-            .then((resposta) => (resposta.ok ? resposta.json() : null))
-            .then((info) => {
-                if (!info) return;
-                if (info.estado === 'iniciada' || info.estado === 'a correr') acompanharProcura();
-            })
-            .catch(() => {});
-    }
-
     function ligarNovidades() {
         const botao = document.getElementById('botao-atualizar');
         if (botao) botao.addEventListener('click', () => window.location.reload());
-        pedirAtualizacao();
-        setInterval(pedirAtualizacao, 15 * 60 * 1000);
         setInterval(FG.verificarNovidades, 5 * 60 * 1000);
     }
 
