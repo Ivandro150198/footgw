@@ -391,9 +391,29 @@ RE_OG_IMAGEM = [
 ]
 
 
+def imagem_generica(url: str) -> bool:
+    """Logótipo, cabeçalho do jornal ou avatar, não a foto da notícia."""
+    texto = (url or "").lower()
+    return any(marca in texto for marca in ("cabecalho", "logo", "gravatar", "avatar", "favicon", "site-icon"))
+
+
+def imagem_destaque(corpo: str, pagina: str) -> str | None:
+    """Foto de destaque do artigo, quando o og:image é só o cabeçalho do site."""
+    for tag in re.findall(r"<img\b[^>]*>", corpo, re.I):
+        if not re.search(r"wp-post-image|single-featured-image", tag, re.I):
+            continue
+        origem = re.search(r"""src=["']([^"']+)["']""", tag, re.I)
+        if not origem:
+            continue
+        url = html.unescape(urljoin(pagina, origem.group(1).strip()))
+        if url_segura(url) and not imagem_generica(url):
+            return ampliar_imagem(url)
+    return None
+
+
 def og_imagem(url_noticia: str) -> tuple[str | None, bool]:
     """
-    Lê a imagem principal (og:image) da página da notícia.
+    Lê a foto da notícia. Prefere a imagem de destaque do artigo.
     Devolve (imagem, definitivo). Se a página não puder ser lida, definitivo é False
     e a leitura tenta-se de novo na execução seguinte.
     """
@@ -403,11 +423,16 @@ def og_imagem(url_noticia: str) -> tuple[str | None, bool]:
             corpo = resposta.read(400_000).decode("utf-8", "replace")
     except Exception:
         return None, False
+    destaque = imagem_destaque(corpo, url_noticia)
+    if destaque:
+        return destaque, True
     for rx in RE_OG_IMAGEM:
         m = rx.search(corpo)
-        if m:
-            imagem = html.unescape(urljoin(url_noticia, m.group(1).strip()))
-            return (ampliar_imagem(imagem) if url_segura(imagem) else None), True
+        if not m:
+            continue
+        imagem = html.unescape(urljoin(url_noticia, m.group(1).strip()))
+        if url_segura(imagem) and not imagem_generica(imagem):
+            return ampliar_imagem(imagem), True
     return None, True
 
 
@@ -422,7 +447,19 @@ def completar_imagens(itens: list[dict]) -> None:
     por_noticia: dict[str, str] = mapa.get("por_noticia", {})  # id -> url, "" = sem foto
     genericas: set[str] = set(mapa.get("genericas", []))
 
-    pendentes = [i for i in itens if not i.get("imagem") and i["id"] not in por_noticia]
+    def precisa_imagem(item: dict) -> bool:
+        atual = item.get("imagem") or ""
+        if atual and not imagem_generica(atual) and atual not in genericas:
+            return False
+        cache = por_noticia.get(item["id"])
+        if cache is None:
+            return True
+        if not cache:
+            return False
+        return imagem_generica(cache) or cache in genericas
+
+    pendentes = [i for i in itens if precisa_imagem(i)]
+    pendentes.sort(key=lambda i: (not i.get("gb"),))
     pendentes = pendentes[:MAX_NOVAS_IMAGENS]
 
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -442,7 +479,9 @@ def completar_imagens(itens: list[dict]) -> None:
             item["imagem"] = ampliar_imagem(item["imagem"])
             continue
         url = por_noticia.get(item["id"], "")
-        item["imagem"] = url if url and url not in genericas else None
+        if url and (imagem_generica(url) or url in genericas):
+            url = ""
+        item["imagem"] = ampliar_imagem(url) if url else None
 
     conteudo = json.dumps(
         {"por_noticia": por_noticia, "genericas": sorted(genericas)},
