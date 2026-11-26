@@ -1,5 +1,5 @@
 {
- "atualizado_em": 1795724262,
+ "atualizado_em": 1795724831,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -7,10 +7,10 @@
    "descricao": "Jornal guineense fundado em 1975. Principal fonte local da Guiné-Bissau, secção de desporto.",
    "idioma": "pt",
    "ok": true,
-   "erro": "Falha de ligação: The read operation timed out",
+   "erro": null,
    "total": 3,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -20,19 +20,19 @@
    "ok": true,
    "erro": null,
    "total": 54,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
    "site": "https://www.noticiasaominuto.com/desporto",
    "descricao": "Portal de notícias português, secção de desporto.",
    "idioma": "pt",
-   "ok": false,
-   "erro": "Falha de ligação: The read operation timed out",
-   "total": 149,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795723932
+   "ok": true,
+   "erro": null,
+   "total": 150,
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@
    "ok": true,
    "erro": null,
    "total": 2,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -52,9 +52,9 @@
    "idioma": "en",
    "ok": true,
    "erro": null,
-   "total": 75,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "total": 76,
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,8 +64,8 @@
    "ok": true,
    "erro": null,
    "total": 29,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "record": {
    "nome": "Record",
@@ -75,8 +75,8 @@
    "ok": true,
    "erro": null,
    "total": 14,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@
    "ok": true,
    "erro": null,
    "total": 17,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@
    "ok": true,
    "erro": null,
    "total": 9,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,19 +130,19 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": 1795724262
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
    "site": "https://www.fourfourtwo.com/",
    "descricao": "Revista britânica de futebol.",
    "idioma": "en",
-   "ok": false,
-   "erro": "Falha de ligação: The read operation timed out",
-   "total": 0,
-   "ultima_tentativa": 1795724262,
-   "ultimo_sucesso": null
+   "ok": true,
+   "erro": null,
+   "total": 20,
+   "ultima_tentativa": 1795724831,
+   "ultimo_sucesso": 1795724831
   }
  },
  "itens": [
@@ -198,14 +198,82 @@
    "traduzido": false
   },
   {
+   "titulo": "Celta de Vigo 1-2 Bournemouth Resumen",
+   "link": "https://www.marca.com/futbol/europa-league/2026/11/26/celta-vigo-1-2-bournemouth-resumen-video.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/6b089531a658f.jpeg",
+   "data": 1795724603,
+   "autor": "José Martín Pérez",
+   "categoria": "Europa League",
+   "id": "8cf13bbfaee81657af42cd947be21b14",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Celta de Vigo 1-2 Bournemouth Resumen",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Sonho americano salvou Amorim. O golaço que virou o Olympiacos-AC Milan",
+   "link": "https://www.noticiasaominuto.com/desporto/3090948/sonho-americano-salvou-amorim-o-golaco-que-virou-o-olympiacos-ac-milan#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O AC Milan venceu esta quinta-feira a equipa do Olympiacos, em solo helénico, por 2-4, depois de ter estado a perder por 2-0, com o golo de Christian Pulisic a ser decisivo para a remontada.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b08910367a68.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMzg3LCJjcm9wSGVpZ2h0Ijo3ODAsImNyb3BYIjozMjcsImNyb3BZIjoxODB9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjU0OSwiY3JvcEhlaWdodCI6OTc2LCJjcm9wWCI6Nzk1LCJjcm9wWSI6LTF9fQ==",
+   "data": 1795724533,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "5dafbfccb51ca5815984bcd5177db6a0",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Sonho americano salvou Amorim. O golaço que virou o Olympiacos-AC Milan",
+   "resumo_original": "O AC Milan venceu esta quinta-feira a equipa do Olympiacos, em solo helénico, por 2-4, depois de ter estado a perder por 2-0, com o golo de Christian Pulisic a ser decisivo para a remontada.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Olympiacos 2-4 Milan | Resumen",
+   "link": "https://www.marca.com/futbol/europa-league/2026/11/26/olympiacos-2-4-milan-resumen-video.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/6b089418a9d7a.jpeg",
+   "data": 1795724365,
+   "autor": "José Martín Pérez",
+   "categoria": "Europa League",
+   "id": "36afaf6b93f962fff8516d49563014f6",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Olympiacos 2-4 Milan | Resumen",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Sunderland x Jagiellonia Bialystok, Crystal Palace x Real Sociedad e muito mais: Liga Europa – ao vivo",
+   "link": "https://www.theguardian.com/football/live/2026/nov/26/sunderland-v-jagiellonia-bialystok-crystal-palace-v-real-sociedad-and-more-europa-league-live",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/9c54828c4b96dbd1d15998984df8de512d850bba/200_111_1787_1429/master/1787.jpg?width=140&quality=85&auto=format&fit=max&s=df89b311dbdc4cd589904a347a9a49a5",
+   "data": 1795724219,
+   "autor": "Will Unwin",
+   "categoria": "Europa League",
+   "id": "389af197576ce145086d19312fdb976c",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Sunderland v Jagiellonia Bialystok, Crystal Palace v Real Sociedad, and more: Europa League – live",
+   "resumo_original": "⚽️ Updates from Thursday’s 8pm GMT matches ⚽️ Live scoreboard | Read Football Daily | Email Will One man down? No problem as the Brazilian put the Cherries ahead. Sunderland: Roefs, Hume, Danso, Alderete, Mandava, Fofana, Sadiki, Rigg, Le Fee, Nilson Angulo, Tutierov. Continue reading...",
+   "traduzido": true
+  },
+  {
    "titulo": "Iberia 1999 1-0 Getafe | Resumen",
-   "link": "https://www.marca.com/futbol/europa-league/2026/11/26/iberia-1999-1-0-getafe-resumen-video.html",
+   "link": "https://www.marca.com/futbol/conference-league/2026/11/26/iberia-1999-1-0-getafe-resumen-video.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/.jpeg",
    "data": 1795724172,
    "autor": "José Martín Pérez",
-   "categoria": "Europa League",
-   "id": "866d5f81dc8c7c67904d1f23a4574d41",
+   "categoria": "Conference League",
+   "id": "caf6bb0c490cab1eff36f6d2bcfea3a9",
    "fonte_id": "marca",
    "fonte_nome": "Marca",
    "idioma": "es",
@@ -383,23 +451,6 @@
    "titulo_original": "Palhinha: «Quero pedir desculpa aos adeptos»",
    "resumo_original": "Médio destacou a \"falta de humildade\" da equipa",
    "traduzido": false
-  },
-  {
-   "titulo": "Sunderland x Jagiellonia Bialystok, Crystal Palace x Real Sociedad e muito mais: Liga Europa – ao vivo",
-   "link": "https://www.theguardian.com/football/live/2026/nov/26/sunderland-v-jagiellonia-bialystok-crystal-palace-v-real-sociedad-and-more-europa-league-live",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/cc805774c4e592afd8bd300fb58e1c67d8a88bc7/218_0_1518_1214/master/1518.jpg?width=140&quality=85&auto=format&fit=max&s=6243d3a691d261b723302b06dcb13db8",
-   "data": 1795723378,
-   "autor": "Will Unwin",
-   "categoria": "Europa League",
-   "id": "389af197576ce145086d19312fdb976c",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Sunderland v Jagiellonia Bialystok, Crystal Palace v Real Sociedad, and more: Europa League – live",
-   "resumo_original": "⚽️ Updates from Thursday’s 8pm GMT matches ⚽️ Live scoreboard | Read Football Daily | Email Will One man down? No problem as the Brazilian put the Cherries ahead. Sunderland: Roefs, Hume, Danso, Alderete, Mandava, Fofana, Sadiki, Rigg, Le Fee, Nilson Angulo, Tutierov. Continue reading...",
-   "traduzido": true
   },
   {
    "titulo": "Éric Cantona: \"Se há algo que eu lamento sobre o chute de kung fu, é que eu adoraria ter chutado ele em outro lugar\"",
@@ -1629,7 +1680,7 @@
    "titulo": "EL e ECL AO VIVO! Celtic na liderança, Sunderland e Palace empatados",
    "link": "https://www.skysports.com/football/sunderland-vs-jagiellonia-bialystok/live/577827",
    "resumo": "",
-   "imagem": "https://e2.365dm.com/26/11/1920x1080/skysports-crystal-palace-europa-league_7417409.jpg?20261126200705",
+   "imagem": "https://e2.365dm.com/26/11/1920x1080/skysports-mamadou-sarr-eddie-nketiah_7417416.jpg?20261126202200",
    "data": 1795710600,
    "autor": "",
    "categoria": "Liveblog",
@@ -1677,23 +1728,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Escándalo en Brasil: detienen a un futbolista de Vasco da Gama en el entrenamiento por presunto tráfico de drogas y armas",
-   "link": "https://www.marca.com/futbol/2026/11/26/escandalo-brasil-detienen-futbolista-vasco-da-gama-entrenamiento-presunto-trafico-drogas-armas.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/6b0858368eaf5.jpeg",
-   "data": 1795709037,
-   "autor": "EFE (Agencia)",
-   "categoria": "Fútbol",
-   "id": "3a80f666e5ef87904036e73a7a776bf6",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Escándalo en Brasil: detienen a un futbolista de Vasco da Gama en el entrenamiento por presunto tráfico de drogas y armas",
-   "resumo_original": "El futbolista ha sido arrestado por las autoridades por presuntos vínculos con tráfico de drogas, armas y lavado de dinero.",
-   "traduzido": false
-  },
-  {
    "titulo": "PL Predictions: How will your club fare this weekend?",
    "link": "https://www.skysports.com/football/news/12040/13616076/premier-league-predictions-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more",
    "resumo": "",
@@ -1711,20 +1745,20 @@
    "traduzido": false
   },
   {
-   "titulo": "FC Iberia - Getafe en directo | Última hora de Conference League en vivo hoy",
-   "link": "https://www.marca.com/futbol/conference-league/2026/11/26/01-01105-20261126-10228-1450.html",
+   "titulo": "'I'm a Leeds fan, so I always wanted to get the whole Leeds team immediately when I was younger' Rachel Daly speaks to FourFourTwo, as Panini launch WSL sticker collection",
+   "link": "https://www.fourfourtwo.com/person/player/im-a-leeds-fan-so-i-always-wanted-to-get-the-whole-leeds-team-immediately-when-i-was-younger-rachel-daly-speaks-to-fourfourtwo-as-panini-launch-wsl-sticker-collection",
    "resumo": "",
-   "imagem": null,
-   "data": 1795708621,
-   "autor": "Javier Hernández2",
-   "categoria": "Conference League",
-   "id": "e78dc10fa8d1266e3bd5dfed6b525151",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/tCzs7sSsWG4BpD9FwPGXom-1920-80.jpg",
+   "data": 1795708800,
+   "autor": "Ayisha Gulati",
+   "categoria": "Player",
+   "id": "9c4a63502d1726ce1a209a4168ff1bc4",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
    "gb": false,
-   "titulo_original": "FC Iberia - Getafe en directo | Última hora de Conference League en vivo hoy",
-   "resumo_original": "",
+   "titulo_original": "'I'm a Leeds fan, so I always wanted to get the whole Leeds team immediately when I was younger' Rachel Daly speaks to FourFourTwo, as Panini launch WSL sticker collection",
+   "resumo_original": "Panini have launched their latest WSL sticker collection at event with ex-Lioness Rachel Daly",
    "traduzido": false
   },
   {
@@ -1759,23 +1793,6 @@
    "gb": false,
    "titulo_original": "Russell: I found Verstappen comments amusing",
    "resumo_original": "George Russell says he was \"amused\" by Max Verstappen’s criticism of him after their feud reignited at the Las Vegas Grand Prix but admits it was \"avoidable\".",
-   "traduzido": false
-  },
-  {
-   "titulo": "Fran Escribá asume que no habrá refuerzos en el mercado invernal",
-   "link": "https://www.marca.com/futbol/valladolid/2026/11/26/fran-escriba-asume-habra-refuerzos-mercado-invernal.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/6b08548c73a26.jpeg",
-   "data": 1795708372,
-   "autor": "EFE (Agencia)",
-   "categoria": "Valladolid",
-   "id": "f71657d9a4419dbba20385114ce2161b",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Fran Escribá asume que no habrá refuerzos en el mercado invernal",
-   "resumo_original": "Para el técnico, el objetivo principal es que el Real Valladolid esté saneado",
    "traduzido": false
   },
   {
@@ -1830,6 +1847,23 @@
    "traduzido": false
   },
   {
+   "titulo": "Tottenham Hotspur NEED to sign under-the-radar LaLiga forward hitting his stride this season",
+   "link": "https://www.fourfourtwo.com/transfer/tottenham-hotspur-need-to-sign-under-the-radar-laliga-forward-hitting-his-stride-this-season",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/S5EJRGvS6jR37DpZkgEHng-1920-80.jpg",
+   "data": 1795707135,
+   "autor": "Joe Donnohue",
+   "categoria": "Transfer",
+   "id": "bae26557c665ce1b917ddae1de739a28",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Tottenham Hotspur NEED to sign under-the-radar LaLiga forward hitting his stride this season",
+   "resumo_original": "Spurs are getting things moving in the right direction under Roberto De Zerbi - but there's a missing piece to the puzzle",
+   "traduzido": false
+  },
+  {
    "titulo": "AVB ataca Rui Costa e Sporting: \"No campeonato das virgens ofendidas...\"",
    "link": "https://www.noticiasaominuto.com/desporto/3090730/avb-ataca-rui-costa-e-sporting-no-campeonato-das-virgens-ofendidas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "André Villas-Boas fez uso do seu espaço de opinião no editorial da revista Dragões do mês de novembro, publicada esta quinta-feira, para tecer duras críticas aos rivais Benfica e Sporting.",
@@ -1879,6 +1913,23 @@
    "titulo_original": "Champions League review: Lille monster Bayern, De Bruyne’s sad return and more United chaos",
    "resumo_original": "The French side earned their first group win over troubled German giants as Bellingham and Betis also caught the eye Bayern Munich have hit a snagging point, with injuries wracking Vincent Kompany’s squad just as the head coach returns to work following his own health scare. For Lille’s winner, to exact Bayern’s first loss of the season, Aleksandar Pavlović had an own goal for the ages, desperately chasing back to then somehow direct the ball into his own net. Bayern are 15th in the Champions League table, and with Harry Kane out until well into 2027 and 18-year-old Lennart Karl asked to lead the line, resources are stretched. Jamal Musiala, subject of club grandees Uli Hoeness and Karl…",
    "traduzido": true
+  },
+  {
+   "titulo": "‘Would hiring Pep Guardiola mean the USA would win the World Cup? No, but it would be a little bit of a buzz’ American legend speaks to FFT about reports linking former Manchester City and Barcelona manager with the vacant national team job",
+   "link": "https://www.fourfourtwo.com/person/coaches-managers/would-hiring-pep-guardiola-mean-the-usa-would-win-the-world-cup-no-but-it-would-be-a-little-bit-of-a-buzz-american-legend-speaks-to-fft-about-reports-linking-former-manchester-city-and-barcelona-manager-with-the-vacant-national-team-job",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/4NgSLpR7Yn2aTmbxGUFEjJ-1920-80.jpg",
+   "data": 1795705200,
+   "autor": "Chris Flanagan",
+   "categoria": "Coaches & Managers",
+   "id": "3f7747b0d501589ea837539d50ecdb54",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "‘Would hiring Pep Guardiola mean the USA would win the World Cup? No, but it would be a little bit of a buzz’ American legend speaks to FFT about reports linking former Manchester City and Barcelona manager with the vacant national team job",
+   "resumo_original": "A former US international has warned that even the globe's best manager wouldn't suddenly transform the Stars and Stripes into world beaters",
+   "traduzido": false
   },
   {
    "titulo": "Lammens, o guarda-redes do Man Utd sob um escrutínio como nunca",
@@ -2034,6 +2085,23 @@
    "traduzido": true
   },
   {
+   "titulo": "Alessio Russo exclusive: Staying calm is key to success as striker",
+   "link": "https://www.fourfourtwo.com/person/player/alessio-russo-exclusive-staying-calm-is-key-to-success-as-striker",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/efFHPCSvPW6mqhSpfXZNsA-1920-80.jpg",
+   "data": 1795700178,
+   "autor": "Ayisha Gulati",
+   "categoria": "Player",
+   "id": "7541e8ddbf7ffc1dd8206949cab74073",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Alessio Russo exclusive: Staying calm is key to success as striker",
+   "resumo_original": "England and Arsenal striker Alessia Russo speaks about football memories and handling pressure in front of goal as she partners with Lucozade",
+   "traduzido": false
+  },
+  {
    "titulo": "Nem entrou no banco de 12: o que vem a seguir para Garnacho?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cr3wgd5exl0do?at_medium=RSS&at_campaign=rss",
    "resumo": "A passagem breve de Alejandro Garnacho pelo Aston Villa já parece terminada. O que vem a seguir para o jogador de 22 anos?",
@@ -2100,6 +2168,23 @@
    "titulo_original": "Manchester United held in Lisbon: is Mauricio Pochettino just unlucky? | Football Weekly",
    "resumo_original": "Max Rushden is joined by Barry Glendenning, Nedum Onuoha and Mark Langdon to mop up all the Champions League midweek action Continue reading...",
    "traduzido": true
+  },
+  {
+   "titulo": "Florian Wirtz is back to his best for the first time in a Liverpool shirt - and here's the proof",
+   "link": "https://www.fourfourtwo.com/person/player/florian-wirtz-is-back-to-his-best-for-the-first-time-in-a-liverpool-shirt-and-heres-the-proof",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/HybQNNVjtXexJmk7azc8XG-1920-80.jpg",
+   "data": 1795696086,
+   "autor": "Joe Donnohue",
+   "categoria": "Player",
+   "id": "70abf5b55754aa9ea3a1bba13ac35110",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Florian Wirtz is back to his best for the first time in a Liverpool shirt - and here's the proof",
+   "resumo_original": "Liverpool are beginning to see the very best of Florian Wirtz if recent form is anything to go by",
+   "traduzido": false
   },
   {
    "titulo": "Wrong calls and bad results: Are refs making Man Utd's problems worse?",
@@ -2255,6 +2340,40 @@
    "traduzido": false
   },
   {
+   "titulo": "“I wondered if there might be a problem”: Schwarzer on Venables at Boro",
+   "link": "https://www.fourfourtwo.com/person/player/when-he-arrived-at-middlesbrough-i-wondered-if-there-might-be-a-problem-mark-schwarzer-reveals-terry-venables-worries-and-how-the-manager-saved-boro-from-relegation",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/a9iL7Dz7Xs98H86mJp8NpX-1920-80.jpg",
+   "data": 1795691559,
+   "autor": "Steven Chicken",
+   "categoria": "Player",
+   "id": "5868831d2344dd67de2074ce0f153d0b",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "“I wondered if there might be a problem”: Schwarzer on Venables at Boro",
+   "resumo_original": "Terry Venables arrived at Middlesbrough in 2000 to work alongside manager Bryan Robson in an unconventional setup",
+   "traduzido": false
+  },
+  {
+   "titulo": "Manchester United in talks for 'the next Riccardo Calafiori' to be Mauricio Pochettino's first signing: report",
+   "link": "https://www.fourfourtwo.com/transfer/manchester-united-in-talks-for-the-next-riccardo-calafiori-to-be-mauricio-pochettinos-first-signing-report",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/zkcoBegFUN8ABdX655CtsC-1920-80.jpg",
+   "data": 1795691483,
+   "autor": "Mark White",
+   "categoria": "Transfer",
+   "id": "3e6eb532b0502f4e915be045be6cb27d",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Manchester United in talks for 'the next Riccardo Calafiori' to be Mauricio Pochettino's first signing: report",
+   "resumo_original": "New Manchester United manager Mauricio Pochettino may well be about to address the dreaded left-back problem that has hampered the club for years",
+   "traduzido": false
+  },
+  {
    "titulo": "\"Estamos no limite\": como a liga sueca caiu do topo do futebol feminino",
    "link": "https://www.theguardian.com/football/2026/nov/26/damallsvenskan-swedish-league-decline-fans-attendances-media-coverage-finances",
    "resumo": "",
@@ -2323,6 +2442,23 @@
    "traduzido": false
   },
   {
+   "titulo": "Arsenal defender linked with exit following talks, as minutes dry up: report",
+   "link": "https://www.fourfourtwo.com/transfer/arsenal-defender-linked-with-exit-following-talks-as-minutes-dry-up-report",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/iXR3f88rFuLFtVKmjBpiZc-1920-80.jpg",
+   "data": 1795688469,
+   "autor": "Mark White",
+   "categoria": "Transfer",
+   "id": "f3cbc0eab338f5a89ca0229a4f438ce7",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Arsenal defender linked with exit following talks, as minutes dry up: report",
+   "resumo_original": "Arsenal have a plethora of options in defence, with one out-of-favour star linked with a departure",
+   "traduzido": false
+  },
+  {
    "titulo": "Neville, Carragher e o inevitável ciclo vicioso de feedback dos podcasts | Jonathan Liew",
    "link": "https://www.theguardian.com/football/2026/nov/26/gary-neville-jamie-carragher-podcast-manchester-united-michael-carrick",
    "resumo": "",
@@ -2357,6 +2493,23 @@
    "traduzido": false
   },
   {
+   "titulo": "Are Manchester City living through their David Moyes era?",
+   "link": "https://www.fourfourtwo.com/team/are-manchester-city-living-through-their-david-moyes-era",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/JuLAmqvmZmBKvVN8dGH7t9-1920-80.jpg",
+   "data": 1795686961,
+   "autor": "Joe Donnohue",
+   "categoria": "Team",
+   "id": "638c98ba5d39e480563e2cf80a0538ea",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Are Manchester City living through their David Moyes era?",
+   "resumo_original": "It might get worse before it gets better for Manchester City fans",
+   "traduzido": false
+  },
+  {
    "titulo": "Nem a marcar Gyokeres convence: \"É avançado para o Nottingham Forest\"",
    "link": "https://www.noticiasaominuto.com/desporto/3090527/nem-a-marcar-gyokeres-convence-e-avancado-para-o-nottingham-forest#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "Quase ano e meio depois de ter sido adquirido ao Sporting, a troco de uma verba na ordem dos 65 milhões de euros (que pode vir a superar a barreira dos 76 milhões de euros, mediante o cumprimento de objetivos), Viktor Gyokeres continua longe de ser uma figura unânime, junto da 'feroz' imprensa desportiva britânica.",
@@ -2371,6 +2524,40 @@
    "gb": false,
    "titulo_original": "Nem a marcar Gyokeres convence: \"É avançado para o Nottingham Forest\"",
    "resumo_original": "Quase ano e meio depois de ter sido adquirido ao Sporting, a troco de uma verba na ordem dos 65 milhões de euros (que pode vir a superar a barreira dos 76 milhões de euros, mediante o cumprimento de objetivos), Viktor Gyokeres continua longe de ser uma figura unânime, junto da 'feroz' imprensa desportiva britânica.",
+   "traduzido": false
+  },
+  {
+   "titulo": "The Big Liverpool Crossword",
+   "link": "https://www.fourfourtwo.com/quiz/the-big-liverpool-crossword",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/szk6jP9XaWKqMRcfeJ9QfU-1920-80.jpg",
+   "data": 1795684761,
+   "autor": "Chris Nee",
+   "categoria": "Quiz",
+   "id": "316677ec80bc40d894b83249931f8d15",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "The Big Liverpool Crossword",
+   "resumo_original": "Can you solve this Liverpool puzzle?",
+   "traduzido": false
+  },
+  {
+   "titulo": "Quickfire Quiz 254: Can you answer 10 questions in 90 seconds?",
+   "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-254",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/3A9yLg9X5pmzgtsJMuUpmX-1920-80.png",
+   "data": 1795684756,
+   "autor": "Chris Nee",
+   "categoria": "Quiz",
+   "id": "bf63e799917634f8a52757b266beb693",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Quickfire Quiz 254: Can you answer 10 questions in 90 seconds?",
+   "resumo_original": "Tackle these 10 football trivia questions about Rivaldo, club links, Slaven Bilic and more!",
    "traduzido": false
   },
   {
@@ -2440,6 +2627,23 @@
    "titulo_original": "Pochettino claims officials ‘punished’ Manchester United in chaotic Sporting draw",
    "resumo_original": "Head coach questions ‘difficult to understand’ decisions Zirkzee joins Pochettino in offering support to Lammens Mauricio Pochettino claimed Manchester United were punished unfairly after again appearing to suffer from faulty officiating in Wednesday night’s 2-2 draw at Sporting . The key decision from Szymon Marciniak came when Amad Diallo’s first-half strike was ruled out due to the referee adjudging Youri Tielemans to have fouled Gonçalo Inácio just before the finish. Tielemans was booked and so when he received a second yellow card in second-half added time, he was sent off for United’s fifth red card in their last nine games. This followed Leny Yoro’s red card in Sunday’s 4-0 loss at…",
    "traduzido": true
+  },
+  {
+   "titulo": "Never miss a Premier League match: Get 75% Off Proton VPN this Black Friday",
+   "link": "https://www.fourfourtwo.com/competition/never-miss-a-premier-league-match-get-75-percent-off-proton-vpn-this-black-friday",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/5LrXMNLoTPuDWcttfLUgqJ-1920-80.png",
+   "data": 1795683600,
+   "autor": "Jacob Jones",
+   "categoria": "Competition",
+   "id": "0b6506407f5b155fed3c37ae8ed1b319",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Never miss a Premier League match: Get 75% Off Proton VPN this Black Friday",
+   "resumo_original": "Get this amazing Black Friday VPN deal from Proton VPN and secure your streaming for the Premier League season.",
+   "traduzido": false
   },
   {
    "titulo": "Palmeiras e Estudiantes na 'rota' 26 da Taça Libertadores",
@@ -2745,6 +2949,23 @@
    "gb": false,
    "titulo_original": "\"Roubado\", \"vergonha\"... Arbitragem do Sporting-United desata a polémica",
    "resumo_original": "Sporting e Manchester United rubricaram, esta quarta-feira, um empate a duas bolas, no Estádio José Alvalade, num encontro 'impróprio para cardíacos', a contar para a quinta jornada da fase de liga da Liga dos Campeões, que ficou marcado por uma atuação polémica por parte da equipa de arbitragem liderada por Szymon Marciniak.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Watford have appointed another new manager - not even Pep Guardiola would be a success at Vicarage Road",
+   "link": "https://www.fourfourtwo.com/team/watford-have-appointed-another-new-manager-not-even-pep-guardiola-would-be-a-success-at-vicarage-road",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/xaq7Q9r4D8Mkegagh3HbYE-1920-80.jpg",
+   "data": 1795676400,
+   "autor": "Bradley Hayden",
+   "categoria": "Team",
+   "id": "f518151ab49a25649ed7246bfa896bc5",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Watford have appointed another new manager - not even Pep Guardiola would be a success at Vicarage Road",
+   "resumo_original": "The more things change, the more they stay the same - Watford is an unmanageable club",
    "traduzido": false
   },
   {
@@ -3870,6 +4091,57 @@
    "traduzido": true
   },
   {
+   "titulo": "Watch Sporting CP vs Manchester United: FREE Streams",
+   "link": "https://www.fourfourtwo.com/competition/watch-sporting-cp-vs-manchester-united-champions-league-2026-27-free",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/5vuVyLZwcYktF2uDULeKYR-1920-80.png",
+   "data": 1795626000,
+   "autor": "James Roberts",
+   "categoria": "Competition",
+   "id": "5f1807a7e54a2588041a46e5a66ccd34",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Watch Sporting CP vs Manchester United: FREE Streams",
+   "resumo_original": "Here's how to watch Sporting CP vs Manchester United for free from anywhere, in Mauricio Pochettino's first Champions League game with the Red Devils.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Watch Club Brugge vs Liverpool for FREE: Live Streams",
+   "link": "https://www.fourfourtwo.com/competition/watch-club-brugge-vs-liverpool-champions-league-clash-2026-27-free",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/F7VXQ9zhZPGfuVz4rSCpE7-1920-80.png",
+   "data": 1795626000,
+   "autor": "James Roberts",
+   "categoria": "Competition",
+   "id": "006e7ad38bac83adba5d60a87d02d69b",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Watch Club Brugge vs Liverpool for FREE: Live Streams",
+   "resumo_original": "Here's how to watch Club Brugge vs Liverpool for free from anywhere as the Reds travel to Belgium in the Champions League 2026/27 league phase.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Why Newcastle United owners PIF putting 25 per cent of the club up for sale is good news for fans",
+   "link": "https://www.fourfourtwo.com/team/why-newcastle-united-owners-pif-putting-25-per-cent-of-the-club-up-for-sale-is-good-news-for-fans",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/LLRA44WPQ96AzwMffnXSme-1920-80.jpg",
+   "data": 1795625467,
+   "autor": "Joe Donnohue",
+   "categoria": "Team",
+   "id": "ecb22c8d975e98e41172406ebf6437a0",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Why Newcastle United owners PIF putting 25 per cent of the club up for sale is good news for fans",
+   "resumo_original": "Newcastle United's owners PIF are seeking fresh investment to help the club achieve its infrastructure goals",
+   "traduzido": false
+  },
+  {
    "titulo": "'O melhor médio do mundo': onde fica Bellingham no ranking?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o?at_medium=RSS&at_campaign=rss",
    "resumo": "José Mourinho chamou a Jude Bellingham 'o melhor médio do mundo'. Em que posição o colocaria?",
@@ -3918,6 +4190,23 @@
    "gb": false,
    "titulo_original": "Magia pura. O golo de Grombahi frente ao United que vai correr mundo",
    "resumo_original": "A Academia Cristiano Ronaldo teve um momento de magia neste início de tarde de quarta-feira, no encontro entre o Sporting e o Manchester United, a contar para a quinta jornada da fase de liga única da UEFA Youth League.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Scotcast: Is hosting the World Cup a game-changer?",
+   "link": "https://www.bbc.co.uk/sounds/play/m0034nqc?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppvv88.jpg",
+   "data": 1795622400,
+   "autor": "",
+   "categoria": "",
+   "id": "2b7581d01fd6e00af6cb3b0c197dd8be",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Scotcast: Is hosting the World Cup a game-changer?",
+   "resumo_original": "The 2035 women's tournament will be co-hosted by UK nations.",
    "traduzido": false
   },
   {
@@ -3987,6 +4276,23 @@
    "titulo_original": "Football Daily | Manchester City get that empty feeling as they fail to win again",
    "resumo_original": "Sign up now! Sign up now! Sign up now? Sign up now! Early in the second half of Tuesday night’s National League South match between Torquay United and Chesham, play was briefly suspended due to an ear-splitting din emitted over the Plainmoor public address system. “The game has stopped because the Torquay Tannoy system is making a loud noise that won’t stop,” posted Chesham on their Social Media Disgrace account. “I’m not kidding.” A sort of aural cross between an ocean liner’s foghorn and a party conference speech delivered by a senior member of the Reform party, it eventually stopped and play resumed with Torquay running out 2-1 winners. In this constantly changing world of global…",
    "traduzido": true
+  },
+  {
+   "titulo": "Aston Villa manager Unai Emery drops 'humiliating' update on Alejandro Garnacho",
+   "link": "https://www.fourfourtwo.com/person/player/aston-villa-manager-unai-emery-drops-humiliating-update-on-alejandro-garnacho",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/qYwrjRSovRtYTzMamvGko7-1920-80.jpg",
+   "data": 1795618800,
+   "autor": "Mark White",
+   "categoria": "Player",
+   "id": "138f3116c2608ebae2acb3ce36b5b4ed",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Aston Villa manager Unai Emery drops 'humiliating' update on Alejandro Garnacho",
+   "resumo_original": "Aston Villa signed Alejandro Garnacho over the summer on loan - but the Argentine winger clearly isn't trusted by Unai Emery",
+   "traduzido": false
   },
   {
    "titulo": "More than the Score",
@@ -4125,6 +4431,23 @@
    "traduzido": false
   },
   {
+   "titulo": "Extraordinary Liverpool transfer emerges, with Bayern Munich 'increasingly likely' to make controversial move: report",
+   "link": "https://www.fourfourtwo.com/transfer/extraordinary-liverpool-transfer-emerges-with-bayern-munich-increasingly-likely-to-make-controversial-move-report",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/8GVUnHJ53m3gnUDneSqk3E-1920-80.jpg",
+   "data": 1795615200,
+   "autor": "Mark White",
+   "categoria": "Transfer",
+   "id": "9e7894019d08bcd3e40f71d1611c90dd",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Extraordinary Liverpool transfer emerges, with Bayern Munich 'increasingly likely' to make controversial move: report",
+   "resumo_original": "Andoni Iraola's Liverpool revolution continues, as another big-name transfer shapes up",
+   "traduzido": false
+  },
+  {
    "titulo": "Youth League. Benfica vence na Croácia e fica mais perto do apuramento",
    "link": "https://www.noticiasaominuto.com/desporto/3090025/youth-league-benfica-vence-na-croacia-e-fica-mais-perto-do-apuramento#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "A equipa de sub-19 do Benfica visitou e derrotou, esta quarta-feira, o Dínamo Zagreb (3-2), em jogo da 1.ª mão da 3.ª eliminatória do caminho dos campeões da UEFA Youth League. As águias foram, assim, até ao Estádio Ivan Laljak-Ivic, deixar encaminhado o apuramento para os 16avos de final da competição.",
@@ -4207,6 +4530,23 @@
    "gb": false,
    "titulo_original": "Benfica parte para a República Checa com três baixas de peso",
    "resumo_original": "O plantel principal do Benfica seguiu, ao início da tarde desta quarta-feira, viagem rumo à República Checa, onde irá medir forças com o Viktoria Plzen, no tão aguardado encontro a contar para a quinta jornada da fase de liga da Liga Europa, no qual terá pela frente o Viktoria Plzen, na Dossan Arena.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Bombshell Manchester City report emerges, with Enzo Maresca fighting for job ALREADY",
+   "link": "https://www.fourfourtwo.com/transfer/bombshell-manchester-city-report-emerges-with-enzo-maresca-fighting-for-job-already",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/PVYheW4QJXD8VFSfCv9KmV-1920-80.jpg",
+   "data": 1795611600,
+   "autor": "Mark White",
+   "categoria": "Transfer",
+   "id": "22cf3f438e8766ffb2bb082a08f19989",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Bombshell Manchester City report emerges, with Enzo Maresca fighting for job ALREADY",
+   "resumo_original": "Manchester City started brightly under Enzo Maresca, but after terrible form of late, the club are considering the Italian's future",
    "traduzido": false
   },
   {
@@ -4361,6 +4701,23 @@
    "titulo_original": "Watford appoint Iordanescu as head coach",
    "resumo_original": "Watford appoint former Romania boss Edward Iordanescu as their new head coach after sacking Alessio Dionisi.",
    "traduzido": true
+  },
+  {
+   "titulo": "Tottenham star's agent publicly pushes for January exit to Saudi Arabia",
+   "link": "https://www.fourfourtwo.com/transfer/tottenham-stars-agent-publicly-pushes-for-january-exit-to-saudi-arabia",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/Kz2HaXWhLszUGB5fSv29wf-1920-80.jpg",
+   "data": 1795605086,
+   "autor": "Mark White",
+   "categoria": "Transfer",
+   "id": "ffe13c00e3582c8a191d01a16d52cc04",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Tottenham star's agent publicly pushes for January exit to Saudi Arabia",
+   "resumo_original": "Tottenham Hotspur may not do much January business - but one exit looks particularly likely to happen",
+   "traduzido": false
   },
   {
    "titulo": "Bayern Munique esclarece caso Musiala e revela quando tudo começou",
@@ -6026,23 +6383,6 @@
    "gb": false,
    "titulo_original": "Benfica. Nycole Raysla sofreu corte na face \"sem lesões associadas\"",
    "resumo_original": "A futebolista do Benfica Nycole Raysla sofreu um corte na face \"sem outras lesões associadas\" na sequência de um choque com uma jogadora do Sporting de Braga, informou na segunda-feira o clube lisboeta.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Marco Silva replica fórmula norueguesa para não deixar cair Schjelderup",
-   "link": "https://www.noticiasaominuto.com/desporto/3088621/marco-silva-replica-formula-norueguesa-para-nao-deixar-cair-schjelderup#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Marco Silva não desiste de tentar conciliar Andreas Schjelderup e Gianluca Prestianni no mesmo onze do Benfica. O treinador das águias aproveitou o recente desafio da Taça de Portugal, frente ao Torreense (3-1), no último domingo, para apostar no extremo norueguês no flanco direito, uma posição que permite deixar Prestianni encostado à esquerda, onde o argentino tem rendido mais nesta temporada.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0424802e861.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MzU0LCJjcm9wWSI6MTUwfX0=",
-   "data": 1795500000,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "2f073d6b6c0462b282e4ca906ee8a5e0",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Marco Silva replica fórmula norueguesa para não deixar cair Schjelderup",
-   "resumo_original": "Marco Silva não desiste de tentar conciliar Andreas Schjelderup e Gianluca Prestianni no mesmo onze do Benfica. O treinador das águias aproveitou o recente desafio da Taça de Portugal, frente ao Torreense (3-1), no último domingo, para apostar no extremo norueguês no flanco direito, uma posição que permite deixar Prestianni encostado à esquerda, onde o argentino tem rendido mais nesta temporada.",
    "traduzido": false
   },
   {
