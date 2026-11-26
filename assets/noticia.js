@@ -50,101 +50,97 @@
     let escala = Math.min(ESCALA_MAX, Math.max(ESCALA_MIN, Number(FG.armazenamento.ler('footgw-escala', 1)) || 1));
     const aplicarEscala = () => document.documentElement.style.setProperty('--escala-texto', String(escala));
 
-    function anterior(outra) {
+    function outraNoticia(outra, rotulo) {
         return `
-        <a class="nav-artigo" href="noticia.html?id=${encodeURIComponent(outra.id)}">
-            <small>← Mais recente</small>
+        <a class="leitura-outra" href="noticia.html?id=${encodeURIComponent(outra.id)}">
+            <small>${rotulo}</small>
             <span>${FG.esc(outra.titulo)}</span>
         </a>`;
     }
 
-    function seguinte(outra) {
-        return `
-        <a class="nav-artigo proxima" href="noticia.html?id=${encodeURIComponent(outra.id)}">
-            <small>Mais antiga →</small>
-            <span>${FG.esc(outra.titulo)}</span>
-        </a>`;
-    }
+    const idioma = item.idioma === 'pt' ? 'Português' : 'Inglês';
+    const foto = item.imagem ? `
+        <figure class="leitura-foto">
+            <div class="midia">${FG.media(item)}</div>
+            <figcaption>Imagem publicada por ${FG.esc(item.fonte_nome)}</figcaption>
+        </figure>` : '';
 
     main.innerHTML = `
-    <nav class="migalhas" aria-label="Caminho">
-        <a href="index.html">Início</a><span aria-hidden="true">/</span><a href="${ancora}">${seccao}</a>
-    </nav>
-
-    <header class="artigo-cabecalho">
-        <p class="kicker"><span class="kicker-fonte">${FG.esc(item.fonte_nome)}</span>${FG.etiquetas(item)}</p>
-        <h1 class="artigo-titulo">${FG.esc(item.titulo)}</h1>
-        <p class="nota-agregador">Resumo de ${FG.esc(item.fonte_nome)}. O FootGW reúne o excerto do feed e a ligação para o original.${item.traduzido ? ' A tradução automática pode conter erros.' : ''} <a href="aviso.html">Quem publica</a></p>
-        ${item.resumo ? `<p class="artigo-dek">${FG.esc(item.resumo)}</p>` : ''}
-        <p class="linha-meta artigo-meta">
-            <strong>${FG.esc(item.fonte_nome)}</strong>
-            <time datetime="${FG.isoData(item.data)}">${FG.esc(FG.dataCompleta(item.data))}</time>
-            ${item.autor ? `<span>${FG.esc(item.autor)}</span>` : ''}
-            ${item.categoria ? `<span>${FG.esc(item.categoria)}</span>` : ''}
-        </p>
-    </header>
-
-    ${item.imagem || item.gb ? `
-    <figure class="artigo-imagem">
-        <div class="midia lider-midia">${FG.media(item)}</div>
-    </figure>` : ''}
-
-    <div class="layout-artigo">
-        <article class="corpo-artigo">
-            <div class="ferramentas-leitura">
-                <div class="grupo-botoes" role="group" aria-label="Tamanho do texto">
-                    <button class="botao-fantasma" type="button" data-escala="-0.1" aria-label="Diminuir texto">A−</button>
-                    <button class="botao-fantasma" type="button" data-escala="0.1" aria-label="Aumentar texto">A+</button>
-                </div>
-                <div class="grupo-botoes">
+    <article class="leitura">
+        <header class="leitura-cabeca">
+            <nav class="migalhas" aria-label="Caminho">
+                <a href="index.html">Início</a><span aria-hidden="true">/</span><a href="${ancora}">${seccao}</a>
+            </nav>
+            <div class="leitura-marca" aria-hidden="true"></div>
+            <p class="kicker"><span class="kicker-fonte">${FG.esc(item.fonte_nome)}</span>${FG.etiquetas(item)}</p>
+            <h1 class="leitura-titulo">${FG.esc(item.titulo)}</h1>
+            ${item.resumo ? `<p class="leitura-lead">${FG.esc(item.resumo)}</p>` : ''}
+            <div class="leitura-barra">
+                <p class="leitura-assinatura">
+                    <strong>${FG.esc(item.fonte_nome)}</strong>
+                    <time datetime="${FG.isoData(item.data)}">${FG.esc(FG.dataCompleta(item.data))}</time>
+                    ${item.autor ? `<span>${FG.esc(item.autor)}</span>` : ''}
+                    ${item.categoria ? `<span>${FG.esc(item.categoria)}</span>` : ''}
+                </p>
+                <div class="leitura-acoes">
+                    <div class="grupo-botoes" role="group" aria-label="Tamanho do texto">
+                        <button class="botao-fantasma" type="button" data-escala="-0.1" aria-label="Diminuir texto">A−</button>
+                        <button class="botao-fantasma" type="button" data-escala="0.1" aria-label="Aumentar texto">A+</button>
+                    </div>
                     <button class="botao-fantasma${guardada ? ' ativo' : ''}" type="button" data-acao="guardar" data-id="${FG.esc(item.id)}" aria-pressed="${guardada}">${FG.icone('coracao', 'ico-coracao')}<span>${guardada ? 'Guardada' : 'Guardar'}</span></button>
                     <button class="botao-fantasma" type="button" data-acao="partilhar" data-id="${FG.esc(item.id)}">${FG.icone('partilhar')}<span>Partilhar</span></button>
-                    <button class="botao-fantasma" type="button" data-acao="copiar" data-id="${FG.esc(item.id)}">${FG.icone('copiar')}<span>Copiar ligação</span></button>
+                    <button class="botao-fantasma" type="button" data-acao="copiar" data-id="${FG.esc(item.id)}">${FG.icone('copiar')}<span>Copiar</span></button>
                 </div>
             </div>
+        </header>
 
-            <p class="lead-artigo">${item.resumo ? FG.esc(item.resumo) : 'Esta fonte não disponibiliza resumo para esta notícia.'}</p>
+        <div class="leitura-miolo">
+            <div class="leitura-coluna">
+                ${foto}
 
-            ${mostrarOriginal ? `
-            <div class="original-bloco">
-                <p><strong>Traduzido do inglês.</strong> Texto original:</p>
-                <p>${FG.esc(item.titulo_original)}</p>
-                ${item.resumo_original ? `<p>${FG.esc(item.resumo_original)}</p>` : ''}
-            </div>` : ''}
+                ${mostrarOriginal ? `
+                <div class="original-bloco">
+                    <p class="original-rotulo">Texto original, em inglês</p>
+                    <p class="original-titulo">${FG.esc(item.titulo_original)}</p>
+                    ${item.resumo_original ? `<p>${FG.esc(item.resumo_original)}</p>` : ''}
+                </div>` : ''}
 
-            <div class="cta-fonte">
-                <h2>Ler a notícia completa</h2>
-                <p>O texto integral pertence a ${FG.esc(item.fonte_nome)}. Aqui mostramos apenas o resumo publicado no feed da fonte.</p>
-                <a class="botao primario" href="${FG.linkSeguro(item.link)}" target="_blank" rel="noopener noreferrer nofollow">Ler em ${FG.esc(item.fonte_nome)} ${FG.icone('externo')}</a>
+                <div class="leitura-continuar">
+                    <p class="leitura-rotulo">Notícia completa</p>
+                    <h2>Continuar em ${FG.esc(item.fonte_nome)}</h2>
+                    <p>${item.resumo ? 'O texto acima é o resumo do feed.' : 'Esta fonte não enviou resumo.'} O artigo integral pertence a ${FG.esc(item.fonte_nome)}.${item.traduzido ? ' A tradução automática pode conter erros.' : ''} <a href="aviso.html">Quem publica</a></p>
+                    <a class="botao primario" href="${FG.linkSeguro(item.link)}" target="_blank" rel="noopener noreferrer nofollow">Ler em ${FG.esc(item.fonte_nome)} ${FG.icone('externo')}</a>
+                </div>
+
+                ${(maisRecente || maisAntiga) ? `
+                <nav class="leitura-seguir" aria-label="Outras notícias da mesma secção">
+                    ${maisRecente ? outraNoticia(maisRecente, 'Mais recente') : ''}
+                    ${maisAntiga ? outraNoticia(maisAntiga, 'Mais antiga') : ''}
+                </nav>` : ''}
             </div>
 
-            <nav class="navegacao-artigo" aria-label="Outras notícias da mesma secção">
-                ${maisRecente ? anterior(maisRecente) : '<span></span>'}
-                ${maisAntiga ? seguinte(maisAntiga) : '<span></span>'}
-            </nav>
-        </article>
-
-        <aside class="lateral-artigo" aria-label="Sobre a fonte">
-            <h2>A fonte</h2>
-            <p class="fonte-nome">${FG.esc(item.fonte_nome)}</p>
-            <p>${FG.esc(fonte.descricao || '')}</p>
-            ${fonte.site ? `<a class="link-externo" href="${FG.linkSeguro(fonte.site)}" target="_blank" rel="noopener noreferrer">Visitar o site ${FG.icone('externo')}</a>` : ''}
-            <dl class="dados-lateral">
-                <div><dt>Publicada</dt><dd>${FG.esc(FG.dataCompleta(item.data))}</dd></div>
-                <div><dt>Idioma original</dt><dd>${item.idioma === 'pt' ? 'Português' : 'Inglês'}</dd></div>
-                <div><dt>Secção</dt><dd>${seccao}</dd></div>
-            </dl>
-        </aside>
-    </div>
-
-    ${relacionadas.length ? `
-    <section class="secao-relacionadas" aria-labelledby="relacionadas">
-        <div class="cabecalho-secao">
-            <h2 id="relacionadas">${item.gb ? 'Mais da Guiné-Bissau' : 'Mais futebol internacional'}</h2>
-            <a class="botao" href="index.html${ancora}">Ver todas</a>
+            <aside class="leitura-lado" aria-label="Sobre a fonte">
+                <p class="leitura-rotulo">A fonte</p>
+                <p class="fonte-nome">${FG.esc(item.fonte_nome)}</p>
+                ${fonte.descricao ? `<p>${FG.esc(fonte.descricao)}</p>` : ''}
+                <dl class="dados-lateral">
+                    <div><dt>Publicada</dt><dd>${FG.esc(FG.dataCompleta(item.data))}</dd></div>
+                    <div><dt>Idioma</dt><dd>${idioma}</dd></div>
+                    <div><dt>Secção</dt><dd>${seccao}</dd></div>
+                </dl>
+                ${fonte.site ? `<a class="leitura-site" href="${FG.linkSeguro(fonte.site)}" target="_blank" rel="noopener noreferrer">Visitar o site ${FG.icone('externo')}</a>` : ''}
+            </aside>
         </div>
-        <div class="grelha">${relacionadas.map((i) => FG.cartao(i)).join('')}</div>
-    </section>` : ''}`;
+
+        ${relacionadas.length ? `
+        <section class="leitura-mais" aria-labelledby="relacionadas">
+            <div class="cabecalho-secao">
+                <h2 id="relacionadas">${item.gb ? 'Mais da Guiné-Bissau' : 'Mais nesta secção'}</h2>
+                <a class="botao" href="${ancora}">Ver todas</a>
+            </div>
+            <div class="grelha">${relacionadas.map((i) => FG.cartao(i)).join('')}</div>
+        </section>` : ''}
+    </article>`;
 
     // ---------- botões de tamanho do texto ----------
     aplicarEscala();

@@ -307,7 +307,7 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; }
         inset 0 0 0 1px rgba(255, 255, 255, .05);
 }
 .lider { position: relative; min-height: min(86vh, 760px); animation: surgir 420ms var(--ease); }
-.lider-midia {
+.capa .lider-midia {
     position: absolute; inset: 0; display: block; margin: 0; aspect-ratio: auto; height: 100%;
     box-shadow: inset 0 -40px 36px rgba(4, 21, 14, .2);
 }
@@ -625,74 +625,142 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; }
     .dialogo-corpo { max-height: 90dvh; }
 }
 
-/* ---------- artigo ---------- */
+/* ---------- página de leitura ---------- */
+.leitura { width: 100%; }
 .migalhas {
     display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
-    font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-2);
-    padding-block: 18px 0;
+    font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-2);
+    padding-top: 6px;
 }
 .migalhas a { text-decoration: none; }
-.migalhas a:hover { color: var(--tinta); text-decoration: underline; text-underline-offset: 3px; }
+.migalhas a:hover { color: var(--tinta); }
 
-.artigo-cabecalho { max-width: none; margin-inline: 0; padding-top: 14px; }
-.artigo-titulo { font-size: clamp(2.3rem, 1.3rem + 3.2vw, 4.2rem); line-height: .95; margin-top: 12px; font-weight: 800; letter-spacing: .01em; text-transform: uppercase; }
-.artigo-dek { font-family: var(--sans); font-weight: 500; font-size: clamp(1.08rem, 1rem + .35vw, 1.28rem); color: var(--tinta-2); margin-top: 16px; line-height: 1.5; }
-.artigo-meta { margin-top: 20px; padding-block: 12px; border-block: 1px solid var(--regra); }
-
-.artigo-imagem { margin: 26px 0 0; max-width: none; }
-.artigo-imagem .midia { aspect-ratio: 16 / 9; }
-.artigo-imagem figcaption { font-size: .78rem; color: var(--tinta-2); margin-top: 8px; }
-
-.layout-artigo { display: grid; gap: 40px; margin-top: 30px; max-width: none; margin-inline: 0; }
-@media (min-width: 980px) {
-    .layout-artigo { grid-template-columns: minmax(0, 1fr) 280px; }
+.leitura-marca {
+    width: 76px; height: 4px; margin: 16px 0 14px;
+    background: linear-gradient(90deg, var(--vermelho) 0 33%, var(--amarelo) 33% 66%, var(--verde) 66%);
 }
-
-.ferramentas-leitura {
-    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
-    padding-bottom: 14px; margin-bottom: 22px; border-bottom: 1px solid var(--regra);
+.leitura-cabeca { width: 100%; }
+.leitura-titulo {
+    margin-top: 10px;
+    font-size: clamp(2.05rem, 1.15rem + 2.5vw, 3.35rem);
+    line-height: .96; font-weight: 800; letter-spacing: .01em; text-transform: uppercase;
+    text-wrap: balance;
 }
-.grupo-botoes { display: flex; flex-wrap: wrap; gap: 6px; }
-.grupo-botoes .botao-fantasma[data-escala] { min-width: 44px; justify-content: center; }
-
-.corpo-artigo { max-width: 66ch; }
-.lead-artigo {
-    font-family: var(--sans); font-weight: 500; font-size: calc(1.15rem * var(--escala-texto)); line-height: 1.6;
+.leitura-lead {
+    margin-top: 14px;
+    max-width: 78ch;
+    font-weight: 500;
+    font-size: calc(1.12rem * var(--escala-texto));
+    line-height: 1.55;
+    color: var(--tinta);
     transition: font-size var(--rapido);
 }
-.original-bloco {
-    margin-top: 22px; padding: 14px 16px; background: var(--cartao); border-left: 4px solid var(--amarelo);
-    font-size: .92rem; color: var(--tinta-2);
+.leitura-barra {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 18px;
+    margin-top: 18px; padding-block: 12px; border-block: 1px solid var(--regra);
 }
-.original-bloco strong { color: var(--tinta); }
+.leitura-assinatura {
+    display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline;
+    font-size: .82rem; color: var(--tinta-2);
+}
+.leitura-assinatura strong { color: var(--tinta); font-weight: 700; }
+.leitura-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.leitura-acoes .botao-fantasma { padding: 6px 10px; font-size: .92rem; border-radius: 999px; }
+.grupo-botoes { display: flex; flex-wrap: wrap; gap: 6px; }
+.grupo-botoes .botao-fantasma[data-escala] { min-width: 40px; justify-content: center; }
 
-.cta-fonte { margin-top: 28px; padding: 18px; background: var(--cartao); border-left: 6px solid var(--verde); display: grid; gap: 10px; justify-items: start; }
-.cta-fonte h2 { font-size: 1.4rem; }
-.cta-fonte p { color: var(--tinta-2); font-size: .94rem; }
+.leitura-miolo {
+    display: grid; gap: 28px; margin-top: 26px; align-items: start;
+}
+@media (min-width: 900px) {
+    .leitura-miolo { grid-template-columns: minmax(0, 1fr) minmax(280px, 340px); gap: 40px 48px; }
+}
+.leitura-foto { margin: 0; }
+.leitura-foto .midia {
+    position: relative; width: 100%; aspect-ratio: 21 / 9; max-height: 460px;
+}
+.leitura-foto figcaption {
+    margin-top: 8px; font-size: .75rem; letter-spacing: .03em; color: var(--tinta-2);
+}
+.original-bloco {
+    margin-top: 22px; padding: 16px 18px; background: var(--cartao);
+    border-left: 4px solid var(--amarelo); display: grid; gap: 8px;
+    font-size: calc(.95rem * var(--escala-texto)); color: var(--tinta-2);
+    transition: font-size var(--rapido);
+}
+.original-rotulo {
+    font-family: var(--display); font-size: .78rem; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--tinta);
+}
+.original-titulo { color: var(--tinta); font-weight: 600; }
 
-.navegacao-artigo { display: grid; gap: 14px; margin-top: 26px; }
-@media (min-width: 640px) { .navegacao-artigo { grid-template-columns: 1fr 1fr; } }
-.nav-artigo { display: block; padding: 14px 0; border-top: 1px solid var(--regra); text-decoration: none; }
-.nav-artigo:hover span { text-decoration: underline; text-underline-offset: 3px; }
-.nav-artigo.proxima { text-align: right; }
-.nav-artigo small { font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-2); font-weight: 700; }
-.nav-artigo span { display: block; font-family: var(--display); font-size: 1.3rem; font-weight: 700; margin-top: 4px; line-height: 1.1; }
+.leitura-continuar {
+    margin-top: 26px; padding: 22px; background: var(--cartao);
+    border: 1px solid var(--regra); border-left: 4px solid var(--verde);
+    display: grid; gap: 8px; justify-items: start;
+}
+.leitura-rotulo {
+    font-family: var(--display); font-size: .78rem; font-weight: 700;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--verde-texto);
+}
+.leitura-continuar h2 {
+    font-size: clamp(1.45rem, 1.2rem + .6vw, 1.85rem);
+    text-transform: uppercase; letter-spacing: .03em;
+}
+.leitura-continuar p { color: var(--tinta-2); font-size: .94rem; max-width: 58ch; }
+.leitura-continuar a:not(.botao) { color: var(--verde-texto); }
 
-.lateral-artigo {
-    display: grid; gap: 14px; align-self: start; padding: 20px;
+.leitura-seguir {
+    display: grid; gap: 12px; margin-top: 22px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.leitura-outra {
+    display: grid; gap: 6px; align-content: start; min-height: 100%;
+    padding: 16px; text-decoration: none; background: var(--cartao);
+    border: 1px solid var(--regra);
+}
+.leitura-outra:hover { border-color: var(--verde); }
+.leitura-outra small {
+    font-family: var(--display); font-size: .72rem; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-2);
+}
+.leitura-outra span {
+    font-family: var(--display); font-size: 1.25rem; font-weight: 700; line-height: 1.05;
+}
+
+.leitura-lado {
+    display: grid; gap: 12px; align-self: start; padding: 22px 20px;
     background: var(--verde-escuro); color: #fff; border-top: 4px solid var(--amarelo);
 }
-@media (min-width: 980px) { .lateral-artigo { position: sticky; top: 160px; } }
-.lateral-artigo h2 { font-family: var(--display); font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amarelo); }
-.fonte-nome { font-family: var(--display); font-size: 1.8rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
-.lateral-artigo p { color: rgba(255, 255, 255, .78); font-size: .92rem; }
-.lateral-artigo a { color: var(--amarelo); }
-.dados-lateral { margin: 0; display: grid; gap: 8px; }
-.dados-lateral div { display: flex; justify-content: space-between; gap: 10px; font-size: .88rem; border-bottom: 1px solid rgba(255, 255, 255, .16); padding-bottom: 6px; }
-.dados-lateral dt { color: rgba(255, 255, 255, .65); }
+@media (min-width: 900px) {
+    .leitura-lado { position: sticky; top: calc(var(--barra-altura) + 16px); }
+}
+.leitura-lado .leitura-rotulo { color: var(--amarelo); }
+.fonte-nome {
+    font-family: var(--display); font-size: 1.85rem; font-weight: 800;
+    letter-spacing: .03em; text-transform: uppercase; color: #fff; line-height: .95;
+}
+.leitura-lado p { color: rgba(255, 255, 255, .78); font-size: .92rem; }
+.leitura-site {
+    justify-self: start; color: var(--amarelo); font-weight: 700;
+    font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
+}
+.leitura-site:hover { color: #fff; }
+.dados-lateral { margin: 4px 0 0; display: grid; gap: 0; }
+.dados-lateral div {
+    display: flex; justify-content: space-between; gap: 12px;
+    font-size: .84rem; padding-block: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, .16);
+}
+.dados-lateral dt { color: rgba(255, 255, 255, .62); }
 .dados-lateral dd { margin: 0; font-weight: 700; text-align: right; color: #fff; }
 
-.secao-relacionadas { margin-top: clamp(40px, 5vw, 64px); }
+.leitura-mais {
+    margin-top: clamp(40px, 6vw, 72px);
+    padding-top: 8px;
+    border-top: 1px solid var(--regra);
+}
+.leitura-mais .grelha { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
 
 .progresso {
     position: fixed; left: 0; top: 0; z-index: 90; width: 100%; height: 3px;
@@ -800,7 +868,8 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; }
 @media (max-width: 600px) {
     .topo-faixa .data-edicao { font-size: .68rem; }
     .logotipo-slogan { display: none; }
-    .lider-titulo, .artigo-titulo { font-size: 1.85rem; }
+    .lider-titulo { font-size: 1.85rem; }
+    .leitura-titulo { font-size: 2.05rem; }
     .lider-titulo, .capa .dek, .capa .linha-meta { max-width: 340px; }
 }
 

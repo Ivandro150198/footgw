@@ -1,5 +1,5 @@
 {
- "atualizado_em": 1795718532,
+ "atualizado_em": 1795721232,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1795718532,
-   "ultimo_sucesso": 1795718532
+   "ultima_tentativa": 1795721232,
+   "ultimo_sucesso": 1795721232
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 52,
-   "ultima_tentativa": 1795718532,
-   "ultimo_sucesso": 1795718532
+   "total": 55,
+   "ultima_tentativa": 1795721232,
+   "ultimo_sucesso": 1795721232
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -30,9 +30,9 @@
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 148,
-   "ultima_tentativa": 1795718532,
-   "ultimo_sucesso": 1795718532
+   "total": 150,
+   "ultima_tentativa": 1795721232,
+   "ultimo_sucesso": 1795721232
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@
    "ok": true,
    "erro": null,
    "total": 2,
-   "ultima_tentativa": 1795718532,
-   "ultimo_sucesso": 1795718532
+   "ultima_tentativa": 1795721232,
+   "ultimo_sucesso": 1795721232
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -52,9 +52,9 @@
    "idioma": "en",
    "ok": true,
    "erro": null,
-   "total": 71,
-   "ultima_tentativa": 1795718532,
-   "ultimo_sucesso": 1795718532
+   "total": 74,
+   "ultima_tentativa": 1795721232,
+   "ultimo_sucesso": 1795721232
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,8 +64,8 @@
    "ok": true,
    "erro": null,
    "total": 27,
-   "ultima_tentativa": 1795718532,
-   "ultimo_sucesso": 1795718532
+   "ultima_tentativa": 1795721232,
+   "ultimo_sucesso": 1795721232
   }
  },
  "itens": [
@@ -118,6 +118,57 @@
    "gb": true,
    "titulo_original": "Futebol: Guiné-Bissau humilha Nigéria",
    "resumo_original": "A Guiné-Bissau humilhou a Nigéria esta tarde por 3-0 no Estádio Nacional 24 de Setembro, na partida a contarpara a segunda jornada do grupo L de apuramento ao Campeonato Africano das Nações (CAN2027). Além desse resultado retumbante, os Djurtus foram claramente dominantes no retângulo de jogo. Todos os golos foram de jogadas bem construídas e",
+   "traduzido": false
+  },
+  {
+   "titulo": "As alegações de que o árbitro estava \"bêbado\" são \"totalmente infundadas\"",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x289w0vpr1o?at_medium=RSS&at_campaign=rss",
+   "resumo": "Um árbitro que foi substituído no intervalo de uma partida da Liga dos Campeões da Ásia (AFC) nega que estivesse bêbado durante o jogo.",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6d92/live/3f83f370-e9c4-11f1-8d2a-f5d2aabc11cb.jpg",
+   "data": 1795720789,
+   "autor": "",
+   "categoria": "",
+   "id": "fb9b241f847d70210c130956c6a787a3",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Referee being 'drunk' claims are 'entirely unfounded'",
+   "resumo_original": "A referee who was replaced at half-time of an Asian Football Confederation (AFC) Champions League Two match denies he was drunk during the fixture.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Liga Conferência Europa. Sporting de Braga recebe KuPS e tenta aproximar-se dos ‘oitavos’",
+   "link": "https://www.rtp.pt/noticias/liga-europa-conferencia/liga-conferencia-europa-sporting-de-braga-recebe-kups-e-tenta-aproximar-se-dos-oitavos_d1781889",
+   "resumo": "O Sporting de Braga recebe esta quinta-feira o KuPS, na quarta jornada da fase de liga da Liga Conferência de futebol, com um triunfo a poder aproximar os ‘arsenalistas’ dos lugares de acesso aos oitavos de final.",
+   "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fdefdde79ccc4077b1d40dcecdc087aa.jpg?w=350&q=50&auto=format",
+   "data": 1795720294,
+   "autor": "",
+   "categoria": "Liga Europa Conferência",
+   "id": "1e0012353a017c505fcff016485a7656",
+   "fonte_id": "rtp",
+   "fonte_nome": "RTP Notícias",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Liga Conferência Europa. Sporting de Braga recebe KuPS e tenta aproximar-se dos ‘oitavos’",
+   "resumo_original": "O Sporting de Braga recebe esta quinta-feira o KuPS, na quarta jornada da fase de liga da Liga Conferência de futebol, com um triunfo a poder aproximar os ‘arsenalistas’ dos lugares de acesso aos oitavos de final.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Carne toda no assador. Os onzes iniciais para o Torreense-Celtic",
+   "link": "https://www.noticiasaominuto.com/desporto/3090770/carne-toda-no-assador-os-onzes-iniciais-para-o-torreense-celtic#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "Torreense e Celtic anunciaram esta quinta-feira os onzes titulares para a partida da quinta jornada da fase de liga única da Liga Europa, que se irá disputar no Estádio Dr. Magalhães Pessoa, em Leiria.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b038457e8495.webp",
+   "data": 1795718871,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "7bd3e45e8c5e81e988e4095afb505f0c",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Carne toda no assador. Os onzes iniciais para o Torreense-Celtic",
+   "resumo_original": "Torreense e Celtic anunciaram esta quinta-feira os onzes titulares para a partida da quinta jornada da fase de liga única da Liga Europa, que se irá disputar no Estádio Dr. Magalhães Pessoa, em Leiria.",
    "traduzido": false
   },
   {
@@ -3743,13 +3794,13 @@
   },
   {
    "titulo": "FC Porto vence e impõe primeira derrota ao Feyenoord na Youth League",
-   "link": "https://www.rtp.pt/noticias/futebol-internacional/fc-porto-vence-e-impoe-primeira-derrota-ao-feyenoord-na-youth-league_d1781365",
+   "link": "https://www.rtp.pt/noticias/fc-porto/fc-porto-vence-e-impoe-primeira-derrota-ao-feyenoord-na-youth-league_d1781365",
    "resumo": "O FC Porto venceu hoje por 1-0 na visita ao Feyenoord, na quinta e penúltima jornada da fase de liga da UEFA Youth League de futebol, impondo aos neerlandeses a primeira derrota na competição.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/cd/cd95931000c3c761daf27123a8e7b9fe.webp?w=350&q=50&auto=format",
    "data": 1795542045,
    "autor": "",
    "categoria": "Futebol Internacional",
-   "id": "768eae82451f4f4e129ae6e39c28d5a7",
+   "id": "049962987a825ee21d5ee313ae042e72",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
