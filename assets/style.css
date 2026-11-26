@@ -675,9 +675,9 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; }
 @media (min-width: 900px) {
     .leitura-miolo { grid-template-columns: minmax(0, 1fr) minmax(280px, 340px); gap: 40px 48px; }
 }
-.leitura-foto { margin: 0; }
+.leitura-foto { margin: 0; max-width: 640px; }
 .leitura-foto .midia {
-    position: relative; width: 100%; aspect-ratio: 21 / 9; max-height: 460px;
+    position: relative; width: 100%; aspect-ratio: 16 / 9;
 }
 .leitura-foto figcaption {
     margin-top: 8px; font-size: .75rem; letter-spacing: .03em; color: var(--tinta-2);
