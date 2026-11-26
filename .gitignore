@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dados/atualizar.lock
+dados/*.tmp
+dados/*.log
+_chrome-full/
+assets/_preview-*.png

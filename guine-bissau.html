@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#06351f">
+    <title>Guiné-Bissau · FootGW</title>
+    <meta name="description" content="Notícias de futebol da seleção, dos clubes e da federação da Guiné-Bissau, com a fonte indicada em cada peça.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        // Aplica o tema guardado antes de desenhar a página (evita o flash de cor).
+        try { var t = localStorage.getItem('footgw-tema'); if (t) document.documentElement.dataset.tema = JSON.parse(t); } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pagina="gb">
+<a class="saltar" href="#conteudo">Saltar para as notícias da Guiné-Bissau</a>
+
+<div class="barra-topo">
+<header class="cabecalho" id="topo">
+    <div class="faixa-bandeira" aria-hidden="true"></div>
+    <div class="contentor cabecalho-linha">
+        <button class="botao-menu" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu"></button>
+        <a class="logotipo" href="index.html" aria-label="FootGW, início">
+            <span class="logotipo-nome"><span class="c-vermelho">F</span><span class="c-amarelo">OOT</span><span class="c-verde">GW</span></span>
+        </a>
+        <nav class="navegacao" id="menu-principal" aria-label="Principal">
+            <div class="navegacao-linha">
+                <a href="index.html" data-nav="inicio">Início</a>
+                <a href="guine-bissau.html" data-nav="gb">Guiné-Bissau</a>
+                <a href="internacional.html" data-nav="int">Internacional</a>
+                <a href="fontes.html" data-nav="fontes">Fontes</a>
+            </div>
+        </nav>
+        <div class="cabecalho-acoes">
+            <p class="data-edicao" id="data-edicao"></p>
+            <p class="ao-vivo"><span class="ponto-vivo" aria-hidden="true"></span><span id="atualizacao">Atualizado</span></p>
+            <a class="botao-pesquisa" href="#pesquisa" aria-label="Pesquisar notícias">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </a>
+            <button class="botao-tema" type="button" aria-label="Mudar tema"></button>
+        </div>
+    </div>
+</header>
+</div>
+
+<div class="novidades" id="novidades" hidden role="status">
+    <span>Há notícias novas.</span>
+    <button type="button" id="botao-atualizar">Atualizar a página</button>
+</div>
+
+<main id="conteudo" tabindex="-1">
+    <p class="vazio-caixa">A carregar as notícias…</p>
+    <noscript><p class="aviso">Ative o JavaScript para ver as notícias.</p></noscript>
+</main>
+
+<footer class="rodape">
+    <div class="contentor rodape-grelha">
+        <div>
+            <strong class="nome-marca"><span class="c-vermelho">F</span><span class="c-amarelo">OOT</span><span class="c-verde">GW</span></strong>
+            <p>Agregador de notícias de futebol da Guiné-Bissau e do mundo. Os textos pertencem às fontes indicadas.</p>
+            <p>Publicado por Ivandro Cardoso, na Guiné-Bissau.</p>
+        </div>
+        <div>
+            <p><strong>Secções</strong></p>
+            <p><a href="guine-bissau.html">Guiné-Bissau</a></p>
+            <p><a href="internacional.html">Internacional</a></p>
+        </div>
+        <div>
+            <p><strong>Transparência</strong></p>
+            <p><a href="fontes.html">Fontes e critérios</a></p>
+            <p><a href="editorial.html">Estatuto editorial</a></p>
+        </div>
+        <div>
+            <p><strong>Informação legal</strong></p>
+            <p><a href="aviso.html">Aviso legal e contacto</a></p>
+            <p><a href="privacidade.html">Privacidade</a></p>
+        </div>
+    </div>
+    <div class="contentor rodape-aviso">
+        <p>Os títulos e resumos pertencem às respetivas fontes. Para a notícia completa, use sempre o link para o site original. Traduções do inglês são automáticas e podem conter erros.</p>
+    </div>
+</footer>
+
+<dialog id="visualizacao" class="dialogo" aria-labelledby="vis-titulo">
+    <button class="dialogo-fechar" type="button" data-fechar aria-label="Fechar">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="dialogo-corpo"></div>
+</dialog>
+
+<div class="avisos" id="avisos" aria-live="polite"></div>
+
+<script src="dados/noticias.js"></script>
+<script src="assets/base.js"></script>
+<script src="assets/inicio.js"></script>
+</body>
+</html>
