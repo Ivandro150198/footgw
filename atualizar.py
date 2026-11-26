@@ -5,7 +5,7 @@ FootGW - atualiza as notícias.
 Descarrega os feeds públicos das redações fixas e de outros meios terceiros,
 mantém só notícias de futebol, marca as da Guiné-Bissau e grava dados/noticias.js.
 
-Corre sozinho de 15 em 15 minutos neste computador, ou de 6 em 6 horas no GitHub.
+Corre sozinho de 15 em 15 minutos, neste computador e no GitHub.
 Também pode correr à mão:  python atualizar.py
 Usa apenas a biblioteca padrão do Python (não precisa de pip).
 """
