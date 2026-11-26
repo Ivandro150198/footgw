@@ -2,8 +2,8 @@
 """
 FootGW - atualiza as notícias.
 
-Descarrega os feeds RSS das fontes, mantém só notícias de futebol, marca as da
-Guiné-Bissau e grava dados/noticias.js (que o site lê).
+Descarrega os feeds públicos das redações fixas e de outros meios terceiros,
+mantém só notícias de futebol, marca as da Guiné-Bissau e grava dados/noticias.js.
 
 Corre sozinho de 15 em 15 minutos neste computador, ou de 6 em 6 horas no GitHub.
 Também pode correr à mão:  python atualizar.py
@@ -133,6 +133,77 @@ FONTES = [
         "so_futebol": True,
         "descricao": "ESPN, notícias de futebol internacional.",
     },
+    # Outros meios, fora da lista original. Cada um publica um feed público.
+    {
+        "id": "record",
+        "nome": "Record",
+        "feed": "https://www.record.pt/rss",
+        "site": "https://www.record.pt/",
+        "idioma": "pt",
+        "so_futebol": False,
+        "max": 40,
+        "descricao": "Jornal desportivo português. Entram só as peças de futebol.",
+    },
+    {
+        "id": "guardian",
+        "nome": "The Guardian",
+        "feed": "https://www.theguardian.com/football/rss",
+        "site": "https://www.theguardian.com/football",
+        "idioma": "en",
+        "so_futebol": True,
+        "max": 30,
+        "descricao": "Jornal britânico, secção de futebol.",
+    },
+    {
+        "id": "skysports",
+        "nome": "Sky Sports",
+        "feed": "https://www.skysports.com/rss/12040",
+        "site": "https://www.skysports.com/football",
+        "idioma": "en",
+        "so_futebol": True,
+        "max": 30,
+        "descricao": "Sky Sports, feed de futebol.",
+    },
+    {
+        "id": "bbc-africa",
+        "nome": "BBC Sport África",
+        "feed": "https://feeds.bbci.co.uk/sport/africa/rss.xml",
+        "site": "https://www.bbc.com/sport/africa",
+        "idioma": "en",
+        "so_futebol": False,
+        "max": 30,
+        "descricao": "BBC Sport África. Útil para o futebol africano e para a Guiné-Bissau.",
+    },
+    {
+        "id": "marca",
+        "nome": "Marca",
+        "feed": "https://www.marca.com/rss/futbol.xml",
+        "site": "https://www.marca.com/futbol.html",
+        "idioma": "es",
+        "so_futebol": True,
+        "max": 25,
+        "descricao": "Jornal desportivo espanhol, secção de futebol. O texto é traduzido do espanhol.",
+    },
+    {
+        "id": "africanews",
+        "nome": "Africanews",
+        "feed": "https://www.africanews.com/feed/rss",
+        "site": "https://www.africanews.com/",
+        "idioma": "en",
+        "so_futebol": False,
+        "max": 20,
+        "descricao": "Agência pan-africana. Só ficam as peças de futebol.",
+    },
+    {
+        "id": "fourfourtwo",
+        "nome": "FourFourTwo",
+        "feed": "https://www.fourfourtwo.com/feeds/all",
+        "site": "https://www.fourfourtwo.com/",
+        "idioma": "en",
+        "so_futebol": True,
+        "max": 20,
+        "descricao": "Revista britânica de futebol.",
+    },
 ]
 
 NS_CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
@@ -156,7 +227,8 @@ def normalizar(texto: str) -> str:
 
 def limpar(texto_html: str) -> str:
     """Remove HTML, decodifica entidades e normaliza espaços."""
-    sem_tags = re.sub(r"<[^>]+>", " ", texto_html or "")
+    texto = (texto_html or "").replace("<![CDATA[", " ").replace("]]>", " ")
+    sem_tags = re.sub(r"<[^>]+>", " ", texto)
     return re.sub(r"\s+", " ", html.unescape(sem_tags)).strip()
 
 
@@ -518,9 +590,14 @@ def cortar_para_traducao(texto: str, max_bytes: int = 450) -> str:
     return corte.rsplit(" ", 1)[0]
 
 
-def traduzir_mymemory(texto: str) -> str | None:
-    """Inglês para português. Devolve None se falhar; levanta QuotaEsgotada se o limite acabou."""
-    url = MYMEMORY_URL + "?" + urlencode({"q": texto, "langpair": "en|pt"})
+def par_traducao(idioma: str) -> str | None:
+    """Par de línguas do MyMemory. Português já não se traduz."""
+    return {"en": "en|pt", "es": "es|pt", "fr": "fr|pt"}.get(idioma)
+
+
+def traduzir_mymemory(texto: str, par: str) -> str | None:
+    """Traduz para português. Devolve None se falhar; levanta QuotaEsgotada se o limite acabou."""
+    url = MYMEMORY_URL + "?" + urlencode({"q": texto, "langpair": par})
     pedido = urllib.request.Request(url, headers={"User-Agent": CONFIG["user_agent"]})
     try:
         with urllib.request.urlopen(pedido, timeout=CONFIG["timeout"], context=CONTEXTO_SSL) as resposta:
@@ -537,10 +614,10 @@ def traduzir_mymemory(texto: str) -> str | None:
 
 def aplicar_traducoes(itens: list[dict]) -> None:
     """
-    Põe em português os títulos e resumos das fontes que não estão em português.
+    Põe em português os títulos e resumos das fontes em inglês, espanhol ou francês.
     Cada texto é traduzido uma só vez (cache em dados/traducoes.json).
     Títulos primeiro, depois resumos. Um resumo ainda sem tradução fica vazio,
-    para não aparecer em inglês. O título fica em inglês até ser traduzido.
+    para não aparecer na língua original. O título fica nessa língua até ser traduzido.
     """
     mapa = ler_json(TRADUCOES_FICHEIRO) or {}
     cache: dict[str, str] = mapa.get("cache", {})
@@ -553,7 +630,7 @@ def aplicar_traducoes(itens: list[dict]) -> None:
         item.setdefault("titulo_original", item["titulo"])
         item.setdefault("resumo_original", item.get("resumo", ""))
 
-    estrangeiros = [i for i in itens if i["idioma"] != "pt"]
+    estrangeiros = [i for i in itens if par_traducao(i.get("idioma", ""))]
     fila = [(i, "titulo") for i in estrangeiros if chave_texto(i["titulo_original"]) not in cache]
     fila += [
         (i, "resumo") for i in estrangeiros
@@ -569,7 +646,7 @@ def aplicar_traducoes(itens: list[dict]) -> None:
             texto = cortar_para_traducao(origem)
             if uso["caracteres"] + len(texto) > TRADUCAO_LIMITE_DIARIO:
                 break
-            traduzido = traduzir_mymemory(texto)
+            traduzido = traduzir_mymemory(texto, par_traducao(item["idioma"]))
             feitos += 1
             if traduzido:
                 cache[chave_texto(origem)] = traduzido
@@ -698,7 +775,7 @@ def atualizar() -> dict:
 
         itens.sort(key=lambda i: i["data"], reverse=True)
         itens = [i for i in itens if recente(i, limite)]
-        itens = itens[: CONFIG["max_por_fonte"]]
+        itens = itens[: fonte.get("max", CONFIG["max_por_fonte"])]
         info["total"] = len(itens)
         estado[fonte["id"]] = info
         todos.extend(itens)

@@ -100,7 +100,7 @@
 
                 ${mostrarOriginal ? `
                 <div class="original-bloco">
-                    <p class="original-rotulo">Texto original, em inglês</p>
+                    <p class="original-rotulo">Texto original, em ${FG.nomeIdioma(item.idioma)}</p>
                     <p class="original-titulo">${FG.esc(item.titulo_original)}</p>
                     ${item.resumo_original ? `<p>${FG.esc(item.resumo_original)}</p>` : ''}
                 </div>` : ''}

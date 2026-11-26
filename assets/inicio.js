@@ -76,7 +76,7 @@
                 <p class="linha-meta">
                     <strong>${FG.esc(item.fonte_nome)}</strong>
                     <time datetime="${FG.isoData(item.data)}">${FG.esc(FG.dataCompleta(item.data))}</time>
-                    ${item.traduzido ? '<span>Traduzido do inglês</span>' : ''}
+                    ${item.traduzido ? `<span>Traduzido do ${FG.nomeIdioma(item.idioma)}</span>` : ''}
                 </p>
                 <div class="lider-acoes">
                     <a class="botao primario" href="${ligacao}">Ler notícia</a>

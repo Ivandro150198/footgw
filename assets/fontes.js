@@ -20,10 +20,10 @@
     const maximo = Math.max(1, ...fontes.map((f) => f.total));
 
     const CRITERIOS = [
-        { titulo: 'Jornalismo com redação própria', texto: 'Só entram meios com equipa editorial identificada e história pública.' },
+        { titulo: 'Não fica só nas fontes iniciais', texto: 'Além de Nô Pintcha, RTP, Notícias ao Minuto, RFI, BBC e ESPN, o site lê feeds públicos de outros meios. Cada notícia indica quem a publicou.' },
         { titulo: 'Prioridade à Guiné-Bissau', texto: 'As notícias sobre a seleção, os clubes e a federação guineenses ficam identificadas e têm separador próprio.' },
         { titulo: 'Só futebol', texto: 'Em fontes com vários temas, só entram notícias com termos de futebol.' },
-        { titulo: 'Tradução transparente', texto: 'Notícias em inglês são traduzidas para português. O título e o texto originais ficam visíveis em cada notícia.' },
+        { titulo: 'Tradução transparente', texto: 'Notícias em inglês ou espanhol são traduzidas para português. O título e o texto originais ficam visíveis em cada notícia.' },
     ];
 
     const linhaFonte = (f) => {
@@ -51,7 +51,7 @@
                 ${f.erro ? `<p class="erro-texto">Motivo: ${FG.esc(f.erro)}</p>` : ''}
             </div>
             <dl class="dados-fonte">
-                <div><dt>Idioma</dt><dd>${f.idioma === 'pt' ? 'Português' : 'Inglês (traduzido)'}</dd></div>
+                <div><dt>Idioma</dt><dd>${f.idioma === 'pt' ? 'Português' : FG.esc(FG.nomeIdioma(f.idioma).replace(/^./, (c) => c.toUpperCase()) + ' (traduzido)')}</dd></div>
                 <div><dt>Notícias</dt><dd>${f.total}</dd></div>
                 <div><dt>Último sucesso</dt><dd>${f.ultimo_sucesso ? FG.esc(FG.tempoRelativo(f.ultimo_sucesso)) : '—'}</dd></div>
                 <div><dt>Site</dt><dd><a href="${FG.linkSeguro(f.site)}" target="_blank" rel="noopener noreferrer">Abrir ↗</a></dd></div>
@@ -63,7 +63,7 @@
     <header class="cabecalho-pagina">
         <p class="kicker"><span class="kicker-fonte">Transparência</span></p>
         <h1>Fontes de notícias</h1>
-        <p class="dek">Cada notícia vem de uma fonte identificada. Veja quem publica, o estado de cada feed e como as notícias em inglês são traduzidas.</p>
+        <p class="dek">Cada notícia vem de uma fonte identificada. Além das redações iniciais, o site procura outros meios com feed público.</p>
         <p class="linha-meta"><a href="editorial.html">Estatuto editorial</a></p>
         <div class="numeros">
             <div class="numero"><strong data-contar="${fontes.length}">${fontes.length}</strong><span>fontes</span></div>
@@ -76,7 +76,7 @@
     <section class="secao" aria-labelledby="titulo-grafico">
         <div class="cabecalho-secao">
             <h2 id="titulo-grafico">Notícias por fonte</h2>
-            <p>Atualizado ${FG.esc(FG.tempoRelativo(D.atualizado_em))} · ${traduzidas} traduzidas do inglês</p>
+            <p>Atualizado ${FG.esc(FG.tempoRelativo(D.atualizado_em))} · ${traduzidas} traduzidas</p>
         </div>
         <div class="barras">${fontes.map(linhaFonte).join('')}</div>
     </section>

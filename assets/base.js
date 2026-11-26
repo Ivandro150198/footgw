@@ -157,7 +157,8 @@
     // Marcador + foto. Se a foto não carregar, o marcador continua visível.
     FG.media = (item) => `${FG.marcador(item)}${item.imagem ? `<img src="${FG.linkSeguro(item.imagem)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}`;
 
-    FG.etiquetas = (item) => `${item.gb ? '<span class="kicker-gb">Guiné-Bissau</span>' : ''}${item.traduzido ? '<span class="tag-traducao" title="Traduzido do inglês">Traduzido</span>' : ''}`;
+    FG.nomeIdioma = (codigo) => ({ en: 'inglês', es: 'espanhol', fr: 'francês' }[codigo] || 'língua original');
+    FG.etiquetas = (item) => `${item.gb ? '<span class="kicker-gb">Guiné-Bissau</span>' : ''}${item.traduzido ? `<span class="tag-traducao" title="Traduzido do ${FG.nomeIdioma(item.idioma)}">Traduzido</span>` : ''}`;
 
     // ---------- cartão de notícia ----------
 
