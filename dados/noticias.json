@@ -1,5 +1,5 @@
 {
- "atualizado_em": 1795914134,
+ "atualizado_em": 1795941496,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 67,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "total": 66,
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@
    "ok": true,
    "erro": null,
    "total": 2,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -52,19 +52,19 @@
    "idioma": "en",
    "ok": true,
    "erro": null,
-   "total": 147,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "total": 150,
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "espn": {
    "nome": "ESPN Soccer",
    "site": "https://www.espn.com/soccer/",
    "descricao": "ESPN, notícias de futebol internacional.",
    "idioma": "en",
-   "ok": true,
-   "erro": null,
+   "ok": false,
+   "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 54,
-   "ultima_tentativa": 1795914134,
+   "ultima_tentativa": 1795941496,
    "ultimo_sucesso": 1795914134
   },
   "record": {
@@ -75,8 +75,8 @@
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@
    "ok": true,
    "erro": null,
    "total": 8,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,8 +130,8 @@
    "ok": true,
    "erro": null,
    "total": 6,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1795914134,
-   "ultimo_sucesso": 1795914134
+   "ultima_tentativa": 1795941496,
+   "ultimo_sucesso": 1795941496
   }
  },
  "itens": [
@@ -198,7 +198,874 @@
    "traduzido": false
   },
   {
-   "titulo": "Palmeiras' triumph leaves South America wondering how to stop Brazil",
+   "titulo": "La reflexión de Mourinho para intentar explicar el cambio de Arda: \"Pensé que sólo tenía dos opciones\"",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/11/29/reflexion-mourinho-intentar-explicar-cambio-arda-pense-tenia-dos-opciones-video.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/hLank1h2rnZy5bMBr.jpeg",
+   "data": 1795940985,
+   "autor": "Javier Mancebo",
+   "categoria": "Real Madrid",
+   "id": "1e3291442447cbc470c0c5c988ab1240",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "La reflexión de Mourinho para intentar explicar el cambio de Arda: \"Pensé que sólo tenía dos opciones\"",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Historia pese a la derrota: Mourinho iguala a Beenhakker",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/11/29/historia-pese-derrota-mourinho-iguala-beenhakker-video.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b5b44a9b11.jpeg",
+   "data": 1795940924,
+   "autor": "Javier Mancebo",
+   "categoria": "Real Madrid",
+   "id": "cf6feb508d3af648bc9e46b77e9ba011",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Historia pese a la derrota: Mourinho iguala a Beenhakker",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Preparação para o clássico de Merseyside e confronto do Arsenal com o Manchester City – dia de jogo ao vivo",
+   "link": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/ebccfb6565b689a5c99fef3ece84535642eeb801/768_0_6507_5205/master/6507.jpg?width=140&quality=85&auto=format&fit=max&s=2313cfbe5256d7a93abb125af42dd6e6",
+   "data": 1795940894,
+   "autor": "Dominic Booth",
+   "categoria": "Football",
+   "id": "482e496ea85918d9ebbf57e40565f0b6",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Merseyside derby buildup and Arsenal face off with Manchester City – matchday live",
+   "resumo_original": "Latest team news, Premier League updates and more Today’s fixtures | And email the matchday live team League One: Before we start looking ahead to today’s games, a quick plug for this piece from Billy Munday, who went to Luton to watch Jack Wilshere’s Luton (TM) take on Aaron Ramsey’s Oxford (TM) – both teams flying high in the third tier. Nahki Wells, who at 36 is older than both Wilshere and Ramsey, converted a late penalty to earn Luton a point on the day. Mauricio Pochettino seemed a very sensible and positive appointment as Michael Carrick’s successor at Manchester United. But, as Jonathan said, United are no longer a normal club and so Pochettino has naturally made the worst start of…",
+   "traduzido": true
+  },
+  {
+   "titulo": "Jornada de reflexión para el Betis",
+   "link": "https://www.marca.com/futbol/betis/2026/11/29/jornada-reflexion-betis.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0bdf7a7bfa2.jpeg",
+   "data": 1795940719,
+   "autor": "Rocío Guevara",
+   "categoria": "Betis",
+   "id": "fa42211fd40e1764393cfc3d7122630a",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Jornada de reflexión para el Betis",
+   "resumo_original": "Los verdiblancos pincharon frente al Rayo en su regreso a La Cartuja",
+   "traduzido": false
+  },
+  {
+   "titulo": "Em Coimbra, há uma mulher a treinar homens: \"Dá 10-0 aos colegas\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3091955/em-coimbra-ha-uma-mulher-a-treinar-homens-da-10-0-aos-colegas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "A jovem de 29 anos, que fez carreira na primeira liga de futebol feminino antes de pendurar as botas, está à frente daquela pequena equipa amadora, sediada nos subúrbios de Coimbra, depois de algumas coincidências e acasos da vida.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0bdbbed757d.webp",
+   "data": 1795940434,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "13b66f8257dc275567117a5850a94b1b",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Em Coimbra, há uma mulher a treinar homens: \"Dá 10-0 aos colegas\"",
+   "resumo_original": "A jovem de 29 anos, que fez carreira na primeira liga de futebol feminino antes de pendurar as botas, está à frente daquela pequena equipa amadora, sediada nos subúrbios de Coimbra, depois de algumas coincidências e acasos da vida.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Dragão tem-se engasgado com o leão: só uma vitória impede seca semelhante à da década de 70",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/dragao-tem-se-engasgado-com-o-leao-so-uma-vitoria-impede-seca-semelhante-a-da-decada-de-70",
+   "resumo": "FC Porto não venceu nas últimas quatro receções ao Sporting",
+   "imagem": "https://cdn.record.pt/images/2026-05/img_220x220uu2026-05-05-14-22-14-2437010.jpg",
+   "data": 1795939800,
+   "autor": "",
+   "categoria": "FC Porto",
+   "id": "b2e8c0a898be2c5e933b62edae97558a",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Dragão tem-se engasgado com o leão: só uma vitória impede seca semelhante à da década de 70",
+   "resumo_original": "FC Porto não venceu nas últimas quatro receções ao Sporting",
+   "traduzido": false
+  },
+  {
+   "titulo": "Scorecard: Australia vs England, fourth T20 international, Sydney",
+   "link": "https://www.skysports.com/cricket/australia-v-england/scorecard/9a641d18-14bf-5a5d-8f0a-a5859bf905a3",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-riley-meredith-australia-men-t20-cricket_7419053.jpg?20261128181415",
+   "data": 1795939800,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "0ee19b72a8bb038fff977bc3225ccd1b",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Scorecard: Australia vs England, fourth T20 international, Sydney",
+   "resumo_original": "Latest score from the fourth T20 international between England and Australia at the Sydney Cricket Ground. England lead the five-match series 2-1.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Libertadores vale banho de gelo a Abel Ferreira... com dedo da presidente",
+   "link": "https://www.noticiasaominuto.com/desporto/3091956/libertadores-vale-banho-de-gelo-a-abel-ferreira-com-dedo-da-presidente#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Palmeiras sagrou-se, este sábado, campeão da América do Sul, ao levar a melhor sobre o Estudiantes, no Estadio Centenerio, em Montevideo, no Uruguai, por 1-0, fruto de um golo assinado por Ramón Sosa, à passagem dos 52 minutos.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0bdd3d1733b.webp",
+   "data": 1795939714,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "b553e94257a5e05787892a44ae6ae12d",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Libertadores vale banho de gelo a Abel Ferreira... com dedo da presidente",
+   "resumo_original": "O Palmeiras sagrou-se, este sábado, campeão da América do Sul, ao levar a melhor sobre o Estudiantes, no Estadio Centenerio, em Montevideo, no Uruguai, por 1-0, fruto de um golo assinado por Ramón Sosa, à passagem dos 52 minutos.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Enzo Maresca's comments have done him no favours as Manchester City identity crisis nears Arsenal nadir",
+   "link": "https://www.fourfourtwo.com/team/enzo-marescas-comments-have-done-him-no-favours-as-manchester-city-identity-crisis-nears-arsenal-nadir",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/spmFbRv3pUD7fwFY4hrXtg-1920-80.jpg",
+   "data": 1795939200,
+   "autor": "Tom Hancock",
+   "categoria": "Team",
+   "id": "4fab66f8cb6c81e23b28e541effc9f03",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Enzo Maresca's comments have done him no favours as Manchester City identity crisis nears Arsenal nadir",
+   "resumo_original": "Manchester City boss Enzo Maresca’s comments on Pep Guardiola have come back to bite him",
+   "traduzido": false
+  },
+  {
+   "titulo": "Palmeiras carimba passaporte: já há 8 equipas confirmadas no próximo Mundial de Clubes",
+   "link": "https://www.record.pt/internacional/competicoes-de-clubes/mundial-de-clubes/detalhe/palmeiras-carimba-passaporte-ja-ha-8-equipas-confirmadas-no-proximo-mundial-de-clubes",
+   "resumo": "Equipa orientada por Abel Ferreira assegurou vaga ao vencer a Libertadores",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-29-01-12-54-2478266.jpg",
+   "data": 1795939080,
+   "autor": "",
+   "categoria": "Mundial de Clubes",
+   "id": "8908a7a63e5e7ed7b5d588d53c03f82d",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Palmeiras carimba passaporte: já há 8 equipas confirmadas no próximo Mundial de Clubes",
+   "resumo_original": "Equipa orientada por Abel Ferreira assegurou vaga ao vencer a Libertadores",
+   "traduzido": false
+  },
+  {
+   "titulo": "Von Dellingshausen wins Australian PGA title after tense finish",
+   "link": "https://www.skysports.com/golf/news/12040/13617877/nicolai-von-dellingshausen-wins-australian-pga-championship-after-coming-through-tense-finish-in-sydney",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-australian-pga-von-dellingshausen_7419345.jpg?20261129075601",
+   "data": 1795938960,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "881ecbe793355f8f173bb147e8a7bb26",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Von Dellingshausen wins Australian PGA title after tense finish",
+   "resumo_original": "Lightning delays and a large chasing pack were not enough to derail Nicolai von Dellingshausen's final round as the 33-year-old German claimed the Australian PGA title by two strokes for his second DP World Tour victory.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Ramsey e Wilshere se reúnem para ver o Luton e o Oxford empatarem em um jogo de tirar o fôlego",
+   "link": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/ded167fed4b1642867a22873b9c74be48ef10749/68_80_2609_2086/master/2609.jpg?width=140&quality=85&auto=format&fit=max&s=5ab1cb5671670b3a98dc2647aabd499e",
+   "data": 1795938903,
+   "autor": "Billy Munday at Kenilworth Road",
+   "categoria": "League One",
+   "id": "b929f3f386bf33ac834c81bdba1d75d2",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+   "resumo_original": "Former teammates turned rival managers are making their mark, but a striker older than both sealed point Jack Wilshere and Aaron Ramsey were keen to divert the attention away from themselves in the buildup to Saturday’s clash between two of the form sides in League One. At the full-time whistle after a breathless 2-2 draw between Luton and Oxford, with multiple players strewn across the pitch in exhaustion, there were not many eyes on the two former Arsenal teammates as they shook hands in the dugout at Kenilworth Road. Nahki Wells, who at 36 is older than both Wilshere and Ramsey, converted his late penalty to earn Luton a point in a game made exciting by two teams that approached it in…",
+   "traduzido": true
+  },
+  {
+   "titulo": "England slip to 28-3 batting first as they look to seal series win over Australia LIVE!",
+   "link": "https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-phil-salt-england-mens-t20i-cricket_7416785.jpg?20261126072442",
+   "data": 1795938900,
+   "autor": "",
+   "categoria": "Liveblog",
+   "id": "812655389f62c6c006bbe0b08194bfa6",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "England slip to 28-3 batting first as they look to seal series win over Australia LIVE!",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Pasó en Mestalla... un 29 de noviembre de 1931: el primer partido en Primera contra un mítico club",
+   "link": "https://www.marca.com/futbol/valencia/2026/11/29/paso-mestalla-29-noviembre-1931-primer-partido-primera-mitico-club.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/6b084a8322222.jpeg",
+   "data": 1795938835,
+   "autor": "Darío Puig",
+   "categoria": "Valencia",
+   "id": "9fb12f031237a5dc3f87efb2834b71d7",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Pasó en Mestalla... un 29 de noviembre de 1931: el primer partido en Primera contra un mítico club",
+   "resumo_original": "El meta de Las Palmas tuvo que pasar por el quirófano tras un choque fortuito con el delantero del Celta en el encuentro de la pasada jornada",
+   "traduzido": false
+  },
+  {
+   "titulo": "Quem sou eu? E os outros quizzes de hoje",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+   "resumo": "Teste os seus conhecimentos de futebol com o 'Quem sou eu?', o 'Five in Five' e o 'Brainteaser' de hoje.",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "data": 1795937997,
+   "autor": "",
+   "categoria": "",
+   "id": "079886942947b12280e7b855f7a73924",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Who am I? Plus today's other quizzes",
+   "resumo_original": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Luis Campos revela un problema de salud: \"Temí que mi miedo repercutiera al equipo\"",
+   "link": "https://www.marca.com/futbol/liga-francesa/2026/11/29/luis-campos-revela-problema-salud-temi-mi-miedo-repercutiera-equipo.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/01/27/69790fffd29d3.jpeg",
+   "data": 1795937765,
+   "autor": "Miguel Ángel García",
+   "categoria": "Liga Francesa",
+   "id": "7fb7529c11ca56613e5fc9bfabb2f1be",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Luis Campos revela un problema de salud: \"Temí que mi miedo repercutiera al equipo\"",
+   "resumo_original": "El director deportivo del PSG agradece el apoyo del club y ataca a un sector de la prensa",
+   "traduzido": false
+  },
+  {
+   "titulo": "MARCA celebra la gran fiesta del fútbol",
+   "link": "https://www.marca.com/futbol/premios-marca/2026/11/29/marca-celebra-gran-fiesta-futbol.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0bd36631eb7.jpeg",
+   "data": 1795937451,
+   "autor": "Carlos Fernández",
+   "categoria": "Premios Marca",
+   "id": "592482d88903ff5080f669c025fd8d5e",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "MARCA celebra la gran fiesta del fútbol",
+   "resumo_original": "Barcelona acoge la entrega de los Premios MARCA de Fútbol 2025-26",
+   "traduzido": false
+  },
+  {
+   "titulo": "O rumor da semana: Saída de Pavlidis do Benfica está para breve?",
+   "link": "https://www.noticiasaominuto.com/desporto/3091244/o-rumor-da-semana-saida-de-pavlidis-do-benfica-esta-para-breve#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "Vangelis Pavlidis viveu uma semana para esquecer, por conta da pesada derrota sofrida pelo Benfica, na deslocação à Doosan Arena, perante o Viktoria Plzen, por 4-0, em jogo a contar para a quinta jornada da fase de liga da Liga Europa. Nada que, no entanto, tenha 'machucado' a sua cotação no mercado de transferências.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0973c63ca58.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjoxMDE4fSwic3RhbXAiOnsiY2F0ZWdvcnkiOiJkZXNwb3J0byIsImxhYmVsIjoicnVtb3JfZGFfc2VtYW5hIiwiY29sb3IiOiJicmFuY28iLCJwb3NpdGlvbiI6ImJvdHRvbS1yaWdodCJ9fQ==",
+   "data": 1795937441,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "756f1849b105e0c67fc911e1afc01076",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "O rumor da semana: Saída de Pavlidis do Benfica está para breve?",
+   "resumo_original": "Vangelis Pavlidis viveu uma semana para esquecer, por conta da pesada derrota sofrida pelo Benfica, na deslocação à Doosan Arena, perante o Viktoria Plzen, por 4-0, em jogo a contar para a quinta jornada da fase de liga da Liga Europa. Nada que, no entanto, tenha 'machucado' a sua cotação no mercado de transferências.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Bruno Varela: «As pessoas não estão habituadas a ver guarda-redes negros»",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/bruno-varela-as-pessoas-nao-estao-habituadas-a-ver-guarda-redes-negros",
+   "resumo": "Antigo guarda-redes do Benfica reconhece que o tom de pele é um problema no futebol e recordou o seu tempo na Luz",
+   "imagem": "https://cdn.record.pt/images/2025-05/img_220x220uu2025-05-01-00-21-39-2359770.jpg",
+   "data": 1795937400,
+   "autor": "",
+   "categoria": "Benfica",
+   "id": "d4810b16350f8c404556716942ca3785",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Bruno Varela: «As pessoas não estão habituadas a ver guarda-redes negros»",
+   "resumo_original": "Antigo guarda-redes do Benfica reconhece que o tom de pele é um problema no futebol e recordou o seu tempo na Luz",
+   "traduzido": false
+  },
+  {
+   "titulo": "\"Por aquilo que conheço, Paulo Fonseca vai sair vitorioso do Clássico\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3091455/por-aquilo-que-conheco-paulo-fonseca-vai-sair-vitorioso-do-classico#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Clássico deste domingo entre o FC Porto e o Sporting, no Estádio do Dragão, reveste-se de especial importância para Paulo Fonseca, não só por ser o primeiro grande neste na I Liga neste regresso do treinador a Portugal, como também por se tratar de um reencontro contra um clube que já representou.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b09bd51e3878.webp",
+   "data": 1795937380,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "ec7114736f2450c0d3d9bd821f0641c0",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "\"Por aquilo que conheço, Paulo Fonseca vai sair vitorioso do Clássico\"",
+   "resumo_original": "O Clássico deste domingo entre o FC Porto e o Sporting, no Estádio do Dragão, reveste-se de especial importância para Paulo Fonseca, não só por ser o primeiro grande neste na I Liga neste regresso do treinador a Portugal, como também por se tratar de um reencontro contra um clube que já representou.",
+   "traduzido": false
+  },
+  {
+   "titulo": "O onze provável de Paulo Fonseca para o (decisivo) FC Porto-Sporting",
+   "link": "https://www.noticiasaominuto.com/desporto/3091672/o-onze-provavel-de-paulo-fonseca-para-o-decisivo-fc-porto-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Sporting desloca-se, este domingo, às 20h30 (hora de Portugal Continental), ao Estádio do Dragão, para defrontar o FC Porto, naquele que é o encontro mais aguardado da 12.ª jornada da I Liga, e que poderá, inclusive, revelar-se determinante para o sucesso (ou falta) dele, na presente temporada desportiva de 2026/27.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6aefa5860b207.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjM1fX0=",
+   "data": 1795937345,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "bc27b960c83320c9cfa86ddc82a644a7",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "O onze provável de Paulo Fonseca para o (decisivo) FC Porto-Sporting",
+   "resumo_original": "O Sporting desloca-se, este domingo, às 20h30 (hora de Portugal Continental), ao Estádio do Dragão, para defrontar o FC Porto, naquele que é o encontro mais aguardado da 12.ª jornada da I Liga, e que poderá, inclusive, revelar-se determinante para o sucesso (ou falta) dele, na presente temporada desportiva de 2026/27.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Um Clássico de Farioli. O onze provável do FC Porto contra o Sporting",
+   "link": "https://www.noticiasaominuto.com/desporto/3091679/um-classico-de-farioli-o-onze-provavel-do-fc-porto-contra-o-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "É já este domingo, a partir das 20h30 (hora de Portugal Continental), que o Estádio do Dragão vai receber aquele que é o encontro mais aguardado de toda a 12.ª jornada da I Liga, que irá colocar, frente a frente, FC Porto e Sporting, com potenciais consequências diretas no desenrolar da corrida pelo título de campeão nacional.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6aebaf073e3e7.webp",
+   "data": 1795937230,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "d09dfa328ddcadb5e421c34e1dff918c",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Um Clássico de Farioli. O onze provável do FC Porto contra o Sporting",
+   "resumo_original": "É já este domingo, a partir das 20h30 (hora de Portugal Continental), que o Estádio do Dragão vai receber aquele que é o encontro mais aguardado de toda a 12.ª jornada da I Liga, que irá colocar, frente a frente, FC Porto e Sporting, com potenciais consequências diretas no desenrolar da corrida pelo título de campeão nacional.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Adiós a la racha y alarma en la Liga",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/11/29/adios-racha-alarma-liga.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/220743.jpeg",
+   "data": 1795937104,
+   "autor": "Pablo Polo",
+   "categoria": "Real Madrid",
+   "id": "948d534a44b96f749eb910e4e12d2cf6",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Adiós a la racha y alarma en la Liga",
+   "resumo_original": "El Real Madrid cede tras diez triunfos consecutivos y el Barça puede ponerse a seis si gana hoy al Deportivo en Riazor",
+   "traduzido": false
+  },
+  {
+   "titulo": "Ombudsman storms to Japan Cup success!",
+   "link": "https://www.skysports.com/watch/video/13617863/watch-ombudsman-storms-to-japan-cup-success",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-ombudsman-japan-cup_7419322.jpg?20261129072213",
+   "data": 1795936680,
+   "autor": "",
+   "categoria": "Video",
+   "id": "f962941d69ce7a5b173077ccde30f423",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Ombudsman storms to Japan Cup success!",
+   "resumo_original": "Ombudsman bows out in style with an epic performance in the Japan Cup for John and Thady Gosden and Godolphin",
+   "traduzido": false
+  },
+  {
+   "titulo": "Por cá: Dia de \"acerto de contas\" entre FC Porto e Sporting",
+   "link": "https://www.noticiasaominuto.com/desporto/3091948/por-ca-dia-de-acerto-de-contas-entre-fc-porto-e-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "A imprensa desportiva nacional centra, este domingo, todas as atenções naquele que é o encontro 'cabeça de cartaz' da 12.ª jornada da I Liga, que irá colocar, frente a frente, FC Porto (primeiro classificado, com 33 pontos) e Sporting (terceiro, com 24), no Estádio do Dragão, a partir das 20h30 (hora de Portugal Continental).",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0bcf8f05998.webp",
+   "data": 1795936545,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "ee1a73f85c57e57cfea1e95c42ce7886",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Por cá: Dia de \"acerto de contas\" entre FC Porto e Sporting",
+   "resumo_original": "A imprensa desportiva nacional centra, este domingo, todas as atenções naquele que é o encontro 'cabeça de cartaz' da 12.ª jornada da I Liga, que irá colocar, frente a frente, FC Porto (primeiro classificado, com 33 pontos) e Sporting (terceiro, com 24), no Estádio do Dragão, a partir das 20h30 (hora de Portugal Continental).",
+   "traduzido": false
+  },
+  {
+   "titulo": "'El juego por dentro': Los Fulanos, Jon Echaide y Joseba Alzueta, desvelan los secretos del alto rendimiento",
+   "link": "https://www.marca.com/futbol/2026/11/29/juego-fulanos-jon-echaide-joseba-alzueta-desvelan-secretos-alto-rendimiento.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/27/xdX6jWDo_xI.jpeg",
+   "data": 1795936088,
+   "autor": "Diego Acedo",
+   "categoria": "Fútbol",
+   "id": "dd08c4b700e36d5daccb869721ee356d",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "'El juego por dentro': Los Fulanos, Jon Echaide y Joseba Alzueta, desvelan los secretos del alto rendimiento",
+   "resumo_original": "Escúchalo gratis en Spotify, Ivoox, Apple Podcast, Omny, MARCA.com y Radio MARCA",
+   "traduzido": false
+  },
+  {
+   "titulo": "Pochettino não ergue Manchester United: \"É mais difícil do que esperava\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3091945/pochettino-nao-ergue-manchester-united-e-mais-dificil-do-que-esperava#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "Ao fim de três jogos, Mauricio Pochettino continua sem saber o que é vencer no comando técnico do Manchester United. Depois do empate a duas bolas com o Sporting e da pesada derrota sofrida diante do Liverpool, por 4-0, a equipa dos internacionais portugueses Bruno Fernandes e Diogo Dalot foi, este sábado, goleada, uma vez mais, desta feita, pelo Brentford, em pleno Old Trafford, pelo mesmo diferencial.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0bcb9a3a444.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYyLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjo0OX0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTUzLCJjcm9wSGVpZ2h0IjoxNjk1LCJjcm9wWCI6NDI5LCJjcm9wWSI6MH19",
+   "data": 1795936025,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "669b7259f88916652aa01df2d9d0d819",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Pochettino não ergue Manchester United: \"É mais difícil do que esperava\"",
+   "resumo_original": "Ao fim de três jogos, Mauricio Pochettino continua sem saber o que é vencer no comando técnico do Manchester United. Depois do empate a duas bolas com o Sporting e da pesada derrota sofrida diante do Liverpool, por 4-0, a equipa dos internacionais portugueses Bruno Fernandes e Diogo Dalot foi, este sábado, goleada, uma vez mais, desta feita, pelo Brentford, em pleno Old Trafford, pelo mesmo diferencial.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Pre-Match Poser no.55: Can you answer this elite-level football quiz question?",
+   "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-55",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/yhJURgXbNxoQ6EfwtCAZwN-1920-80.png",
+   "data": 1795935600,
+   "autor": "Chris Nee",
+   "categoria": "Quiz",
+   "id": "19384432c14c27918ef35efec09f1a9f",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Pre-Match Poser no.55: Can you answer this elite-level football quiz question?",
+   "resumo_original": "Let's mark the last Sunday of the month with another Pre-Match Poser",
+   "traduzido": false
+  },
+  {
+   "titulo": "Por que os contra-ataques serão cruciais para o Manchester City contra o Arsenal – Pulis",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba03/live/a8ae8b30-ebc2-11f1-a094-5fdc692f3e33.png",
+   "data": 1795935086,
+   "autor": "",
+   "categoria": "",
+   "id": "2e4f285b6a058722fb39aed7d953d254",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+   "resumo_original": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+   "traduzido": true
+  },
+  {
+   "titulo": "A antevisão do FC Porto-Sporting: meu querido inimigo",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-antevisao-do-fc-porto-sporting-meu-querido-inimigo",
+   "resumo": "Elogios adornam clássico de importâncias distintas",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-29-00-41-02-2478262.jpg",
+   "data": 1795934700,
+   "autor": "",
+   "categoria": "Liga Betclic",
+   "id": "c0d8a76293a578272370a91a3479dc88",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "A antevisão do FC Porto-Sporting: meu querido inimigo",
+   "resumo_original": "Elogios adornam clássico de importâncias distintas",
+   "traduzido": false
+  },
+  {
+   "titulo": "FC Porto-Sporting: Clássico é fogo que arde... e pode chamuscar",
+   "link": "https://www.noticiasaominuto.com/desporto/3091352/fc-porto-sporting-classico-e-fogo-que-arde-e-pode-chamuscar#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Estádio do Dragão vai ser palco, ao início da noite deste domingo, daquele que é o encontro mais aguardado de toda a 12.ª jornada da I Liga, que irá colocar, frente a frente, FC Porto e Sporting, num Clássico que é, por tradição, 'escaldante', mas que, neste caso em específico, até pode mesmo vir a chamuscar.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b09966e53ddf.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjI0OH19",
+   "data": 1795934431,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "77c3c64242c765dd08d4b3ada2dbacd3",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "FC Porto-Sporting: Clássico é fogo que arde... e pode chamuscar",
+   "resumo_original": "O Estádio do Dragão vai ser palco, ao início da noite deste domingo, daquele que é o encontro mais aguardado de toda a 12.ª jornada da I Liga, que irá colocar, frente a frente, FC Porto e Sporting, num Clássico que é, por tradição, 'escaldante', mas que, neste caso em específico, até pode mesmo vir a chamuscar.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Real Madrid perde e Mourinho passa-se: \"O árbitro acha que é um fenómeno\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3091942/real-madrid-perde-e-mourinho-passa-se-o-arbitro-acha-que-e-um-fenomeno#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "A série de dez vitórias consecutivas por parte do Real Madrid chegou, este sábado, ao fim, por conta da derrota imposta pelo Alavés, em pleno Santiago Bernabéu, por 1-2, em encontro a contar para a 14.ª jornada de La Liga, que ficou marcada por uma exibição polémica assinada pela equipa de arbitragem liderada por César Soto Grado.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0bc41e0b31b.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjc2OCwiY3JvcEhlaWdodCI6MTM2NiwiY3JvcFgiOjI2NiwiY3JvcFkiOjE4NH19",
+   "data": 1795934104,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "ca81cba8c5dfd6890aab0c1129842220",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Real Madrid perde e Mourinho passa-se: \"O árbitro acha que é um fenómeno\"",
+   "resumo_original": "A série de dez vitórias consecutivas por parte do Real Madrid chegou, este sábado, ao fim, por conta da derrota imposta pelo Alavés, em pleno Santiago Bernabéu, por 1-2, em encontro a contar para a 14.ª jornada de La Liga, que ficou marcada por uma exibição polémica assinada pela equipa de arbitragem liderada por César Soto Grado.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Y cuando caiga Javier Tebas, ¿qué?",
+   "link": "https://www.marca.com/futbol/primera-division/opinion/2026/11/29/caiga-javier-tebas.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b135653276.jpeg",
+   "data": 1795933969,
+   "autor": "Pedro Morata",
+   "categoria": "Primera División",
+   "id": "3b5762d86a050ec10c27cb4a76a5be94",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Y cuando caiga Javier Tebas, ¿qué?",
+   "resumo_original": "Una opinión de Pedro Morata",
+   "traduzido": false
+  },
+  {
+   "titulo": "Julián afina para el Barça",
+   "link": "https://www.marca.com/futbol/atletico/2026/11/29/julian-afina-barca.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b40a9621fe.jpeg",
+   "data": 1795933956,
+   "autor": "David Medina",
+   "categoria": "Atlético",
+   "id": "25bdd6853bf36789210454d5a73352bd",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Julián afina para el Barça",
+   "resumo_original": "Muestra su mejor versión antes de acaparar los focos en el Camp Nou",
+   "traduzido": false
+  },
+  {
+   "titulo": "La séptima del Atlético para ‘apretar’ al Barça",
+   "link": "https://www.marca.com/futbol/atletico/2026/11/29/septima-atletico-apretar-barca.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b3f89c4d64.jpeg",
+   "data": 1795933942,
+   "autor": "David Medina",
+   "categoria": "Atlético",
+   "id": "72ab2e18fb09daab451a10b9d632d3bd",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "La séptima del Atlético para ‘apretar’ al Barça",
+   "resumo_original": "Los de Simeone ya han ganado más partidos fuera de casa que el curso pasado. \"¿Nos jugamos LaLiga? Queda mucho”, dice Kang in",
+   "traduzido": false
+  },
+  {
+   "titulo": "El partido más 'difícil' de Casadó",
+   "link": "https://www.marca.com/futbol/barcelona/2026/11/29/partido-dificil-casado.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0ab958e0c21.jpeg",
+   "data": 1795933925,
+   "autor": "Cristina Navarro",
+   "categoria": "Barcelona",
+   "id": "80c080ed79adafcc20c903b79067081f",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "El partido más 'difícil' de Casadó",
+   "resumo_original": "El medio, cedido al Dépor, no tiene cláusula del miedo y podrá jugar contra 'su' equipo",
+   "traduzido": false
+  },
+  {
+   "titulo": "Brasil ya tiene heredero para Marcelo: \"Me dio consejos para jugar en mi posición\"",
+   "link": "https://www.marca.com/futbol/mundial-sub-17/2026/11/29/brasil-heredero-marcelo-me-dio-consejos-jugar-mi-posicion.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b315856784.jpeg",
+   "data": 1795933816,
+   "autor": "Sergio Rodriguez",
+   "categoria": "Mundial Sub 17",
+   "id": "0e975a2d683aca4cc5274cb79d5cf44e",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Brasil ya tiene heredero para Marcelo: \"Me dio consejos para jugar en mi posición\"",
+   "resumo_original": "Richard Wendel, lateral del Fluminense de 17 años, ha participado directamente en los tres primeros goles de Brasil en el Mundial Sub-17. Su ídolo es el exmadridista, con quien comparte cantera, posición y una historia que comenzó en las pistas de fútbol sala",
+   "traduzido": false
+  },
+  {
+   "titulo": "Una hazaña con acento español: \"Si juego con España, se enfada mi madre; si juego con Dominicana, mi padre\"",
+   "link": "https://www.marca.com/futbol/mundial-sub-17/2026/11/29/hazana-acento-espanol-juego-espana-enfada-mi-madre-juego-dominicana-mi-padre.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b2c8a4a3f2.jpeg",
+   "data": 1795933778,
+   "autor": "Sergio Rodriguez",
+   "categoria": "Mundial Sub 17",
+   "id": "aed46a332fd9f6cc582a171a5093d1dc",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Una hazaña con acento español: \"Si juego con España, se enfada mi madre; si juego con Dominicana, mi padre\"",
+   "resumo_original": "República Dominicana alcanza por primera vez las eliminatorias de un Mundial masculino después de llegar a Catar casi sin preparación. Cuatro futbolistas de clubes españoles, tres de ellos nacidos en España, forman parte de una generación que ya ha hecho historia",
+   "traduzido": false
+  },
+  {
+   "titulo": "Arsenal x Manchester City: o confronto pelo título que provavelmente não importa",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg",
+   "data": 1795933557,
+   "autor": "",
+   "categoria": "",
+   "id": "579da96f1c717d80a2dc9a1047ad0de2",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Arsenal v Man City: The title showdown that probably doesn't matter",
+   "resumo_original": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Jornada de inflexión en la Premier",
+   "link": "https://www.marca.com/futbol/premier-league/2026/11/29/jornada-inflexion-premier.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0af2471acc8.jpeg",
+   "data": 1795932920,
+   "autor": "Rodrigo González",
+   "categoria": "Premier League",
+   "id": "bacfd374fe68ccd164963a9719310aee",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Jornada de inflexión en la Premier",
+   "resumo_original": "Arsenal y Manchester City se cruzan en el Emirates con seis puntos de ventaja para los ‘gunners’ cuando apenas han transcurrido 11 jornadas",
+   "traduzido": false
+  },
+  {
+   "titulo": "Braulio se reencuentra con su Osasuna: Arrasate y Budimir amenazan al Valencia en Mestalla",
+   "link": "https://www.marca.com/futbol/valencia/2026/11/29/braulio-reencuentra-osasuna-arrasate-budimir-amenazan-valencia-mestalla.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b11b5cb6c1.jpeg",
+   "data": 1795932896,
+   "autor": "Fernando Álvarez",
+   "categoria": "Valencia",
+   "id": "857d21f49d9d358e6c0f921b15bb6191",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Braulio se reencuentra con su Osasuna: Arrasate y Budimir amenazan al Valencia en Mestalla",
+   "resumo_original": "El actual director deportivo blanquinegro mide fuerzas ante el club que levantó tras el descenso, hoy dirigido por el técnico vasco, mientras el delantero croata, el fichaje más caro de la historia rojilla, amenaza arriba",
+   "traduzido": false
+  },
+  {
+   "titulo": "Benfica órfão de Barreiro: \"Há Ríos emprestado. Não faz sentido comprar\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3091941/benfica-orfao-de-barreiro-ha-rios-emprestado-nao-faz-sentido-comprar#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "Continuam a fazer-se sentir, no Estádio da Luz, as 'ondas de choque' provocadas pela pesada derrota sofrida na passada quinta-feira, na deslocação à Doosan Arena, ante o Viktoria Plzen, por 4-0, em encontro a contar para a quinta jornada da fase de liga da Liga dos Campeões, onde o meio-campo foi um dos setores mais visados pela crítica.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a9c66f8d473f.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjY0fX0=",
+   "data": 1795932817,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "0bb7a4c442269f1385bb1b9085021440",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Benfica órfão de Barreiro: \"Há Ríos emprestado. Não faz sentido comprar\"",
+   "resumo_original": "Continuam a fazer-se sentir, no Estádio da Luz, as 'ondas de choque' provocadas pela pesada derrota sofrida na passada quinta-feira, na deslocação à Doosan Arena, ante o Viktoria Plzen, por 4-0, em encontro a contar para a quinta jornada da fase de liga da Liga dos Campeões, onde o meio-campo foi um dos setores mais visados pela crítica.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Aursnes chega-se à frente: evolução positiva deixa médio à porta do duelo com o Famalicão",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/aursnes-chega-se-a-frente-evolucao-positiva-deixa-o-medio-a-porta-do-duelo-com-o-famalicao",
+   "resumo": "Norueguês prepara-se para regressar ao lote de convocados de Marco Silva",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-18-57-48-2478169.jpg",
+   "data": 1795932600,
+   "autor": "",
+   "categoria": "Benfica",
+   "id": "c5d32c57ba1a033ccc7ea789c8e91f75",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Aursnes chega-se à frente: evolução positiva deixa médio à porta do duelo com o Famalicão",
+   "resumo_original": "Norueguês prepara-se para regressar ao lote de convocados de Marco Silva",
+   "traduzido": false
+  },
+  {
+   "titulo": "O dia do clássico chega quando o Liverpool recupera a confiança com Iraola",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/803b/live/1bbc2af0-ebc4-11f1-a094-5fdc692f3e33.jpg",
+   "data": 1795932503,
+   "autor": "",
+   "categoria": "",
+   "id": "d5d18ffe9900eb76494727de8cdc2607",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Derby day arrives as Liverpool find belief again with Iraola",
+   "resumo_original": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+   "traduzido": true
+  },
+  {
+   "titulo": "A 3.ª Libertadores de Abel: \"Era melhor treinador. Hoje, sou melhor pai\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3091940/a-3-libertadores-de-abel-era-melhor-treinador-hoje-sou-melhor-pai#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Palmeiras sagrou-se, este sábado, campeão sul-americano, ao levar a melhor sobre o Estudiantes, por 1-0, na tão aguardada final disputada no Estadio Centenario, em Montevideo, no Uruguai, que ficou resolvida por conta de um golo marcado pelo internacional paraguaio Ramón Sosa, à passagem dos 52 minutos.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0bbc288cdbd.webp",
+   "data": 1795931780,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "d430d94c771676870d1a16b26f68e253",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "A 3.ª Libertadores de Abel: \"Era melhor treinador. Hoje, sou melhor pai\"",
+   "resumo_original": "O Palmeiras sagrou-se, este sábado, campeão sul-americano, ao levar a melhor sobre o Estudiantes, por 1-0, na tão aguardada final disputada no Estadio Centenario, em Montevideo, no Uruguai, que ficou resolvida por conta de um golo marcado pelo internacional paraguaio Ramón Sosa, à passagem dos 52 minutos.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Como o Cardiff está mudando a narrativa do clássico de Swansea",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9bdd/live/a1746250-ea6d-11f1-a828-d384c0290f6b.jpg",
+   "data": 1795931543,
+   "autor": "",
+   "categoria": "",
+   "id": "fff49c5c2b89137eaa29fd7ebea92fd3",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "How Cardiff are changing Swansea derby narrative",
+   "resumo_original": "Cardiff City used to be the dysfunctional poor relations in south Wales derbies, but they are changing the narrative with their rivals Swansea City.",
+   "traduzido": true
+  },
+  {
+   "titulo": "A história de Wilkinson levará a uma sexta Copa do Mundo?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6242/live/a0a50270-e4dd-11f1-9cc5-e9713e77fd78.jpg",
+   "data": 1795926751,
+   "autor": "",
+   "categoria": "",
+   "id": "cd07aa45bc6b83e503746f9073d1c122",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Will Wilkinson's story lead to a sixth World Cup?",
+   "resumo_original": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Muralha de aço para travar o dragão: Altimira, Doumbia e Silas Andersen no meio-campo do Sporting",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/muralha-de-aco-para-travar-o-dragao-altimira-doumbia-e-silas-andersen-no-meio-campo-do-sporting",
+   "resumo": "Ba e Irankunda também devem entrar no onze inicial do Sporting",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-16-50-55-2478117.jpg",
+   "data": 1795926000,
+   "autor": "",
+   "categoria": "Sporting",
+   "id": "1ca0f87583b127b12210dc9fe631312e",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Muralha de aço para travar o dragão: Altimira, Doumbia e Silas Andersen no meio-campo do Sporting",
+   "resumo_original": "Ba e Irankunda também devem entrar no onze inicial do Sporting",
+   "traduzido": false
+  },
+  {
+   "titulo": "SAD imune à hecatombe europeia: plano de ataque ao mercado de janeiro inalterado",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/sad-imune-a-hecatombe-europeia-plano-de-ataque-ao-mercado-de-janeiro-inalterado",
+   "resumo": "Derrota expressiva diante do Viktoria Plzen não faz soar os alarmes, mas é preciso avaliar reação da equipa",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-16-41-50-2478114.jpg",
+   "data": 1795922100,
+   "autor": "",
+   "categoria": "Benfica",
+   "id": "a4496782b0f5c13806f5bbd6734894fd",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "SAD imune à hecatombe europeia: plano de ataque ao mercado de janeiro inalterado",
+   "resumo_original": "Derrota expressiva diante do Viktoria Plzen não faz soar os alarmes, mas é preciso avaliar reação da equipa",
+   "traduzido": false
+  },
+  {
+   "titulo": "Dragão vai em busca de fazer história a cores",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/dragao-vai-em-busca-de-fazer-historia-a-cores",
+   "resumo": "Triunfo no clássico vale o melhor arranque na Liga em 54 anos e um lugar no pódio de sempre. Só o Benfica de Eusébio e o dragão de 1939/40 fizeram melhor",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-23-57-57-2478253.jpg",
+   "data": 1795918800,
+   "autor": "",
+   "categoria": "FC Porto",
+   "id": "03aadfdbc4fde175ef053c371f893ae3",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Dragão vai em busca de fazer história a cores",
+   "resumo_original": "Triunfo no clássico vale o melhor arranque na Liga em 54 anos e um lugar no pódio de sempre. Só o Benfica de Eusébio e o dragão de 1939/40 fizeram melhor",
+   "traduzido": false
+  },
+  {
+   "titulo": "Ex-Sporting desolado após perder final da Libertadores: «Era o jogo mais importante da minha vida»",
+   "link": "https://www.record.pt/internacional/competicoes-de-clubes/libertadores/detalhe/ex-sporting-desolado-apos-perder-final-da-libertadores-era-o-jogo-mais-importante-da-minha-vida",
+   "resumo": "Estudiantes perdeu na final da maior prova de clubes da América do Sul com o Palmeiras",
+   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-29-01-04-10-2478265.jpg",
+   "data": 1795915860,
+   "autor": "",
+   "categoria": "Libertadores",
+   "id": "069a63831c2d76163adff2ee70689259",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Ex-Sporting desolado após perder final da Libertadores: «Era o jogo mais importante da minha vida»",
+   "resumo_original": "Estudiantes perdeu na final da maior prova de clubes da América do Sul com o Palmeiras",
+   "traduzido": false
+  },
+  {
+   "titulo": "O triunfo do Palmeiras faz a América do Sul se perguntar como parar o Brasil",
    "link": "https://www.espn.com/soccer/story/_/id/50626687/palmeiras-copa-libertadores-brazil-dominance",
    "resumo": "",
    "imagem": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752740_1296x729_16%2D9.jpg",
@@ -212,7 +1079,7 @@
    "gb": false,
    "titulo_original": "Palmeiras' triumph leaves South America wondering how to stop Brazil",
    "resumo_original": "Palmeiras' fourth Copa Libertadores title marks an eighth consecutive triumph for Brazilian clubs, leaving the rest of South America searching for answers.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Las portadas del día",
@@ -232,7 +1099,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Pochettino warns Man United that 'history' won't prevent relegation",
+   "titulo": "Pochettino alerta o Manchester United de que a \"história\" não impedirá o rebaixamento",
    "link": "https://www.espn.com/soccer/story/_/id/50623568/mauricio-pochettino-man-united-history-relegation",
    "resumo": "",
    "imagem": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752557_1182x665_16%2D9.jpg",
@@ -246,10 +1113,10 @@
    "gb": false,
    "titulo_original": "Pochettino warns Man United that 'history' won't prevent relegation",
    "resumo_original": "Mauricio Pochettino has warned Manchester United that the club is not too big to go down by insisting \"you cannot win only with the badge and with the history.\"",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Jude Bellingham sent off for diving as Real Madrid slump to Alavés defeat",
+   "titulo": "Jude Bellingham foi expulso por simular uma falta enquanto o Real Madrid sofreu uma derrota para o Alavés",
    "link": "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
    "resumo": "",
    "imagem": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752659_1296x729_16%2D9.jpg",
@@ -263,10 +1130,10 @@
    "gb": false,
    "titulo_original": "Jude Bellingham sent off for diving as Real Madrid slump to Alavés defeat",
    "resumo_original": "Jude Bellingham was sent off for diving as Real Madrid slumped to a shock 2-1 home defeat to Alavés in LaLiga on Saturday.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Sources: Cash-strapped USL Super League may drop down to 2nd division",
+   "titulo": "Fontes: A USL Super League, que está com problemas financeiros, pode cair para a 2ª divisão",
    "link": "https://www.espn.com/soccer/story/_/id/50627325/usl-super-league-drop-2nd-division-amid-financial-woes",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0917%2Fr1388003_1296x729_16%2D9.jpg",
@@ -280,10 +1147,10 @@
    "gb": false,
    "titulo_original": "Sources: Cash-strapped USL Super League may drop down to 2nd division",
    "resumo_original": "The USL Super League is considering dropping down to the second division due to financial struggles and has engaged in discussions with U.S. Soccer, the NWSL, and WPSL Pro about a collaborative solution, sources told ESPN.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Bayern captain Kimmich sent off for pulling an opponent's hair",
+   "titulo": "O capitão do Bayern, Kimmich, foi expulso por puxar o cabelo de um adversário",
    "link": "https://www.espn.com/soccer/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull",
    "resumo": "",
    "imagem": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752453_1296x729_16%2D9.jpg",
@@ -297,10 +1164,10 @@
    "gb": false,
    "titulo_original": "Bayern captain Kimmich sent off for pulling an opponent's hair",
    "resumo_original": "Bayern Munich captain Joshua Kimmich was sent off for pulling an opponent's hair during the Bundesliga goalless draw at Hamburg SV on Saturday.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Man United relegation fears increased by humiliating defeat",
+   "titulo": "Os temores de rebaixamento do Manchester United aumentaram com a derrota humilhante",
    "link": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752489_1296x729_16%2D9.jpg",
@@ -314,10 +1181,10 @@
    "gb": false,
    "titulo_original": "Man United relegation fears increased by humiliating defeat",
    "resumo_original": "After being thrashed at home by Brentford, Mauricio Pochettino's side remain 19th in the Premier League and will be bottom if Crystal Palace beat Hull on Sunday.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Ramón Sosa scores the winner as Palmeiras secure fourth Copa Libertadores crown",
+   "titulo": "Ramón Sosa marca o gol da vitória e o Palmeiras conquista seu quarto título da Copa Libertadores",
    "link": "https://www.espn.com/soccer/story/_/id/50626826/ramon-sosa-palmeiras-copa-libertadores-crown",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752731_1296x729_16%2D9.jpg",
@@ -331,10 +1198,10 @@
    "gb": false,
    "titulo_original": "Ramón Sosa scores the winner as Palmeiras secure fourth Copa Libertadores crown",
    "resumo_original": "A surprise starter delivered the winner as Palmeiras beat Estudiantes 1-0 to claim their fourth Copa Libertadores title.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
+   "titulo": "Emery \"um pouco preocupado\" após a sequência de jogos sem vitórias do Aston Villa chegar a sete",
    "link": "https://www.espn.com/soccer/story/_/id/50624953/unai-emery-aston-villa-ipswich",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752623_1296x729_16%2D9.jpg",
@@ -348,7 +1215,7 @@
    "gb": false,
    "titulo_original": "Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
    "resumo_original": "Unai Emery is adamant Aston Villa are going in the right direction, but said he is \"a little bit worried\" about another lead thrown away in the draw at Ipswich.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Corridas ao título emocionantes nas ligas europeias de 'verão'",
@@ -368,7 +1235,7 @@
    "traduzido": true
   },
   {
-   "titulo": "Columbus dumps Miami, Messi from MLS playoffs with stoppage-time winner",
+   "titulo": "O Columbus elimina o Miami e Messi dos playoffs da MLS com gol da vitória nos acréscimos",
    "link": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs",
    "resumo": "",
    "imagem": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752326_1024x576_16%2D9.jpg",
@@ -382,7 +1249,7 @@
    "gb": false,
    "titulo_original": "Columbus dumps Miami, Messi from MLS playoffs with stoppage-time winner",
    "resumo_original": "Defending champions Inter Miami and Lionel Messi were eliminated from the 2026 MLS playoffs after a 1-0 loss against the Columbus Crew in the second game of the Round 1, best-of-three series Friday night.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Jogador de futsal do FC Porto fez queixa de adepto adversário por insultos racistas",
@@ -453,7 +1320,7 @@
    "traduzido": false
   },
   {
-   "titulo": "What Farke is doing right at Leeds United",
+   "titulo": "O que Farke está fazendo certo no Leeds United",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/14b3/live/f6381960-eb87-11f1-a094-5fdc692f3e33.jpg",
@@ -467,10 +1334,10 @@
    "gb": false,
    "titulo_original": "What Farke is doing right at Leeds United",
    "resumo_original": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "How 'clever' Damsgaard picked apart Man Utd",
+   "titulo": "Como Damsgaard, de forma \"inteligente\", desmantelou o Manchester United",
    "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/41d7/live/de7ef2d0-eb87-11f1-99b6-a35a62fa4264.jpg",
@@ -484,7 +1351,7 @@
    "gb": false,
    "titulo_original": "How 'clever' Damsgaard picked apart Man Utd",
    "resumo_original": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El Cartagena muestra su fortaleza en El Pozuelo",
@@ -657,75 +1524,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Deportivo - Barcelona: El Barça se rearma",
-   "link": "https://www.marca.com/futbol/barcelona/2026/11/29/deportivo-barcelona-barca-rearma.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b0d94e3ec1.jpeg",
-   "data": 1795909222,
-   "autor": "Luis Fernando Rojo",
-   "categoria": "Barcelona",
-   "id": "29f70c19071810d4e037d2c21f06f931",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Deportivo - Barcelona: El Barça se rearma",
-   "resumo_original": "Los azulgranas se enfrentan al Dépor con el objetivo de afianzar el liderato",
-   "traduzido": false
-  },
-  {
-   "titulo": "La regla por la que Mourinho pidió la roja para Quique y el desmentido de Denis: \"Estaba de espaldas, no lo vio\"",
-   "link": "https://www.marca.com/futbol/real-madrid/2026/11/29/regla-mourinho-pidio-roja-quique-desmentido-denis-espaldas-vio.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b6608beb98.jpeg",
-   "data": 1795909222,
-   "autor": "Rubén Jiménez",
-   "categoria": "Real Madrid",
-   "id": "50bdcd18c5c72831d0757aaee7e04162",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "La regla por la que Mourinho pidió la roja para Quique y el desmentido de Denis: \"Estaba de espaldas, no lo vio\"",
-   "resumo_original": "El técnico blanco denunció que desde el banquillo del Alavés tiraron dos balones al campo",
-   "traduzido": false
-  },
-  {
-   "titulo": "El Aguilas se desfonda y el Jaén terminó a lo grande",
-   "link": "https://www.marca.com/futbol/primera-rfef/2026/11/29/aguilas-desfonda-jaen-termino-grande.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b65ec6180d.jpeg",
-   "data": 1795909217,
-   "autor": "Redacción MARCA",
-   "categoria": "Primera RFEF",
-   "id": "8acf1970e75679410ede6e80f6b61838",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "El Aguilas se desfonda y el Jaén terminó a lo grande",
-   "resumo_original": "Josema Raigal y Fromsa dieron la vuelta al marcador, aunque el equipo local castigó a los blanquiazules en los últimos instantes",
-   "traduzido": false
-  },
-  {
-   "titulo": "Valencia - Osasuna | La losa de Neville planea en Mestalla: previa, análisis, pronóstico y predicción",
-   "link": "https://www.marca.com/futbol/primera-division/2026/11/29/valencia-osasuna-losa-neville-planea-mestalla-previa-analisis-pronostico-prediccion.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b30e27c170.jpeg",
-   "data": 1795909181,
-   "autor": "Fernando Álvarez",
-   "categoria": "Primera División",
-   "id": "b9b1aa8fd64fd57d0bbfde83e010e239",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Valencia - Osasuna | La losa de Neville planea en Mestalla: previa, análisis, pronóstico y predicción",
-   "resumo_original": "Aguirre lleva tres partidos sin ganar de local y el récord lo tiene el técnico inglés, con cuatro en 2016 • Osasuna encadena cinco derrotas seguidas como visitante",
-   "traduzido": false
-  },
-  {
-   "titulo": "Is Arsenal-Man City still the biggest PL match? What's at stake for both teams",
+   "titulo": "Arsenal x Manchester City ainda é o maior jogo da Premier League? O que está em jogo para as duas equipes",
    "link": "https://www.espn.com/soccer/story/_/id/50612391/arsenal-man-city-preview-premier-league",
    "resumo": "",
    "imagem": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1752114_1296x729_16%2D9.jpg",
@@ -739,24 +1538,7 @@
    "gb": false,
    "titulo_original": "Is Arsenal-Man City still the biggest PL match? What's at stake for both teams",
    "resumo_original": "Arsenal vs. Man City was supposed to be the Premier League's marquee fixture, but it feels anything but in light of City's guilty verdict. What does Sunday's game really mean?",
-   "traduzido": false
-  },
-  {
-   "titulo": "Gilsanz debuta con un merecido triunfo en el banquillo de Unionistas",
-   "link": "https://www.marca.com/futbol/primera-rfef/2026/11/29/gilsanz-debuta-merecido-triunfo-banquillo-unionistas.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b64bbb8489.jpeg",
-   "data": 1795908926,
-   "autor": "Redacción MARCA",
-   "categoria": "Primera RFEF",
-   "id": "1a1088d2b2f49c73b9d6d3cfbf8fa9ea",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Gilsanz debuta con un merecido triunfo en el banquillo de Unionistas",
-   "resumo_original": "El equipo de Manuel Pablo tuvo que jugar con uno menos por la expulsión de Rubén López y encajó dos tantos en acciones de estrategia",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Abel Ferreira chega ao 12.º troféu e reforça estatuto de treinador mais titulado do Palmeiras",
@@ -776,23 +1558,6 @@
    "traduzido": false
   },
   {
-   "titulo": "El Barakaldo minimizó las virtudes de los riojanos",
-   "link": "https://www.marca.com/futbol/primera-rfef/2026/11/29/barakaldo-minimizo-virtudes-riojanos.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b636a96648.jpeg",
-   "data": 1795908628,
-   "autor": "Redacción MARCA",
-   "categoria": "Primera RFEF",
-   "id": "bc516ed64f067ba199a587724f82d728",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "El Barakaldo minimizó las virtudes de los riojanos",
-   "resumo_original": "Un gran gol de Xemi Fernández otorga a los gualdinegros su primer triunfo a domicilio contra la UD Logroñés, segundo clasificado",
-   "traduzido": false
-  },
-  {
    "titulo": "Associação de treinadores elogia demonstração de excelência de Abel",
    "link": "https://www.noticiasaominuto.com/desporto/3091904/taca-libertadores-associacao-de-treinadores-elogia-demonstracao-de-excelencia-de-abel#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "A Associação Nacional de Treinadores de Futebol (ANTF) elogiou hoje a demonstração de excelência do técnico português Abel Ferreira na conquista da terceira Taça Libertadores pelos brasileiros do Palmeiras.",
@@ -807,23 +1572,6 @@
    "gb": false,
    "titulo_original": "Associação de treinadores elogia demonstração de excelência de Abel",
    "resumo_original": "A Associação Nacional de Treinadores de Futebol (ANTF) elogiou hoje a demonstração de excelência do técnico português Abel Ferreira na conquista da terceira Taça Libertadores pelos brasileiros do Palmeiras.",
-   "traduzido": false
-  },
-  {
-   "titulo": "La inferioridad numérica terminó noqueando al Coria",
-   "link": "https://www.marca.com/futbol/primera-rfef/2026/11/29/inferioridad-numerica-termino-noqueando-coria.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b62235bdec.jpeg",
-   "data": 1795908266,
-   "autor": "Redacción MARCA",
-   "categoria": "Primera RFEF",
-   "id": "4ea6a477dff3d0b5d4898051f7ac6139",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "La inferioridad numérica terminó noqueando al Coria",
-   "resumo_original": "El conjunto berciano vence ante un rival que acabó con dos expulsados e iguala momentáneamente con el playoff",
    "traduzido": false
   },
   {
@@ -858,23 +1606,6 @@
    "gb": false,
    "titulo_original": "Papel dos delegados sai reforçado após mais uma ação de formação na FPF Arena Portugal",
    "resumo_original": "Direção federativa regista \"o profissionalismo, discrição e esforço\" de todos os elementos do quadro e promete formação contínua",
-   "traduzido": false
-  },
-  {
-   "titulo": "¿Por qué Mou sustituyó a Arda Güler?",
-   "link": "https://www.marca.com/futbol/real-madrid/opinion/2026/11/29/mou-sustituyo-arda-gueler.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b60cdbf685.jpeg",
-   "data": 1795907845,
-   "autor": "Redacción MARCA",
-   "categoria": "Real Madrid",
-   "id": "ec20bffebf47deda040a512ff0a3fafc",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "¿Por qué Mou sustituyó a Arda Güler?",
-   "resumo_original": "La opinión de José Vicente Hernáez",
    "traduzido": false
   },
   {
@@ -929,23 +1660,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Toni Martínez rompe su sequía en el momento oportuno",
-   "link": "https://www.marca.com/futbol/alaves/2026/11/29/toni-martinez-rompe-sequia-momento-oportuno.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b600e627f1.jpeg",
-   "data": 1795907639,
-   "autor": "Ander Barroso",
-   "categoria": "Alavés",
-   "id": "67754b5db89ca7769a1f06eaa8c1e4a8",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Toni Martínez rompe su sequía en el momento oportuno",
-   "resumo_original": "El murciano hizo su primer gol del curso en Liga en el Santiago Bernabéu",
-   "traduzido": false
-  },
-  {
    "titulo": "Sporting goleia Torreense e continua no topo da Liga Placard",
    "link": "https://www.record.pt/futebol/futsal/detalhe/sporting-goleia-torreense-e-continua-no-topo-da-liga-placard",
    "resumo": "Wesley assinou um hat-trick nos 6-2 do leão",
@@ -960,40 +1674,6 @@
    "gb": false,
    "titulo_original": "Sporting goleia Torreense e continua no topo da Liga Placard",
    "resumo_original": "Wesley assinou um hat-trick nos 6-2 do leão",
-   "traduzido": false
-  },
-  {
-   "titulo": "Quique: \"Las cosas es imposible que sucedan si no las sueñas\"",
-   "link": "https://www.marca.com/futbol/alaves/2026/11/29/quique-cosas-imposible-sucedan-suenas.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b5f07d2f4a.jpeg",
-   "data": 1795907369,
-   "autor": "Ander Barroso",
-   "categoria": "Alavés",
-   "id": "1f0991d3a3b599c4f18f48991ba596e6",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Quique: \"Las cosas es imposible que sucedan si no las sueñas\"",
-   "resumo_original": "El Betis resistió ante el líder, se pone quinto provisional de LaLiga y sueña con la Champions",
-   "traduzido": false
-  },
-  {
-   "titulo": "El audio del VAR tras el penalti a Bellingham: \"Ahí ves que toca el balón y se cae el jugador sin que se perciba ningún contacto\"",
-   "link": "https://www.marca.com/futbol/primera-division/2026/11/29/audio-var-penalti-bellingham-ahi-ves-toca-balon-cae-jugador-perciba-contact-video.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/hLbS21h2rvvtQa5mI.jpeg",
-   "data": 1795907258,
-   "autor": "Javier Mancebo",
-   "categoria": "Primera División",
-   "id": "d3d8ac0b7bc97dc66175956a5057d59a",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "El audio del VAR tras el penalti a Bellingham: \"Ahí ves que toca el balón y se cae el jugador sin que se perciba ningún contacto\"",
-   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1028,23 +1708,6 @@
    "gb": false,
    "titulo_original": "Insólito em Guimarães: árbitro precisou do VAR para anular golo após a bola... lhe bater nas costas",
    "resumo_original": "Ndoye celebrou mas tento foi invalidado devido ao ressalto do esférico no corpo do juiz",
-   "traduzido": false
-  },
-  {
-   "titulo": "Mourinho afea a Soto Grado su hat-trick de rojas a Bellingham, Vinicius y Mbappé: \"El año que viene, Courtois\"",
-   "link": "https://www.marca.com/futbol/real-madrid/2026/11/29/mourinho-afea-soto-grado-hat-trick-rojas-bellingham-vinicius-mbappe-ano-viene-courtois.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b5b9aaea54.jpeg",
-   "data": 1795907089,
-   "autor": "Rubén Jiménez",
-   "categoria": "Real Madrid",
-   "id": "d360e19e23113df2b8db024793aa34fb",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Mourinho afea a Soto Grado su hat-trick de rojas a Bellingham, Vinicius y Mbappé: \"El año que viene, Courtois\"",
-   "resumo_original": "El colegiado ha echado a las tres grandes estrellas blancas en las últimas tres temporadas",
    "traduzido": false
   },
   {
@@ -1099,7 +1762,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Kabayel eyes AJ-Fury winner or unification after WBC heavyweight title defence",
+   "titulo": "Kabayel eyes Fury-AJ winner after WBC heavyweight title defence",
    "link": "https://www.skysports.com/boxing/news/12040/13617843/agit-kabayel-stops-nelson-hysa-in-two-rounds-to-retain-wbc-world-heavyweight-title-in-first-defence-in-dusseldorf",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-agit-kabayel-boxing_7419290.jpg?20261128225319",
@@ -1111,7 +1774,7 @@
    "fonte_nome": "Sky Sports",
    "idioma": "en",
    "gb": false,
-   "titulo_original": "Kabayel eyes AJ-Fury winner or unification after WBC heavyweight title defence",
+   "titulo_original": "Kabayel eyes Fury-AJ winner after WBC heavyweight title defence",
    "resumo_original": "Agit Kabayel retained his WBC heavyweight world title with a second-round stoppage of Nelson Hysa in Dusseldorf.",
    "traduzido": false
   },
@@ -1201,20 +1864,20 @@
    "traduzido": false
   },
   {
-   "titulo": "Mourinho: \"A este árbitro le gusta demostrar su poder, que es un fenómeno\"",
-   "link": "https://www.marca.com/futbol/real-madrid/2026/11/28/mourinho-arbitro-le-gusta-demostrar-fenomeno.html",
+   "titulo": "Real Madrid suffer shock defeat as Bellingham is sent off",
+   "link": "https://www.skysports.com/watch/video/13617849/real-madrid-1-2-alaves-la-liga-highlights",
    "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0b60d73b07d.jpeg",
-   "data": 1795905851,
-   "autor": "Rubén Jiménez",
-   "categoria": "Real Madrid",
-   "id": "abf2c2536b909ab38e8be312750cd541",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-football-laliga-real-madrid_7419288.jpg?20261128224756",
+   "data": 1795905840,
+   "autor": "",
+   "categoria": "Video",
+   "id": "5b773cdb746c4bdf9cf4f8339f50b0e3",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
    "gb": false,
-   "titulo_original": "Mourinho: \"A este árbitro le gusta demostrar su poder, que es un fenómeno\"",
-   "resumo_original": "El entrenador del Real Madrid le deja un recado a Soto Grado tras la derrota ante el Alavés",
+   "titulo_original": "Real Madrid suffer shock defeat as Bellingham is sent off",
+   "resumo_original": "Highlights of the La Liga match between Real Madrid and Alaves.",
    "traduzido": false
   },
   {
@@ -1269,23 +1932,6 @@
    "traduzido": false
   },
   {
-   "titulo": "El Alavés pone una pica en el Bernabéu",
-   "link": "https://www.marca.com/futbol/primera-division/opinion/2026/11/28/alaves-pone-pica-bernabeu.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b576785cbb.jpeg",
-   "data": 1795905446,
-   "autor": "Alfredo Relaño",
-   "categoria": "Primera División",
-   "id": "257db8d33eadf6d0efc004caaa8c9f42",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "El Alavés pone una pica en el Bernabéu",
-   "resumo_original": "'Al otro lado del espejo', una opinión de Alfredo Relaño",
-   "traduzido": false
-  },
-  {
    "titulo": "Vitória SC volta a patinar em casa e empata com o Estrela da Amadora",
    "link": "https://www.noticiasaominuto.com/desporto/3091877/vitoria-sc-volta-a-patinar-em-casa-e-empata-com-o-estrela-da-amadora#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "O Vitória SC desperdiçou a hipóteses de voltar a vencer no campeonato português, ao ceder pontos na receção, na noite deste sábado, ao Estrela da Amadora (1-1), num jogo que foi válido para a jornada 12 da I Liga.",
@@ -1303,24 +1949,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
-   "link": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/5c225f46a2592db28bef2be68278471f2cf06ffa/275_0_3809_3047/master/3809.jpg?width=140&quality=85&auto=format&fit=max&s=112d7922069c6df2c83c0556404b8ead",
-   "data": 1795905308,
-   "autor": "Reuters",
-   "categoria": "La Liga",
-   "id": "aff9497b52c12b9b8ef95df0a193d40c",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
-   "resumo_original": "Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga, ⁠their 10-game ⁠winning ​run in all competitions ending with their first home ⁠defeat this season. Toni ⁠Martínez scored in the first half ​and Ángel Pérez struck in ‌the second before Kylian Mbappé ‌pulled a goal back for José Mourinho’s side. Continue reading...",
-   "traduzido": false
-  },
-  {
-   "titulo": "La Liga condemns racist abuse of Williams brothers",
+   "titulo": "La Liga condena os ataques racistas aos irmãos Williams",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c7a9/live/7add8e70-eb74-11f1-94c8-71bc9a2f4525.jpg",
@@ -1334,7 +1963,7 @@
    "gb": false,
    "titulo_original": "La Liga condemns racist abuse of Williams brothers",
    "resumo_original": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "How much worse can it possibly get for Man Utd?",
@@ -1354,7 +1983,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Watch Saturday's Scottish Premiership highlights",
+   "titulo": "Assista aos melhores momentos do Campeonato Escocês de sábado",
    "link": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0c4d/live/f96d66b0-eb7a-11f1-a094-5fdc692f3e33.jpg",
@@ -1368,41 +1997,7 @@
    "gb": false,
    "titulo_original": "Watch Saturday's Scottish Premiership highlights",
    "resumo_original": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Un triunfo 'Glorioso'",
-   "link": "https://www.marca.com/futbol/alaves/2026/11/28/triunfo-glorioso.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b5297a4ed0.jpeg",
-   "data": 1795904244,
-   "autor": "Ander Barroso",
-   "categoria": "Alavés",
-   "id": "6ee43b2bd0f4b87d43492934f8b96a69",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Un triunfo 'Glorioso'",
-   "resumo_original": "l Alavés llevaba 26 años sin ganar en el Santiago Bernabéu y ayer logró un triunfo de un valor incalculable gracias a un extraordinario ejercicio de resistencia.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Real Madrid 1-2 Deportivo Alavés | Resumen LaLiga",
-   "link": "https://www.marca.com/futbol/primera-division/2026/11/28/real-madrid-1-2-deportivo-alaves-resumen-laliga-video.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/28/6b0b52d2372c5.jpeg",
-   "data": 1795904218,
-   "autor": "Javier Mancebo",
-   "categoria": "Primera División",
-   "id": "4c7dd99a36299cb258e9c2a739a38a58",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Real Madrid 1-2 Deportivo Alavés | Resumen LaLiga",
-   "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Palmeiras, de Abel Ferreira, conquista a Taça Libertadores",
@@ -1422,7 +2017,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Forget January, Man United's fight to avoid relegation starts now",
+   "titulo": "Esqueça janeiro, a luta do Manchester United para evitar o rebaixamento começa agora",
    "link": "https://www.espn.com/soccer/story/_/id/50623674/manchester-united-pochettino-relegation-december",
    "resumo": "",
    "imagem": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752558_1296x729_16%2D9.jpg",
@@ -1436,7 +2031,7 @@
    "gb": false,
    "titulo_original": "Forget January, Man United's fight to avoid relegation starts now",
    "resumo_original": "Mauricio Pochettino has a favorable run of matches to turn his new team's season around, but in the battle for Premier League survival, there is no longer any margin for error",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Inter goleia na receção ao Génova e sobe à vice-liderança da Serie A",
@@ -1493,7 +2088,7 @@
    "titulo": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
    "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
    "resumo": "",
-   "imagem": "https://e2.365dm.com/26/11/1920x1080/skysports-real-madrid-jude_7419263.jpg?20261128215549",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-jude-bellingham-real_7419317.jpg?20261129071719",
    "data": 1795903140,
    "autor": "",
    "categoria": "Liveblog",
@@ -1524,7 +2119,7 @@
    "traduzido": false
   },
   {
-   "titulo": "The USWNT is going to the World Cup. Now the real work begins",
+   "titulo": "A seleção feminina dos EUA vai para a Copa do Mundo. Agora começa o trabalho de verdade",
    "link": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752335_1296x729_16%2D9.jpg",
@@ -1538,7 +2133,7 @@
    "gb": false,
    "titulo_original": "The USWNT is going to the World Cup. Now the real work begins",
    "resumo_original": "The U.S. women's national team's 8-0 demolition of El Salvador on Friday clinched its place in next summer's World Cup, but qualifying was the easy part.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Frustrated Antonelli left unhappy with Mercedes decision",
@@ -1558,7 +2153,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "titulo": "Chelsea pensa em troca de Estevão com o Barça – Fofocas de domingo",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bad/live/ce6bb920-eb85-11f1-99a1-253766e7ad8b.png",
@@ -1572,7 +2167,7 @@
    "gb": false,
    "titulo_original": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
    "resumo_original": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Lusitânia de Lourosa vence Vizela com reviravolta",
@@ -1609,7 +2204,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
+   "titulo": "Ouça: O drama do final da partida no Ibrox coloca o Rangers no topo, enquanto o Saints surpreende o United",
    "link": "https://www.bbc.co.uk/sounds/play/p0pqfswp?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg",
@@ -1623,7 +2218,7 @@
    "gb": false,
    "titulo_original": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
    "resumo_original": "Reaction to Saturday's Premiership matches following a dramatic afternoon.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Rangers 2-1 Falkirk",
@@ -1813,7 +2408,7 @@
    "traduzido": false
   },
   {
-   "titulo": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+   "titulo": "O City e companhia estão se esforçando ao máximo para acompanhar o ritmo do Arsenal na disputa pelo título | Jonathan Wilson",
    "link": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/48a0a39345d08e0689b2e245fa5fb5cf437e91c2/884_3_4361_3489/master/4361.jpg?width=140&quality=85&auto=format&fit=max&s=074c0142598246bd064e57aee159a907",
@@ -1827,10 +2422,10 @@
    "gb": false,
    "titulo_original": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
    "resumo_original": "Recent wobbles aside, Mikel Arteta’s supreme side are widening the gap to Liverpool, Brighton and Sunday’s vexed rivals Two draws in a row. Three draws and a shootout defeat in their past eight games. Three of their past four games have seen a second-half drop-off. Are Arsenal wobbling? Might there actually be some prospect of a title race? It says something for how dominant they have appeared that even slight suggestions they may not be infallible are being seized on in the desperate hope there might be a title race this season. Mikel Arteta may have looked frustrated on the touchline against Borussia Dortmund on Tuesday but his positive words post-match were surely broadly true. It might…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Pochettino's Man Utd in crisis after Brentford battering",
+   "titulo": "O Manchester United de Pochettino está em crise após a goleada do Brentford",
    "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg",
@@ -1844,10 +2439,10 @@
    "gb": false,
    "titulo_original": "Pochettino's Man Utd in crisis after Brentford battering",
    "resumo_original": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Longstaff scores twice as Leeds stay in hunt for Europe",
+   "titulo": "Longstaff marca dois gols enquanto o Leeds continua na disputa por uma vaga na Europa",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5624/live/19946ec0-eb5d-11f1-99b6-a35a62fa4264.jpg",
@@ -1861,10 +2456,10 @@
    "gb": false,
    "titulo_original": "Longstaff scores twice as Leeds stay in hunt for Europe",
    "resumo_original": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Ipswich and Villa extend winless runs with draw",
+   "titulo": "Ipswich e Villa ampliam sequências sem vitórias com empate",
    "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/544b/live/608107e0-eb61-11f1-99b6-a35a62fa4264.jpg",
@@ -1878,7 +2473,7 @@
    "gb": false,
    "titulo_original": "Ipswich and Villa extend winless runs with draw",
    "resumo_original": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
@@ -1898,7 +2493,7 @@
    "traduzido": false
   },
   {
-   "titulo": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+   "titulo": "Futebol europeu: cartão vermelho para Kimmich por puxar cabelo em empate sem gols encerra a má semana do Bayern",
    "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/3e01796247d35372e5ee50417fc58e2df7505ec2/370_5_1064_851/master/1064.jpg?width=140&quality=85&auto=format&fit=max&s=34721f0f800f575493890911bf1fbfd1",
@@ -1912,10 +2507,10 @@
    "gb": false,
    "titulo_original": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
    "resumo_original": "Munich captain sent off in 0-0 at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull, while Schalke were hammered 8-1 at Paderborn . The draw, Bayern’s second in two league games, leaves them a point behind the leaders, Borussia Dortmund, who host Bayer Leverkusen on Sunday. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Lens striker Sima scores five goals in 38 minutes",
+   "titulo": "O atacante do Lens, Sima, marca cinco gols em 38 minutos",
    "link": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3183/live/dc9181e0-eb5f-11f1-9cf7-135cfa88f02c.jpg",
@@ -1928,8 +2523,8 @@
    "idioma": "en",
    "gb": false,
    "titulo_original": "Lens striker Sima scores five goals in 38 minutes",
-   "resumo_original": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
-   "traduzido": false
+   "resumo_original": "Abdallah Sima becomes the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
+   "traduzido": true
   },
   {
    "titulo": "Pochettino reconhece que treinar United é mais difícil do que esperava",
@@ -1949,7 +2544,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Inter Miami's lost identity cost the team, Lionel Messi another shot at MLS Cup",
+   "titulo": "A perda de identidade do Inter Miami custou à equipe e a Lionel Messi mais uma chance na MLS Cup",
    "link": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup",
    "resumo": "",
    "imagem": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752377_1296x729_16%2D9.jpg",
@@ -1963,10 +2558,10 @@
    "gb": false,
    "titulo_original": "Inter Miami's lost identity cost the team, Lionel Messi another shot at MLS Cup",
    "resumo_original": "The holders' bid to retain ended in Round 1 of the playoffs after a season of multiple coaching changes and an over-reliance on their star player.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+   "titulo": "O Brentford busca \"coisas especiais\" depois de encerrar a espera de 89 anos em Old Trafford",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg",
@@ -1980,7 +2575,7 @@
    "gb": false,
    "titulo_original": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
    "resumo_original": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "FC Porto esmaga Benfica e continua 100% vitorioso no Campeonato Betclic",
@@ -2000,7 +2595,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+   "titulo": "Davis conquista um ponto vital para o Ipswich, que buscou o empate duas vezes contra o Aston Villa",
    "link": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/d1ca27d2cc4266258d3edd6a63068fbb1a0a4dcd/365_0_3480_2786/master/3480.jpg?width=140&quality=85&auto=format&fit=max&s=28cf05656b562d8909e89ca54039f54c",
@@ -2014,7 +2609,7 @@
    "gb": false,
    "titulo_original": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
    "resumo_original": "Unai Emery remains adamant that Aston Villa are going in the right direction, but acknowledged he was “a little bit worried” about another lead thrown away in their entertaining 2-2 draw at Ipswich. The result extended Villa’s winless run to seven matches. Villa deservedly went in front twice through Alysson and João Gomes during a one-sided first half, but Emersonn’s smart close-range finish provided a lifeline for the hosts. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Humilhação na Dragão Arena. FC Porto amassa Benfica no Clássico",
@@ -2034,7 +2629,7 @@
    "traduzido": false
   },
   {
-   "titulo": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+   "titulo": "Uma defesa digna de rebaixamento – sem lua de mel no Manchester United para Pochettino",
    "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg",
@@ -2048,7 +2643,7 @@
    "gb": false,
    "titulo_original": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
    "resumo_original": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Chevalier custou 40 milhões, não sai do banco há quase um ano e quer fazer as malas para deixar o PSG em janeiro",
@@ -2119,7 +2714,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Yamal and Rodri fit to return for Barcelona at Deportivo A Coruña",
+   "titulo": "Yamal e Rodri estão aptos para retornar ao Barcelona contra o Deportivo La Coruña",
    "link": "https://www.espn.com/soccer/story/_/id/50620729/lamine-yamal-rodri-barcelona-laliga",
    "resumo": "",
    "imagem": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752386_1296x729_16%2D9.jpg",
@@ -2133,10 +2728,10 @@
    "gb": false,
    "titulo_original": "Yamal and Rodri fit to return for Barcelona at Deportivo A Coruña",
    "resumo_original": "Lamine Yamal and Rodri have both been cleared fit to return to the Barcelona squad for Sunday's LaLiga game away against Deportivo A Coruña.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Fofana booed by Chelsea fans, then booked, subbed off amid ire over interview",
+   "titulo": "Fofana vaiado pelos torcedores do Chelsea, depois recebe cartão amarelo e é substituído em meio à ira por causa de uma entrevista",
    "link": "https://www.espn.com/soccer/story/_/id/50614098/wesley-fofana-chelsea-nottingham-forest-booing",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1752183_1296x729_16%2D9.jpg",
@@ -2150,10 +2745,10 @@
    "gb": false,
    "titulo_original": "Fofana booed by Chelsea fans, then booked, subbed off amid ire over interview",
    "resumo_original": "Chelsea fans booed Wesley Fofana during the early stages of the visit to Nottingham Forest after his controversial unauthorised interview.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Ready for takeoff! U.S. scores 8 to clinch Women's World Cup spot",
+   "titulo": "Prontas para decolar! Os Estados Unidos marcam 8 gols para garantir uma vaga na Copa do Mundo Feminina",
    "link": "https://www.espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752312_1296x729_16%2D9.jpg",
@@ -2167,10 +2762,10 @@
    "gb": false,
    "titulo_original": "Ready for takeoff! U.S. scores 8 to clinch Women's World Cup spot",
    "resumo_original": "The U.S. pummeled El Salvador 8-0 at Texas Health Mansfield Stadium on Friday to qualify for the 2027 Women's World Cup in Brazil.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Arteta: Premier League case should not overshadow Arsenal-Man City",
+   "titulo": "Arteta: o caso da Premier League não deve ofuscar o jogo entre Arsenal e Manchester City",
    "link": "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
    "resumo": "",
    "imagem": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1752047_1296x729_16%2D9.jpg",
@@ -2184,7 +2779,7 @@
    "gb": false,
    "titulo_original": "Arteta: Premier League case should not overshadow Arsenal-Man City",
    "resumo_original": "Arsenal boss Mikel Arteta said he hopes the wait to learn Man City's punishment for breaking Premier League rules does not overshadow Sunday's match.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "All Blacks bite back in Nations Championship dismantling of England",
@@ -2202,6 +2797,23 @@
    "titulo_original": "All Blacks bite back in Nations Championship dismantling of England",
    "resumo_original": "New Zealand bounced back from their record 25-point defeat to England to stun Steve Borthwick's charges a week on with a 26-8 Nations Championship victory at Allianz Stadium Twickenham.",
    "traduzido": false
+  },
+  {
+   "titulo": "\"Todo mundo sente a pressão\": Pochettino admite que os temores de rebaixamento estão afetando o United",
+   "link": "https://www.theguardian.com/football/2026/nov/28/mauricio-pochettino-admits-relegation-fears-affecting-manchester-united-players",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/07532cfd3e916e8d4a687a1f709cddc207ebaa3f/182_0_1828_1462/master/1828.jpg?width=140&quality=85&auto=format&fit=max&s=51396a4b89c52c02490cae5451200bb9",
+   "data": 1795893204,
+   "autor": "Jamie Jackson at Old Trafford",
+   "categoria": "Manchester United",
+   "id": "9f49a485db7587f0fa043c057be86962",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "‘Everyone feels the pressure’: Pochettino admits relegation fears affecting United",
+   "resumo_original": "‘You cannot win only with the badge and the history’ United only team in top four divisions with one win Mauricio Pochettino admitted the pressure of Manchester United being in the relegation zone is affecting players’ ability to perform. Saturday’s 4-0 loss to Brentford at Old Trafford followed last Sunday’s 4-0 defeat at Liverpool in his first match in charge. United began brightly, but folded against Brentford as Callum Wilson scored in the 19th and 32nd minutes, before Kristoffer Ajer and Kevin Schade added to the hosts’ misery on 82 minutes and in added time. Continue reading...",
+   "traduzido": true
   },
   {
    "titulo": "Qatar Grand Prix - Qualifying Highlights",
@@ -2374,7 +2986,7 @@
    "traduzido": false
   },
   {
-   "titulo": "From jeers to European dreams - how Farke transformed Leeds",
+   "titulo": "Das vaias aos sonhos europeus – como Farke transformou o Leeds",
    "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png",
@@ -2388,7 +3000,7 @@
    "gb": false,
    "titulo_original": "From jeers to European dreams - how Farke transformed Leeds",
    "resumo_original": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Davis header levels for Ipswich after Enciso creativity!",
@@ -2459,7 +3071,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+   "titulo": "O Manchester United precisa que este seja seu momento mais sombrio em campo para evitar o impensável | Jonathan Wilson",
    "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/96f8378b52bb86f38ee539b83389b1de016050eb/287_0_2378_1902/master/2378.jpg?width=140&quality=85&auto=format&fit=max&s=947edc5992ef113fc4d9244e4785573a",
@@ -2471,12 +3083,12 @@
    "fonte_nome": "The Guardian",
    "idioma": "en",
    "gb": false,
-   "titulo_original": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+   "titulo_original": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
    "resumo_original": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a roar of welcome, a roar of yearning, a roar of defiance, but not, surely, a roar of expectation. Before long, the television cameras were cutting to Omar Berrada and Jason Wilcox in the stand, glum and glummer, sinking into their coats and trying to ignore the increasingly abusive criticism being hurled at them. By the end, Pochettino was walking off, hope dwindling after a second successive 4-0 defeat in England’s top tier, the worst…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+   "titulo": "Vitória por 4 x 0 sobre o Manchester United é uma sensação \"surreal\" – Andrews",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg",
@@ -2490,7 +3102,7 @@
    "gb": false,
    "titulo_original": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
    "resumo_original": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Farense regressa às vitórias quatro rondas depois e bate União de Leiria",
@@ -2510,7 +3122,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Lampard credits high-flying Leeds after 3-0 loss",
+   "titulo": "Lampard elogia o Leeds, que está em alta, após derrota por 3 x 0",
    "link": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg",
@@ -2524,10 +3136,10 @@
    "gb": false,
    "titulo_original": "Lampard credits high-flying Leeds after 3-0 loss",
    "resumo_original": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Difficult to be positive after Brentford loss - Pochettino",
+   "titulo": "É difícil ser positivo após a derrota para o Brentford – Pochettino",
    "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9049/live/f46a1fb0-eb51-11f1-99a1-253766e7ad8b.jpg",
@@ -2541,7 +3153,7 @@
    "gb": false,
    "titulo_original": "Difficult to be positive after Brentford loss - Pochettino",
    "resumo_original": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Bayern, com Kimmich expulso antes do intervalo, volta a empatar",
@@ -2561,7 +3173,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+   "titulo": "Resumo do campeonato: West Ham encerra sequência sem vitórias, mas perde Bowen por lesão",
    "link": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/b6d3fdffee789895fec47c610636f2f13083d037/850_194_2948_2359/master/2948.jpg?width=140&quality=85&auto=format&fit=max&s=17c28ae055ef30ba40c09783e3be46e6",
@@ -2575,7 +3187,7 @@
    "gb": false,
    "titulo_original": "Championship roundup: West Ham end winless run but lose Bowen to injury",
    "resumo_original": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mavropanos header after 71 minutes denied Stoke the point Mark Robins’ side needed to take over as Championship leaders. But, as welcome as a first victory in seven matches was for West Ham, they must wait anxiously to hear the extent of what appeared to be a right ankle injury to Bowen, which forced the England international to leave the field in discomfort after only 10 minutes. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Bayern, com Kimmich expulso antes do intervalo, volta a empatar na Bundesliga",
@@ -2612,7 +3224,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Europe-chasing Leeds can 'dream big' - Farke",
+   "titulo": "O Leeds, que está na disputa por uma vaga na Europa, pode \"sonhar alto\" – Farke",
    "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5dd9/live/9a30f700-eb4f-11f1-99a1-253766e7ad8b.jpg",
@@ -2626,7 +3238,7 @@
    "gb": false,
    "titulo_original": "Europe-chasing Leeds can 'dream big' - Farke",
    "resumo_original": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "90+9! Naderi scores late winner as Rangers move top",
@@ -2646,7 +3258,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Slegers exits Arsenal amid WSL woes, but who could replace her?",
+   "titulo": "Slegers deixa o Arsenal em meio aos problemas da WSL, mas quem poderia substituí-la?",
    "link": "https://www.espn.com/soccer/story/_/id/50573221/arsenal-renee-slegers-manager-wsl",
    "resumo": "",
    "imagem": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1023%2Fr1735040_1296x729_16%2D9.jpg",
@@ -2660,10 +3272,10 @@
    "gb": false,
    "titulo_original": "Slegers exits Arsenal amid WSL woes, but who could replace her?",
    "resumo_original": "Renee Slegers' successor will be leading one of the biggest clubs in Europe in one of the worst runs of form the club has ever seen.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "How do MLS' European-bred stars adjust to the playoffs?",
+   "titulo": "Como as estrelas da MLS formadas na Europa se adaptam aos playoffs?",
    "link": "https://www.espn.com/soccer/story/_/id/50604609/mls-cup-playoffs-european-soccer-stars",
    "resumo": "",
    "imagem": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1126%2Fr1751674_1296x729_16%2D9.jpg",
@@ -2677,7 +3289,7 @@
    "gb": false,
    "titulo_original": "How do MLS' European-bred stars adjust to the playoffs?",
    "resumo_original": "For MLS' biggest stars, they've spent their careers crowning champions based on the table. For them, adapting to the idea of the playoffs isn't easy.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
@@ -2731,7 +3343,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Transfer rumors, news: Fernandes still looking for way out of Man United",
+   "titulo": "Rumores de transferência, notícias: Fernandes ainda está procurando uma saída do Manchester United",
    "link": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1107%2Fr1742541_1296x729_16%2D9.jpg",
@@ -2745,10 +3357,10 @@
    "gb": false,
    "titulo_original": "Transfer rumors, news: Fernandes still looking for way out of Man United",
    "resumo_original": "Liverpool and Argentina midfielder Alexis Mac Allister is reportedly linked to a move to Real Madrid. Transfer Talk has the latest.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Of the USMNT players linked to Man United, who could help?",
+   "titulo": "Dos jogadores da seleção masculina dos EUA vinculados ao Manchester United, quem poderia ajudar?",
    "link": "https://www.espn.com/soccer/story/_/id/50607825/usmnt-man-united-pochettino-transfers-sign-premier-league-usa",
    "resumo": "",
    "imagem": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0806%2Fr1698479_1296x729_16%2D9.jpg",
@@ -2762,10 +3374,10 @@
    "gb": false,
    "titulo_original": "Of the USMNT players linked to Man United, who could help?",
    "resumo_original": "Now that USMNT manager Mauricio Pochettino has taken over Man United, would it make sense for USMNT players to join their ex-coach?",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "USWNT player ratings: 101/10 Sanchez, Heaps leads by example",
+   "titulo": "Avaliações das jogadoras da seleção feminina dos EUA: 101/10 para Sanchez, Heaps lidera pelo exemplo",
    "link": "https://www.espn.com/soccer/story/_/id/50618277/uswnt-sanchez-hat-trick-world-cup",
    "resumo": "",
    "imagem": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752309_1296x729_16%2D9.jpg",
@@ -2779,10 +3391,10 @@
    "gb": false,
    "titulo_original": "USWNT player ratings: 101/10 Sanchez, Heaps leads by example",
    "resumo_original": "Ashley Sanchez netted a hat trick as the U.S. women's national team topped El Salvador on Friday.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Whose Man Utd days look numbered? Player ratings v Brentford",
+   "titulo": "Quem parece ter os dias contados no Manchester United? Avaliações dos jogadores contra o Brentford",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg",
@@ -2796,10 +3408,10 @@
    "gb": false,
    "titulo_original": "Whose Man Utd days look numbered? Player ratings v Brentford",
    "resumo_original": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+   "titulo": "Manchester United massacrado pelo Brentford na estreia desastrosa de Pochettino em Old Trafford",
    "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/64adb25703d22000b4f33f6855b3beee784ba086/209_0_3557_2848/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b2361c9d8718f844cf3c3ede00902eb1",
@@ -2813,7 +3425,7 @@
    "gb": false,
    "titulo_original": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
    "resumo_original": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless – Callum Wilson’s double preying on the latest Senne Lammens, Lisandro Martínez and Harry Maguire errors and sending them on their way to a memorable triumph. For United, it was the latest in a sorry catalogue of horror shows, from front to back. To paraphrase the famous cricket aphorism: they can’t attack, can’t defend and the midfield is a liability too. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
@@ -2850,7 +3462,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
+   "titulo": "Sean Longstaff marca dois gols e leva o Leeds à vitória sobre o Coventry, que ficou arrasado",
    "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/0b29e92ef8cd081db9486b4898c4ef723cbef28d/139_0_3444_2756/master/3444.jpg?width=140&quality=85&auto=format&fit=max&s=8be704037429c136f5e4915d3c4f284b",
@@ -2864,7 +3476,7 @@
    "gb": false,
    "titulo_original": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
    "resumo_original": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek Coventry. Sean Longstaff’s double after Dominic Calvert-Lewin’s opener were more than enough, although Leeds should have had plenty more. Guided by Daniel Farke’s efficient and effective tactics and careful recruitment, without breaking the bank, they are rapidly becoming one of the league’s least favoured opponents thanks to their physicality and technical ability. They are yet to lose here this season and never looked like relinquishing that statistic on Saturday, as fans start…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Filme de terror continua. Escândalo cresce e United pode cair para último",
@@ -2881,91 +3493,6 @@
    "gb": false,
    "titulo_original": "Filme de terror continua. Escândalo cresce e United pode cair para último",
    "resumo_original": "O pesadelo do Manchester United parece não ter fim à vista. No regresso às competições internas, os red devils foram goleados, no decorrer da tarde deste sábado, na receção ao Brentford, por quatro bolas a zero, em jogo que foi válido para a ronda 12 da Premier League.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Kilmarnock ease fears with thumping win at fellow strugglers St Mirren",
-   "link": "https://www.skysports.com/football/st-mirren-vs-kilmarnock/report/558422",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/11/1920x1080/skysports-cathal-mccarthy-kilmarnock_7419024.jpg?20261128175957",
-   "data": 1795884600,
-   "autor": "",
-   "categoria": "Report",
-   "id": "11ecfffef1f987509bd9ea0be852058b",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Kilmarnock ease fears with thumping win at fellow strugglers St Mirren",
-   "resumo_original": "Kilmarnock eased their relegation fears with a big 4-1 win over fellow strugglers St Mirren in Paisley.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Campbell gets hat-trick as St Johnstone rout Dundee Utd",
-   "link": "https://www.skysports.com/football/dundee-united-vs-st-johnstone/report/558418",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/11/1920x1080/skysports-johnstone-st-josh_7419099.jpg?20261128184650",
-   "data": 1795884600,
-   "autor": "",
-   "categoria": "Report",
-   "id": "b69ade005a63a57c5f513de0ba1eca34",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Campbell gets hat-trick as St Johnstone rout Dundee Utd",
-   "resumo_original": "St Johnstone ran riot against Dundee United, hitting a magnificent seven goals to set a new record for their highest-ever win at Tannadice.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Frick wins first match at Pittodrie as Aberdeen beat Dundee",
-   "link": "https://www.skysports.com/football/aberdeen-vs-dundee/report/558417",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/11/1920x1080/skysports-hicham-mahou-aberdeen_7418997.jpg?20261128175048",
-   "data": 1795884600,
-   "autor": "",
-   "categoria": "Report",
-   "id": "3c050378ea1e232060acdfaa8c657583",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Frick wins first match at Pittodrie as Aberdeen beat Dundee",
-   "resumo_original": "New Aberdeen boss Mario Frick made a winning Pittodrie debut as they beat Dundee 2-0 in an entertaining game played in awful conditions.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Leeds climb into top six with dominant Coventry win",
-   "link": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/11/1920x1080/skysports-sean-longstaff_7418837.jpg?20261128165524",
-   "data": 1795884600,
-   "autor": "",
-   "categoria": "Report",
-   "id": "e598a110336ea76ebf23bef407934054",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Leeds climb into top six with dominant Coventry win",
-   "resumo_original": "Leeds' European push continued in a dominant 3-0 victory over Coventry.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Burnley claim second win of season at free-falling Millwall",
-   "link": "https://www.skysports.com/football/millwall-vs-burnley/report/560706",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-burnley-milwall_7418877.jpg?20261128170716",
-   "data": 1795884300,
-   "autor": "",
-   "categoria": "Report",
-   "id": "3f9fcd11a7d4d1c1886c4a32dbd663ed",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Burnley claim second win of season at free-falling Millwall",
-   "resumo_original": "Jaydon Banel's deflected shot gave Burnley just their second victory of the season in the Sky Bet Championship as they won 1-0 at Millwall, whose own campaign is lurching from bad to worse.",
    "traduzido": false
   },
   {
@@ -3054,7 +3581,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+   "titulo": "Ashley Cole conversa com o Bristol Rovers para seu primeiro trabalho como técnico na Inglaterra",
    "link": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/eab95b37b1e93db39e42b85f4ac280deaf46c44f/0_2702_6750_5400/master/6750.jpg?width=140&quality=85&auto=format&fit=max&s=7f3a8cb927bf32b45c7474bf474097c9",
@@ -3068,7 +3595,7 @@
    "gb": false,
    "titulo_original": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
    "resumo_original": "Steve Evans on the brink after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Serie B with Cesena, is prominent among the candidates to succeed Evans if the League Two club decide to act. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Watch Ipswich Town vs Aston Villa: Live streams and TV info",
@@ -3105,7 +3632,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Swansea close in on Alexandersson as next boss",
+   "titulo": "Swansea se aproxima de Alexandersson como próximo técnico",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/32da/live/2a878c80-eb30-11f1-8c00-ff7035d56586.jpg",
@@ -3119,10 +3646,10 @@
    "gb": false,
    "titulo_original": "Swansea close in on Alexandersson as next boss",
    "resumo_original": "Swansea City are close to agreeing a deal to appoint Freyr Alexandersson as their new head coach.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "England call up Wubben-Moy for World Cup play-off",
+   "titulo": "A Inglaterra convoca Wubben-Moy para a repescagem da Copa do Mundo",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg",
@@ -3136,7 +3663,7 @@
    "gb": false,
    "titulo_original": "England call up Wubben-Moy for World Cup play-off",
    "resumo_original": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Do \"luxo\" ao \"quadrado\" de Paulo Fonseca. As palavras de Farioli",
@@ -3207,24 +3734,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Work in progress but Liverpool find belief again with Iraola",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
-   "data": 1795869386,
-   "autor": "",
-   "categoria": "",
-   "id": "d5d18ffe9900eb76494727de8cdc2607",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Work in progress but Liverpool find belief again with Iraola",
-   "resumo_original": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
+   "titulo": "Jørgen Strand Larsen: \"Meu pai e eu somos melhores amigos desde que eu era criança – isso não vai mudar\"",
    "link": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/3bae52b9612823b998414a14bd9edc60ad5ac927/1818_1043_2948_2358/master/2948.jpg?width=140&quality=85&auto=format&fit=max&s=2379bdfe38ca6c0775d26d6e672f62b7",
@@ -3238,7 +3748,7 @@
    "gb": false,
    "titulo_original": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
    "resumo_original": "Striker determined to raise prostate cancer awareness after father, who scored goals for fun at amateur level in Norway, received terminal diagnosis It is a fresh Friday afternoon at Selhurst Park and, after posing for a couple of pictures in front of the red and blue Holmesdale End, Jørgen Strand Larsen holds a scarf overhead in true new-signing style. This is not the last step before a routine announcement, nor is this a run-of-the-mill club, his manicured moustache a giveaway. The Crystal Palace and Norway striker has joined forces with Prostate Cancer UK to raise awareness of the disease after his father, Atle Wester, was given a terminal diagnosis this year. Strand Larsen arrives after…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "How to watch Leeds United vs Coventry City: FREE streams",
@@ -3513,23 +4023,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Como o Cardiff está mudando a narrativa do clássico de Swansea",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9bdd/live/a1746250-ea6d-11f1-a828-d384c0290f6b.jpg",
-   "data": 1795860472,
-   "autor": "",
-   "categoria": "",
-   "id": "fff49c5c2b89137eaa29fd7ebea92fd3",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "How Cardiff are changing Swansea derby narrative",
-   "resumo_original": "Cardiff City used to be the dysfunctional poor relations in south Wales derbies, but they are changing the narrative with their rivals Swansea City.",
-   "traduzido": true
-  },
-  {
    "titulo": "João Félix explica o que faltou no Atlético, Chelsea, Barcelona e Milan: «Jogar na minha posição faz toda a diferença»",
    "link": "https://www.record.pt/multimedia/videos/detalhe/joao-felix-explica-o-que-faltou-no-atletico-chelsea-barcelona-e-milan-jogar-na-minha-posicao-faz-toda-a-diferenca",
    "resumo": "Jogador do Al Nassr faz retrospetiva da carreira em entrevista exclusiva a Record",
@@ -3581,57 +4074,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Inspetor Record especial clássico: o comparativo entre os desempenhos de FC Porto e Sporting",
-   "link": "https://www.record.pt/futebol/inspetor-record/detalhe/inspetor-record-especial-classico-o-comparativo-entre-os-desempenhos-de-fc-porto-e-sporting",
-   "resumo": "Em véspera de jogo grande na Liga Betclic, analisamos aquilo que pode fazer a diferença no Estádio do Dragão",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-09-04-51-2478067.png",
-   "data": 1795857900,
-   "autor": "",
-   "categoria": "Inspetor Record",
-   "id": "226a540f6a3381a15291eba95090d9c9",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Inspetor Record especial clássico: o comparativo entre os desempenhos de FC Porto e Sporting",
-   "resumo_original": "Em véspera de jogo grande na Liga Betclic, analisamos aquilo que pode fazer a diferença no Estádio do Dragão",
-   "traduzido": false
-  },
-  {
-   "titulo": "João Félix não promete voltar ao Benfica: «Isso é muito bonito, mas é para puxar o saco aos adeptos»",
-   "link": "https://www.record.pt/multimedia/videos/detalhe/joao-felix-nao-promete-voltar-ao-benfica-isso-e-muito-bonito-mas-e-para-puxar-o-saco-aos-adeptos",
-   "resumo": "Jogador do Al Nassr e da Seleção em entrevista exclusiva a Record",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-27-19-14-00-2477989.jpg",
-   "data": 1795857300,
-   "autor": "",
-   "categoria": "Vídeos",
-   "id": "38c9a7d12e5ac4d9c53014dc90289220",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "João Félix não promete voltar ao Benfica: «Isso é muito bonito, mas é para puxar o saco aos adeptos»",
-   "resumo_original": "Jogador do Al Nassr e da Seleção em entrevista exclusiva a Record",
-   "traduzido": false
-  },
-  {
-   "titulo": "Tiago Araújo e o tempo útil de jogo em Portugal: «Há muitas faltas que os árbitros podiam não assinalar»",
-   "link": "https://www.record.pt/internacional/detalhe/tiago-araujo-e-o-tempo-util-de-jogo-em-portugal-ha-muitas-faltas-que-os-arbitros-podiam-nao-assinalar",
-   "resumo": "Em entrevista a Record, o jogador do Gent considera que os jogos na Bélgica são mais \"corridos\" do que em Portugal",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-27-13-14-10-2477887.jpg",
-   "data": 1795857060,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "cb89fbebe837fe646433f14c30d0930d",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Tiago Araújo e o tempo útil de jogo em Portugal: «Há muitas faltas que os árbitros podiam não assinalar»",
-   "resumo_original": "Em entrevista a Record, o jogador do Gent considera que os jogos na Bélgica são mais \"corridos\" do que em Portugal",
-   "traduzido": false
-  },
-  {
    "titulo": "From Gunnersaurus to a giant cucumber: FourFourTwo ranks the 30 greatest football mascots in the world",
    "link": "https://www.fourfourtwo.com/person/coaches-managers/from-gunnersaurus-to-a-giant-cucumber-fourfourtwo-ranks-the-30-greatest-football-mascots-in-the-world",
    "resumo": "",
@@ -3664,57 +4106,6 @@
    "titulo_original": "Sheffield United scout Hearts' McPake - gossip",
    "resumo_original": "Hearts winger linked with Sheffield United as former St Johnstone chairman reveals 49ers approach.",
    "traduzido": true
-  },
-  {
-   "titulo": "Tiago Araújo recorda formação no Benfica: «Gonçalo Ramos nem sempre era titular e jogava a médio»",
-   "link": "https://www.record.pt/internacional/detalhe/tiago-araujo-recorda-formacao-no-benfica-goncalo-ramos-nem-sempre-era-titular-e-jogava-a-medio",
-   "resumo": "Em entrevista a Record, o lateral-esquerdo fala ainda da importância de Renato Paiva no seu crescimento e da convivência com Fernando Chalana",
-   "imagem": "https://cdn.record.pt/images/2026-08/img_220x220uu2026-08-30-17-26-13-2459639.jpg",
-   "data": 1795854840,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "6f7ded92666ce3bf6505bb0febb110f3",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Tiago Araújo recorda formação no Benfica: «Gonçalo Ramos nem sempre era titular e jogava a médio»",
-   "resumo_original": "Em entrevista a Record, o lateral-esquerdo fala ainda da importância de Renato Paiva no seu crescimento e da convivência com Fernando Chalana",
-   "traduzido": false
-  },
-  {
-   "titulo": "Erick e Nuno Dias trocaram de papéis: «Sabes quando vais ser treinador? Nunca!»",
-   "link": "https://www.record.pt/multimedia/videos/detalhe/erick-e-nuno-dias-trocaram-de-papeis-sabes-quando-vais-ser-treinador-nunca",
-   "resumo": "Universal aceitou desafio de Record e nem aqui o treinador do Sporting lhe deu descanso",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-27-17-58-30-2477954.jpg",
-   "data": 1795854600,
-   "autor": "",
-   "categoria": "Vídeos",
-   "id": "020c9b4622cc00cfa946fff98082b1a1",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Erick e Nuno Dias trocaram de papéis: «Sabes quando vais ser treinador? Nunca!»",
-   "resumo_original": "Universal aceitou desafio de Record e nem aqui o treinador do Sporting lhe deu descanso",
-   "traduzido": false
-  },
-  {
-   "titulo": "Tiago Araújo tem o \"sonho\" de jogar na La Liga: «O meu clube favorito é o Real Madrid»",
-   "link": "https://www.record.pt/internacional/detalhe/tiago-araujo-tem-o-sonho-de-jogar-na-la-liga-o-meu-clube-favorito-e-o-real-madrid",
-   "resumo": "Lateral-esquerdo do Gent tem estado em destaque na Bélgica com um grande arranque de temporada",
-   "imagem": "https://cdn.record.pt/images/2026-10/img_220x220uu2026-10-21-17-38-40-2469621.jpg",
-   "data": 1795854060,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "dd92650c3a53d93a69a2fa46d5988af5",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Tiago Araújo tem o \"sonho\" de jogar na La Liga: «O meu clube favorito é o Real Madrid»",
-   "resumo_original": "Lateral-esquerdo do Gent tem estado em destaque na Bélgica com um grande arranque de temporada",
-   "traduzido": false
   },
   {
    "titulo": "Ranking dos maiores especialistas em cobranças de falta da Premier League",
@@ -3955,23 +4346,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Quem sou eu? E os outros quizzes de hoje",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c35y1kgn2l90o?at_medium=RSS&at_campaign=rss",
-   "resumo": "Teste os seus conhecimentos de futebol com o 'Quem sou eu?', o 'Five in Five' e o 'Brainteaser' de hoje.",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "data": 1795849496,
-   "autor": "",
-   "categoria": "",
-   "id": "bcd39a0cd05347a0c469bad5f9f5881e",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Who am I? Plus today's other quizzes",
-   "resumo_original": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "traduzido": true
-  },
-  {
    "titulo": "FourFourTwo's Weekend Crossword 81: Ones, Twos and Threes",
    "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-81",
    "resumo": "",
@@ -4088,57 +4462,6 @@
    "gb": false,
    "titulo_original": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
    "resumo_original": "Santiago Rodríguez strikes in stoppage time to seal win Inter Miami fail to defend 2025 MLS Cup title. Messi retired internationally earlier this year Inter Miami’s quest to defend their MLS Cup title is over. The South Florida side had two gilt-edged chances to take the lead in Game 2 of their best-of-three first-round series against Columbus in the MLS Playoffs on Friday, but missed both of them along with several others, later succumbing to a terrific stoppage-time winner from Santi Rodríguez in a 1-0 win for the Crew. Continue reading...",
-   "traduzido": false
-  },
-  {
-   "titulo": "João Félix: «Quero voltar a uma grande equipa da Europa»",
-   "link": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/joao-felix-quero-voltar-a-uma-grande-equipa-da-europa",
-   "resumo": "Aos 27 anos e com um discurso maduro, João Félix explica o que falhou na carreira, com erros próprios e de outros, e o foco na etapa seguinte ao Al Nassr. E também conta tudo sobre a transferência falhada para o Benfica em 2025",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-00-16-35-2478047.jpg",
-   "data": 1795834860,
-   "autor": "",
-   "categoria": "Arábia Saudita",
-   "id": "e4891f39d8523142b857bfb4be058827",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "João Félix: «Quero voltar a uma grande equipa da Europa»",
-   "resumo_original": "Aos 27 anos e com um discurso maduro, João Félix explica o que falhou na carreira, com erros próprios e de outros, e o foco na etapa seguinte ao Al Nassr. E também conta tudo sobre a transferência falhada para o Benfica em 2025",
-   "traduzido": false
-  },
-  {
-   "titulo": "Artur Moraes recorda passagem pela Chapecoense: «Era impossível não te envolveres com aquela tristeza»",
-   "link": "https://www.record.pt/internacional/detalhe/artur-moraes-recorda-passagem-pela-chapecoense-era-impossivel-nao-te-envolveres-com-aquela-tristeza",
-   "resumo": "Guarda-redes conversou com Record sobre a experiência no emblema brasileiro no pós-acidente",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-27-16-15-24-2477922.jpg",
-   "data": 1795831920,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "eb768402e3ffcdc54e924f12ac3e0cca",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Artur Moraes recorda passagem pela Chapecoense: «Era impossível não te envolveres com aquela tristeza»",
-   "resumo_original": "Guarda-redes conversou com Record sobre a experiência no emblema brasileiro no pós-acidente",
-   "traduzido": false
-  },
-  {
-   "titulo": "Romain e Guzzo falham Sporting",
-   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/maritimo/detalhe/romain-e-guzzo-falham-sporting",
-   "resumo": "Baixas para o próximo jogo da Liga",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-28-00-41-25-2478054.jpg",
-   "data": 1795831320,
-   "autor": "",
-   "categoria": "Marítimo",
-   "id": "931867b829e68463fbd5e32df2e1e442",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Romain e Guzzo falham Sporting",
-   "resumo_original": "Baixas para o próximo jogo da Liga",
    "traduzido": false
   },
   {
@@ -5315,23 +5638,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Best EA Sports FC 27 Black Friday deals available right now",
-   "link": "https://www.fourfourtwo.com/products-kit/best-ea-sports-fc-27-black-friday-deals-available-right-now",
-   "resumo": "",
-   "imagem": "https://cdn.mos.cms.futurecdn.net/U8TkRui8uh2bSBZQW9cnuG-1920-80.jpg",
-   "data": 1795783874,
-   "autor": "Joe Donnohue",
-   "categoria": "Products & Kit",
-   "id": "4390991107aff53ff0af2a40b9f9b1e9",
-   "fonte_id": "fourfourtwo",
-   "fonte_nome": "FourFourTwo",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Best EA Sports FC 27 Black Friday deals available right now",
-   "resumo_original": "Get your hands on a copy of the new EA Sports FC 27 game with these Black Friday deals",
-   "traduzido": false
-  },
-  {
    "titulo": "FC Porto de luto por Juary",
    "link": "https://www.rtp.pt/noticias/fc-porto/fc-porto-de-luto-por-juary_d1782052",
    "resumo": "O FC Porto manifestou pesar pela morte de Juary, aos 67 anos, e homenageou o antigo futebolista brasileiro que marcou o golo da vitória sobre o Bayern Munique na final da Taça dos Campeões Europeus de 1987.",
@@ -5400,40 +5706,6 @@
    "traduzido": false
   },
   {
-   "titulo": "O Ross County tem 102 gols e o melhor início do futebol britânico, mas será que é um conto de fadas?",
-   "link": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/fbb74b30bfbf7bd303f46df766b45a802724a62a/1274_160_6373_5100/master/6373.jpg?width=140&quality=85&auto=format&fit=max&s=657aa215c3183cf18a2c03c394f85c3a",
-   "data": 1795780810,
-   "autor": "Ewan Murray",
-   "categoria": "Ross County",
-   "id": "ec74938336a4fa28e683d4b932ec233e",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
-   "resumo_original": "There is cynicism and jealousy but one of County’s top scorers is 39 as club try to climb leagues again after tumbling It was a vidiprinter moment worthy of a double take. Ross County 1 Cove Rangers 1 (Keir 52). Would Cove, scrapping for survival in Scottish League One, put an unlikely end last Saturday to the most emphatic run in British senior football? Don’t be silly, retorted County; four goals in the closing 17 minutes extended the Dingwall side’s goal difference to plus 45 (for 56, against 11). Played 16, won 14, drawn two. There is as much chance of Mike McCarthy settling down for Christmas dinner with Aaron Rodgers as there is of County missing out on promotion back to Scotland’s…",
-   "traduzido": true
-  },
-  {
-   "titulo": "‘Mauricio Pochettino is an incredible manager – I don’t understand why the US gave him an out on his new four-year contract, it’s left a gaping hole’ American great gives his verdict to FFT after national team coach’s exit to Manchester United",
-   "link": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettino-is-an-incredible-manager-i-dont-understand-why-the-us-gave-him-an-out-on-his-new-four-year-contract-its-left-a-gaping-hole-american-great-gives-his-verdict-to-fft-after-national-team-coachs-exit-to-manchester-united",
-   "resumo": "",
-   "imagem": "https://cdn.mos.cms.futurecdn.net/J9E4DEWngtAYoW2ZmEXHoX-1920-80.jpg",
-   "data": 1795780800,
-   "autor": "Chris Flanagan",
-   "categoria": "Coaches & Managers",
-   "id": "af9cdd5c8c6ddd277438dba54c91fc98",
-   "fonte_id": "fourfourtwo",
-   "fonte_nome": "FourFourTwo",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "‘Mauricio Pochettino is an incredible manager – I don’t understand why the US gave him an out on his new four-year contract, it’s left a gaping hole’ American great gives his verdict to FFT after national team coach’s exit to Manchester United",
-   "resumo_original": "A former US international has had his say on the Argentine's move to Old Trafford",
-   "traduzido": false
-  },
-  {
    "titulo": "McInnes ameniza a \"ansiedade\" enquanto o Rangers busca o primeiro lugar",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnqxvy34wo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -5466,23 +5738,6 @@
    "titulo_original": "Onda de violência dos adeptos do Marseille gera forte indignação",
    "resumo_original": "A polícia da região de Bouches-du-Rhône, em França, informou a agência France Press (AFP) que 12 pessoas búlgaras ficaram feridas, após os incidentes verificados na quinta-feira no Estádio Velódromo, por ocasião do jogo da Liga Europa de futebol.",
    "traduzido": false
-  },
-  {
-   "titulo": "Macron condena a violência em Marselha; Olise aumenta os problemas do Bayern; Últimas notícias da Premier League – futebol ao vivo",
-   "link": "https://www.theguardian.com/football/live/2026/nov/27/premier-league-news-levski-fans-marseille-violence-football",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/806be5f51b1d9788d598b138bb1db94c8d2a78a5/1297_0_3730_2984/master/3730.jpg?width=140&quality=85&auto=format&fit=max&s=38ebc6a5c4b98b606992508fcedd4e90",
-   "data": 1795779984,
-   "autor": "Niall McVeigh (now) and David Tindall (earlier)",
-   "categoria": "Premier League",
-   "id": "74857eb37761e407d77d24338aa96b77",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Macron condemns Marseille violence; Olise adds to Bayern woes; Premier League latest – football live",
-   "resumo_original": "⚽ All the latest football news going into the weekend ⚽ Fixtures | Tables | Ten things to look out for | Mail Niall Let’s stay in quiz mode. Plenty of football questions in our weekly offering. I got the first seven right and then fell apart – a bit like Manchester City. Here’s the latest edition of Premier League: 10 things to look out for this weekend. Before you get to the infographic, a quiz question: which player is the second-top scorer in the Premier League over the last 12 months [Erling Haaland first, obvs]? Continue reading...",
-   "traduzido": true
   },
   {
    "titulo": "Dilema no Manchester United: \"Única maneira é sacrificar Bruno Fernandes\"",
@@ -5636,23 +5891,6 @@
    "titulo_original": "Mali top Group G as Côte d’Ivoire join them in U-17 World Cup knockouts",
    "resumo_original": "Mali finished top of Group G with a perfect record after beating Vietnam 2-0 on Thursday, completing a three-match winning run to reach the knockout rounds of the FIFA U-17 World Cup.",
    "traduzido": false
-  },
-  {
-   "titulo": "O Borussia Dortmund conseguirá finalmente acabar com a espera pelo título? Três grandes perguntas para os líderes da Bundesliga",
-   "link": "https://www.theguardian.com/football/2026/nov/27/borussia-dortmund-bundesliga",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/172d49787f1d6b34a361cfc2b8442dc184d5de93/609_0_3997_3198/master/3997.jpg?width=140&quality=85&auto=format&fit=max&s=ea7c572bfc6cbeb42a1a886a68f41986",
-   "data": 1795773601,
-   "autor": "Graham Ruthven",
-   "categoria": "Borussia Dortmund",
-   "id": "5cdebea3a74719b26d66ce5c03a35dc8",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Can Borussia Dortmund finally end their title wait? Three big questions for Bundesliga leaders",
-   "resumo_original": "Niko Kovac’s team lead the way and, with Bayern Munich wounded, have a golden chance to be German champions for the first time in 15 years Borussia Dortmund’s dreams have a habit of becoming nightmares, like when they somehow handed Bayern Munich the Bundesliga title on the final day of the 2022-23 season. Or when an 89th-minute Arjen Robben goal won the 2013 Champions League final for the same opponents. Whenever Dortmund suffer heartbreak, it usually involves Bayern. As things stand, however, Niko Kovac’s side hold a two-point lead over Bayern at the top of the Bundesliga. Both teams are unbeaten, but Dortmund may be the more stable of the two at the moment, especially with Harry Kane…",
-   "traduzido": true
   },
   {
    "titulo": "Morreu Juary, autor do golo que fez do FC Porto campeão europeu em 1987",
@@ -7304,74 +7542,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Revolução de Marco Silva. Os onzes iniciais para o Plzen-Benfica",
-   "link": "https://www.noticiasaominuto.com/desporto/3090763/revolucao-de-marco-silva-os-onzes-iniciais-para-o-plzen-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Viktoria Plzen e o Benfica anunciaram esta tarde de quinta-feira as equipas titulares do encontro a contar para a quinta jornada da fase de liga única da Liga Europa.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b08587504d51.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjo0Nn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MTA0OSwiY3JvcEhlaWdodCI6MTg2NSwiY3JvcFgiOjg2MCwiY3JvcFkiOjB9fQ==",
-   "data": 1795710724,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "bdf5505587c47e4fdb219c04f58770d1",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Revolução de Marco Silva. Os onzes iniciais para o Plzen-Benfica",
-   "resumo_original": "O Viktoria Plzen e o Benfica anunciaram esta tarde de quinta-feira as equipas titulares do encontro a contar para a quinta jornada da fase de liga única da Liga Europa.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Bruno Pinheiro: \"Ter os adeptos do nosso lado é sempre um ponto a favor\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3090753/treinador-do-academico-espera-jogo-interessante-contra-o-alverca#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador do Académico de Viseu considerou hoje que a receção ao Alverca, da 12.ª jornada da I Liga portuguesa de futebol, vai ser interessante, tendo em conta as qualidades do adversário.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b085350735d5.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjE0N30sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6NTgyLCJjcm9wWSI6MH19",
-   "data": 1795707718,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "8c1c2f72da3aad2216543640e1af7e3c",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Bruno Pinheiro: \"Ter os adeptos do nosso lado é sempre um ponto a favor\"",
-   "resumo_original": "O treinador do Académico de Viseu considerou hoje que a receção ao Alverca, da 12.ª jornada da I Liga portuguesa de futebol, vai ser interessante, tendo em conta as qualidades do adversário.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Dérbi do Funchal já aquece: \"É um jogo especial, mas...\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3090746/i-liga-tecnico-do-nacional-diz-que-derbi-com-maritimo-e-um-jogo-diferente-e-especial#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador do Nacional afirmou hoje os jogadores já \"sentem a atmosfera\" diferente do dérbi madeirense com o Marítimo, em antevisão ao jogo de abertura da 12.ª jornada da I Liga de futebol, na sexta-feira.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6957cef907867.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjg4fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjE3MDcsImNyb3BYIjo5ODMsImNyb3BZIjowfX0=",
-   "data": 1795707433,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "6980e4b7aaa279e826c358128ca60222",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Dérbi do Funchal já aquece: \"É um jogo especial, mas...\"",
-   "resumo_original": "O treinador do Nacional afirmou hoje os jogadores já \"sentem a atmosfera\" diferente do dérbi madeirense com o Marítimo, em antevisão ao jogo de abertura da 12.ª jornada da I Liga de futebol, na sexta-feira.",
-   "traduzido": false
-  },
-  {
-   "titulo": "AVB ataca Rui Costa e Sporting: \"No campeonato das virgens ofendidas...\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3090730/avb-ataca-rui-costa-e-sporting-no-campeonato-das-virgens-ofendidas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "André Villas-Boas fez uso do seu espaço de opinião no editorial da revista Dragões do mês de novembro, publicada esta quinta-feira, para tecer duras críticas aos rivais Benfica e Sporting.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b084bc3adbe9.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjE3OX0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6NzU0LCJjcm9wWSI6MH19",
-   "data": 1795706246,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "425b1555a9066a3b33ae492cadc0d08a",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "AVB ataca Rui Costa e Sporting: \"No campeonato das virgens ofendidas...\"",
-   "resumo_original": "André Villas-Boas fez uso do seu espaço de opinião no editorial da revista Dragões do mês de novembro, publicada esta quinta-feira, para tecer duras críticas aos rivais Benfica e Sporting.",
-   "traduzido": false
-  },
-  {
    "titulo": "Os palpites de Sutton contra o baterista dos Kings of Leon, Nathan Followill",
    "link": "https://www.bbc.co.uk/sport/football/articles/c3n0l29lrr27o?at_medium=RSS&at_campaign=rss",
    "resumo": "O especialista de futebol da BBC Sport Chris Sutton desafia o baterista dos Kings of Leon, Nathan Followill, com os seus palpites para os jogos da Premier League deste fim de semana.",
@@ -7404,74 +7574,6 @@
    "titulo_original": "Lammens - the Man Utd goalkeeper under scrutiny like never before",
    "resumo_original": "Manchester United goalkeeper Senne Lammens made two major mistakes in the 2-2 draw with Sporting - could Mauricio Pochettino drop his goalkeeper?",
    "traduzido": true
-  },
-  {
-   "titulo": "\"Marítimo-Nacional? Se não estivéssemos motivados, era profissão errada\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3090714/i-liga-tecnico-do-maritimo-sente-equipa-motivada-para-enfrentar-nacional#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "\"Se o grupo não estava motivado para fazer este jogo, então é porque estávamos na profissão errada. A equipa ganhou a confiança depois da partida contra o Desportivo de Chaves [para a Taça de Portugal]. [...] Senti durante a semana que a equipa está bem viva e que quer muito jogar este jogo\", afirmou o técnico neerlandês na antevisão ao encontro de sexta-feira, a ter lugar no Estádio do Marítimo, no Funchal, a partir das 20:15.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a7f31b0d8b8f.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMTEwLCJjcm9wSGVpZ2h0Ijo2MjQsImNyb3BYIjowLCJjcm9wWSI6MzYzfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo0NjIsImNyb3BIZWlnaHQiOjgyMSwiY3JvcFgiOjQzMSwiY3JvcFkiOjIxNX19",
-   "data": 1795704826,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "b4fd1a3c91917cc6cd1677df7672578a",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "\"Marítimo-Nacional? Se não estivéssemos motivados, era profissão errada\"",
-   "resumo_original": "\"Se o grupo não estava motivado para fazer este jogo, então é porque estávamos na profissão errada. A equipa ganhou a confiança depois da partida contra o Desportivo de Chaves [para a Taça de Portugal]. [...] Senti durante a semana que a equipa está bem viva e que quer muito jogar este jogo\", afirmou o técnico neerlandês na antevisão ao encontro de sexta-feira, a ter lugar no Estádio do Marítimo, no Funchal, a partir das 20:15.",
-   "traduzido": false
-  },
-  {
-   "titulo": "FIFA alvo de ciberataque que acedeu a \"informações pessoais e comerciais\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3090709/fifa-vitima-de-ciberataque-que-acedeu-a-informacoes-pessoais-e-comerciais#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "\"A FIFA está a trabalhar em estreita colaboração com as autoridades competentes, incluindo forças de segurança\", informou o organismo sediado em Zurique, na Suíça, em comunicado enviado à agência noticiosa norte-americana The Associated Press, sem revelar a data em que ocorreu o ciberataque, nem especificar qual a informação retirada dos seus sistemas.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_68e7da1753a27.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjV9fQ==",
-   "data": 1795704638,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "e54ba7c2fd7876e29e657e44eb2adc97",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "FIFA alvo de ciberataque que acedeu a \"informações pessoais e comerciais\"",
-   "resumo_original": "\"A FIFA está a trabalhar em estreita colaboração com as autoridades competentes, incluindo forças de segurança\", informou o organismo sediado em Zurique, na Suíça, em comunicado enviado à agência noticiosa norte-americana The Associated Press, sem revelar a data em que ocorreu o ciberataque, nem especificar qual a informação retirada dos seus sistemas.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Bola de Ouro. Só dois receberam votos de CR7 e Messi... e um é português",
-   "link": "https://www.noticiasaominuto.com/desporto/3090699/bola-de-ouro-so-dois-receberam-votos-de-cr7-e-messi-e-um-e-portugues#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "No dia em que se assinala a entrega da Bola de Ouro a Harry Kane, internacional inglês do Bayern Munique, a France Football desvenda alguns dos segredos mais bem guardados do troféu, nomeadamente, no que diz respeito ao sempre discutido processo de votação das várias categorias.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_615ec1a33911e.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjk2MCwiY3JvcEhlaWdodCI6MTcwNywiY3JvcFgiOjQxOCwiY3JvcFkiOjB9fQ==",
-   "data": 1795704099,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "637bae3d6678d580c626f651455346d6",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Bola de Ouro. Só dois receberam votos de CR7 e Messi... e um é português",
-   "resumo_original": "No dia em que se assinala a entrega da Bola de Ouro a Harry Kane, internacional inglês do Bayern Munique, a France Football desvenda alguns dos segredos mais bem guardados do troféu, nomeadamente, no que diz respeito ao sempre discutido processo de votação das várias categorias.",
-   "traduzido": false
-  },
-  {
-   "titulo": "\"Roubo\". Rio Ferdinand enumera 3 lances em que o Sporting foi beneficiado",
-   "link": "https://www.noticiasaominuto.com/desporto/3090685/roubo-rio-ferdinand-enumera-3-lances-em-que-o-sporting-foi-beneficiado#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Rio Ferdinand recorreu, esta quinta-feira, ao seu próprio canal de YouTube, intitulado ' Rio Ferdinand Presents ', para publicar um vídeo no qual não poupa nas críticas tecidas a Szymon Marciniak, que acusa de ter prejudicado de forma clara o 'seu' Manchester United, no empate a duas bolas com o Sporting.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b083d5db7d31.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MTE0LCJjcm9wWSI6Nzl9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjc2OCwiY3JvcEhlaWdodCI6MTM2NiwiY3JvcFgiOjY3OCwiY3JvcFkiOjM1fX0=",
-   "data": 1795702145,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "f82dfec02644632b0eed4924ad6961af",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "\"Roubo\". Rio Ferdinand enumera 3 lances em que o Sporting foi beneficiado",
-   "resumo_original": "Rio Ferdinand recorreu, esta quinta-feira, ao seu próprio canal de YouTube, intitulado ' Rio Ferdinand Presents ', para publicar um vídeo no qual não poupa nas críticas tecidas a Szymon Marciniak, que acusa de ter prejudicado de forma clara o 'seu' Manchester United, no empate a duas bolas com o Sporting.",
-   "traduzido": false
   },
   {
    "titulo": "O treinador americano com licenciatura em matemática que faz história na LaLiga",
@@ -7522,23 +7624,6 @@
    "gb": false,
    "titulo_original": "Abel Ferreira pode voltar a fazer História na Taça Libertadores",
    "resumo_original": "Abel Ferreira está pela quarta vez na final da Taça Libertadores, em busca do terceiro título, no duelo de sábado com os argentinos do Estudiantes, e do quinto sucesso de um treinador português desde 2019.",
-   "traduzido": false
-  },
-  {
-   "titulo": "\"O Benfica é o maior clube de Portugal\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3090641/o-benfica-e-o-maior-clube-de-portugal#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Em dia de encontro entre Viktoria Plzen e Benfica, a contar para a quinta jornada da fase de liga da Liga Europa, Karel Poborsky concedeu uma extensa entrevista à checa Radiozurnál Sport, na qual 'passou a limpo' as três épocas passadas de águia ao peito, entre 1997 e 2001, ao cabo das quais somou 17 golos e 23 assistências nos 112 encontros oficiais em que foi utilizado.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6aecf5177e2e5.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjo4fX0=",
-   "data": 1795697918,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "7d921bc6c69950e7677a740eca60140c",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "\"O Benfica é o maior clube de Portugal\"",
-   "resumo_original": "Em dia de encontro entre Viktoria Plzen e Benfica, a contar para a quinta jornada da fase de liga da Liga Europa, Karel Poborsky concedeu uma extensa entrevista à checa Radiozurnál Sport, na qual 'passou a limpo' as três épocas passadas de águia ao peito, entre 1997 e 2001, ao cabo das quais somou 17 golos e 23 assistências nos 112 encontros oficiais em que foi utilizado.",
    "traduzido": false
   },
   {
@@ -7642,57 +7727,6 @@
    "titulo_original": "BBC Women's Football Weekly",
    "resumo_original": "Three Lionesses join Ellen, Ben & Em ahead of their 2027 World Cup play-off final.",
    "traduzido": true
-  },
-  {
-   "titulo": "UEFA esclarece arbitragens polémicas nos jogos de Sporting e FC Porto",
-   "link": "https://www.noticiasaominuto.com/desporto/3090573/uefa-esclarece-arbitragens-polemicas-nos-jogos-de-sporting-e-fc-porto#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Tal como tem vindo a ser hábito, desde o arranque da nova temporada desportiva de 2026/27, a UEFA recorreu, ao início da manhã desta quinta-feira, às plataformas oficiais para esclarecer a intervenção do VAR nos encontros da quinta jornada da fase de liga da Liga dos Campeões, que contou com polémica naqueles em que estiveram em cena ambos os representantes portugueses.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b08101b022bc.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjY1fX0=",
-   "data": 1795691662,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "207bbbc48d4743e027d6dda584ba3dd0",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "UEFA esclarece arbitragens polémicas nos jogos de Sporting e FC Porto",
-   "resumo_original": "Tal como tem vindo a ser hábito, desde o arranque da nova temporada desportiva de 2026/27, a UEFA recorreu, ao início da manhã desta quinta-feira, às plataformas oficiais para esclarecer a intervenção do VAR nos encontros da quinta jornada da fase de liga da Liga dos Campeões, que contou com polémica naqueles em que estiveram em cena ambos os representantes portugueses.",
-   "traduzido": false
-  },
-  {
-   "titulo": "FC Porto está atento a Santiago Sandoval, mas concorrência assusta",
-   "link": "https://www.noticiasaominuto.com/desporto/3090558/fc-porto-esta-atento-a-santiago-sandoval-mas-concorrencia-assusta#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto terá demonstrado interesse na aquisição de Santiago Sandoval, jogador que, aos 19 anos de idade, é já apontado como uma das maiores promessas do futebol mexicano, ao ponto de desfrutar do estatuto de titular indiscutível do Chivas, equipa orientada pelo ex-internacional argentino Gabriel Milito.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b080a8ae1611.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjI2fX0=",
-   "data": 1795690241,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "ddfb487e5e4efc35447f719afde233c0",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "FC Porto está atento a Santiago Sandoval, mas concorrência assusta",
-   "resumo_original": "O FC Porto terá demonstrado interesse na aquisição de Santiago Sandoval, jogador que, aos 19 anos de idade, é já apontado como uma das maiores promessas do futebol mexicano, ao ponto de desfrutar do estatuto de titular indiscutível do Chivas, equipa orientada pelo ex-internacional argentino Gabriel Milito.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Percurso 100% vitorioso do FC Porto testado pelo pressionado Sporting",
-   "link": "https://www.noticiasaominuto.com/desporto/3090541/i-liga-percurso-100-vitorioso-do-fc-porto-testado-pelo-pressionado-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Com 11 vitórias a abrir a I Liga, o campeão nacional pode afastar praticamente o Sporting da luta pelo título, uma vez que o triunfo deixava os 'leões' a 12 pontos do topo, com o Benfica, que recebe o Famalicão na segunda-feira, a estar a cinco pontos dos 'dragões'.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_69eb935e5b641.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjE3Mn19",
-   "data": 1795688196,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "c5175e93fc62a10dc6f03b77570aa548",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Percurso 100% vitorioso do FC Porto testado pelo pressionado Sporting",
-   "resumo_original": "Com 11 vitórias a abrir a I Liga, o campeão nacional pode afastar praticamente o Sporting da luta pelo título, uma vez que o triunfo deixava os 'leões' a 12 pontos do topo, com o Benfica, que recebe o Famalicão na segunda-feira, a estar a cinco pontos dos 'dragões'.",
-   "traduzido": false
   },
   {
    "titulo": "Análise do VAR: porque é que o Man United devia ter marcado contra o Sporting",
@@ -9937,40 +9971,6 @@
    "titulo_original": "Portugal na final do torneio de futsal dos Jogos Olímpicos da Juventude",
    "resumo_original": "A selecção portuguesa de futsal masculino apurou-se para a final da prova dos Jogos Olímpicos da Juventude que decorrem em Dacar, no Senegal. Portugal venceu por 2-0 o Afeganistão e vai agora medir forças com a Argentina que derrotou Marrocos por 4-2.",
    "traduzido": false
-  },
-  {
-   "titulo": "Os 'Impromovíveis': os campeões de liga alemães que não podem subir",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko?at_medium=RSS&at_campaign=rss",
-   "resumo": "O futebol alemão enfrenta uma conta que não bate certo: quatro vagas de promoção para cinco campeões de liga.",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d16/live/5df4b650-bcbf-11f1-810a-9579202680fa.jpg",
-   "data": 1790923069,
-   "autor": "",
-   "categoria": "",
-   "id": "2ed5781796b78ec43028d2ced0e58774",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "The Unpromotables: Germany's league champions who can't go up",
-   "resumo_original": "German football is grappling with a sum that doesn't add up - four promotion spots for five league champions.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Os amadores que venceram três finais de Wembley seguidas",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&at_campaign=rss",
-   "resumo": "Sabe-se que o Manchester City de Pep Guardiola ganhou quatro Taças da Liga seguidas entre 2018 e 2021, mas outro clube conseguiu o hat-trick de troféus primeiro.",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d58b/live/3b41aaf0-bb16-11f1-bc1f-3f186ca4140c.jpg",
-   "data": 1790748448,
-   "autor": "",
-   "categoria": "",
-   "id": "abd513a8a33e5e7f4875378acdef7c9c",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "The part-timers who won three Wembley finals in a row",
-   "resumo_original": "You probably knew Pep Guardiola's Manchester City won four League Cups on the bounce between 2018 and 2021 – but another side did the silverware hat-trick first.",
-   "traduzido": true
   }
  ]
 }
