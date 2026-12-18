@@ -1,5 +1,5 @@
 window.FOOTGW = {
- "atualizado_em": 1797561421,
+ "atualizado_em": 1797583480,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 1,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@ window.FOOTGW = {
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 62,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "total": 63,
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -53,8 +53,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,7 +64,7 @@ window.FOOTGW = {
    "ok": false,
    "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 90,
-   "ultima_tentativa": 1797561421,
+   "ultima_tentativa": 1797583480,
    "ultimo_sucesso": 1797537475
   },
   "record": {
@@ -75,8 +75,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 6,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,8 +130,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 8,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1797561421,
-   "ultimo_sucesso": 1797561421
+   "ultima_tentativa": 1797583480,
+   "ultimo_sucesso": 1797583480
   }
  },
  "itens": [
@@ -179,6 +179,635 @@ window.FOOTGW = {
    "titulo_original": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "resumo_original": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "traduzido": true
+  },
+  {
+   "titulo": "FC Porto e Benfica com deslocações difíceis antes do Natal",
+   "link": "https://www.noticiasaominuto.com/desporto/3101792/fc-porto-e-benfica-com-deslocacoes-dificeis-antes-do-natal#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1e591bf3ccc.webp",
+   "data": 1797583263,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "17596f31d25c42f06adb24a3694071bb",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "FC Porto e Benfica com deslocações difíceis antes do Natal",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Oficial: Everton Cebolinha renova com o Santos",
+   "link": "https://www.record.pt/internacional/paises/brasil/detalhe/oficial-everton-cebolinha-renova-com-o-santos",
+   "resumo": "Ex-Benfica prolonga vínculo com o peixe até dezembro de 2029",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-18-08-17-02-2482596.jpg",
+   "data": 1797581839,
+   "autor": "",
+   "categoria": "Brasil",
+   "id": "f18df11500d5e5ad9a41bf7e5728d368",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Oficial: Everton Cebolinha renova com o Santos",
+   "resumo_original": "Ex-Benfica prolonga vínculo com o peixe até dezembro de 2029",
+   "traduzido": false
+  },
+  {
+   "titulo": "92 de 92: Rotherham \"caótico\" luta para parar de cair",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg",
+   "data": 1797581728,
+   "autor": "",
+   "categoria": "",
+   "id": "95ef9223789f616559a72150819f7392",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+   "resumo_original": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
+   "traduzido": true
+  },
+  {
+   "titulo": "\"Que venha o rebaixamento\" – por que alguns torcedores do Manchester United querem o descenso",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
+   "data": 1797581629,
+   "autor": "",
+   "categoria": "",
+   "id": "cb9f4ec54e4f53f3b971ec60f68b2b40",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "'Bring on relegation' - why some Man Utd fans want the drop",
+   "resumo_original": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+   "traduzido": true
+  },
+  {
+   "titulo": "Caldo entornado no Al Hilal. Jogadores pegam-se e têm de ser separados",
+   "link": "https://www.noticiasaominuto.com/desporto/3101779/caldo-entornado-no-al-hilal-jogadores-pegam-se-e-tem-de-ser-separados#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b24ea4be4b96.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMDQ1LCJjcm9wSGVpZ2h0Ijo1ODgsImNyb3BYIjoyNywiY3JvcFkiOjYwN319",
+   "data": 1797581500,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "41bc2e1b9464a2440f3d50687779507c",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Caldo entornado no Al Hilal. Jogadores pegam-se e têm de ser separados",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Endrick y su agente van a la guerra",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-agente-guerra.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2024/12/19/C.jpeg",
+   "data": 1797581261,
+   "autor": "Pablo Polo",
+   "categoria": "Real Madrid",
+   "id": "8120fc27a784d6759682e05e503ad9f0",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Endrick y su agente van a la guerra",
+   "resumo_original": "El delantero sigue los consejos de Frederico Pena buscando una salida, pero el Madrid no cede por ahora y no va hacer un culebrón de este caso",
+   "traduzido": false
+  },
+  {
+   "titulo": "O atacante brasileiro Endrick quer deixar o Real Madrid",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg",
+   "data": 1797580960,
+   "autor": "",
+   "categoria": "",
+   "id": "4b171d85fb90c4323dcc534a34741d20",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Brazil striker Endrick wants to leave Real Madrid",
+   "resumo_original": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+   "traduzido": true
+  },
+  {
+   "titulo": "Nick Cushing pode não fazer o coração bater mais forte, mas é uma escolha segura para o Arsenal | Tom Garry",
+   "link": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/2c346f2a0629904b1d5ce8d8094f8726a666d7b3/0_0_5501_4401/master/5501.jpg?width=140&quality=85&auto=format&fit=max&s=650bd50059c88a7774f0a83b15521414",
+   "data": 1797580804,
+   "autor": "Tom Garry",
+   "categoria": "Arsenal Women",
+   "id": "64fe7430851604a627a2550209903327",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+   "resumo_original": "Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware From the moment it became clear Arsenal were searching for a head coach, Nick Cushing was on the top of their wishlist for one key reason: Women’s Super League experience. His CV features six major trophies and extensive exposure to major domestic cup finals and made Arsenal believe he can deliver the silverware they crave. Arsenal have reportedly paid a release clause of $1.1m (£860,000) to Denver Summit, with whom he was under contract until 2028. To spend such a significant sum on a head coach, in the context of expenditure in the women’s game, is a strong statement. With it…",
+   "traduzido": true
+  },
+  {
+   "titulo": "\"O futebol nunca é linear\": Jaidon Anthony fala sobre o futebol de gaiola em Hackney, o jogo pelas pontas e o Brentford",
+   "link": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/4138a46a0c5d66f9f69401ce416cc61f690bd389/1353_135_5484_4388/master/5484.jpg?width=140&quality=85&auto=format&fit=max&s=57ddc56d82e0e0c708e12a01f88e89de",
+   "data": 1797580802,
+   "autor": "Jacob Steinberg",
+   "categoria": "Brentford",
+   "id": "b770d0092ca6517ba5de41622fe693d4",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+   "resumo_original": "Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really struggled physically,” Anthony says on a grey afternoon at Brentford’s training ground. “I was about 5ft 5in and very skinny. I was always quite good technically and managed that way. But as you’re growing up you need that physicality and my body hadn’t adapted. Obviously, I didn’t know if I was going to have a growth spurt, so it was about learning how to adapt my game. I thought I’d done…",
+   "traduzido": true
+  },
+  {
+   "titulo": "Ouça: drama de treinadores, sonhos de títulos e vilões de Natal",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pty0jr?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0pty0k2.jpg",
+   "data": 1797580800,
+   "autor": "",
+   "categoria": "",
+   "id": "b8d610ec8317b55fc6a79a62be025614",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Listen: Managerial drama, title dreams and Christmas villains",
+   "resumo_original": "Dundee's manager hunt, Motherwell's struggles and do Hearts have title ambitions?",
+   "traduzido": true
+  },
+  {
+   "titulo": "Sherrock: I'm more determined, motivated and confident ahead of Worlds",
+   "link": "https://www.skysports.com/darts/news/12040/13622170/world-darts-championship-fallon-sherrock-more-determined-motivated-and-confident-ahead-of-alexandra-palace-return",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/23/03/1920x1080/skysports-fallon-sherrock-darts_6093010.jpg?20230318160039",
+   "data": 1797580800,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "f882561c4d2a8843588d8b01fc2fc395",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Sherrock: I'm more determined, motivated and confident ahead of Worlds",
+   "resumo_original": "Fallon Sherrock says she is feeling \"more determined, motivated and confident\" ahead of her World Championship first-round clash with Keane Barry at Alexandra Palace on Friday.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+   "link": "https://www.skysports.com/football/news/12040/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-eric-cantona-doc_7435320.jpg?20261217102309",
+   "data": 1797580800,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "1e91a9bcbab2e05e0cebd81bb88390ee",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+   "resumo_original": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+   "traduzido": false
+  },
+  {
+   "titulo": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
+   "link": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/7LRHxTGrTK2trLswQsyvLk-1920-80.jpg",
+   "data": 1797580800,
+   "autor": "AbuBakar Siddiq",
+   "categoria": "Competition",
+   "id": "76a5a894689998439bbe0e2100683af8",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
+   "resumo_original": "FourFourTwo's dedicated FPL columnist, and one of the top players in the world, BigManBakar gives his Free Hit Best XI for GW16",
+   "traduzido": false
+  },
+  {
+   "titulo": "Do abraço de Farioli ao sorriso de Samu. A festa do FC Porto em Leiria",
+   "link": "https://www.noticiasaominuto.com/desporto/3101770/do-abraco-de-farioli-ao-sorriso-de-samu-a-festa-do-fc-porto-em-leiria#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b24e6c3c6d45.webp",
+   "data": 1797580651,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "dddeb42a47767a9cf81b2cefd55b1e9c",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Do abraço de Farioli ao sorriso de Samu. A festa do FC Porto em Leiria",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "El futbolista de pesadilla que forzó su venta bebiendo chupitos de ron antes de entrenar para oler a alcohol",
+   "link": "https://www.marca.com/futbol/liga-francesa/2026/12/18/futbolista-pesadilla-forzo-venta-bebiendo-chupitos-ron-entrenar-oler-alcohol.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2025/07/29/68880a2931e3b.jpeg",
+   "data": 1797580601,
+   "autor": "Enrique Corbella",
+   "categoria": "Liga Francesa",
+   "id": "3dde62ddd62929ad18fa0ff4901f0ed5",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "El futbolista de pesadilla que forzó su venta bebiendo chupitos de ron antes de entrenar para oler a alcohol",
+   "resumo_original": "Dimitri Payet bebía uno o dos chupitos de ron blanco antes de las sesiones de entrenamiento del West Ham United, con el fin de desprender olor a alcohol y forzar así su salida del club",
+   "traduzido": false
+  },
+  {
+   "titulo": "Robert Moreno y su nuevo reto como seleccionador en Corea del Sur: \"Quiero avasallar al rival\"",
+   "link": "https://www.marca.com/futbol/2026/12/18/robert-moreno-nuevo-reto-seleccionador-corea-sur-quiero-avasallar-rival.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b24e3ab0599e.jpeg",
+   "data": 1797579840,
+   "autor": "EFE (Agencia)",
+   "categoria": "Fútbol",
+   "id": "876116f69fcfcd92a39b914063b12a16",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Robert Moreno y su nuevo reto como seleccionador en Corea del Sur: \"Quiero avasallar al rival\"",
+   "resumo_original": "El técnico español fue presentado como nuevo seleccionador del combinado asiático",
+   "traduzido": false
+  },
+  {
+   "titulo": "Das coisas estranhas em Leiria a um Samu que salvou o FC Porto na Taça",
+   "link": "https://www.noticiasaominuto.com/desporto/3101649/das-coisas-estranhas-em-leiria-a-um-samu-que-salvou-o-fc-porto-na-taca#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b24633cbaa61.webp?crop_params=eyJzdGFtcCI6eyJjYXRlZ29yeSI6ImRlc3BvcnRvIiwibGFiZWwiOiJub3Rhc19kb19qb2dvIiwiY29sb3IiOiJwcmV0byIsInBvc2l0aW9uIjoiYm90dG9tLWxlZnQifX0=",
+   "data": 1797579549,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "d4ded912c0d5eef535e6a8e64107da7e",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Das coisas estranhas em Leiria a um Samu que salvou o FC Porto na Taça",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Benfica viu-se grego, mas encontrou quartos a dançar ao 'Tondela'",
+   "link": "https://www.noticiasaominuto.com/desporto/3101668/benfica-viu-se-grego-mas-encontrou-quartos-a-dancar-ao-tondela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2470d4a35e8.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjIyMn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MTA3NSwiY3JvcEhlaWdodCI6MTkxMSwiY3JvcFgiOjg1MCwiY3JvcFkiOjB9LCJzdGFtcCI6eyJjYXRlZ29yeSI6ImRlc3BvcnRvIiwibGFiZWwiOiJub3Rhc19kb19qb2dvIiwiY29sb3IiOiJwcmV0byIsInBvc2l0aW9uIjoiYm90dG9tLWxlZnQifX0=",
+   "data": 1797579535,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "f942caad9210f11542e05c3e45a37b52",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Benfica viu-se grego, mas encontrou quartos a dançar ao 'Tondela'",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Samu tem golo no sapatinho",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/samu-tem-golo-no-sapatinho",
+   "resumo": "Avançado do FC Porto resolve pelo segundo jogo seguido e volta a bisar quase um ano depois",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-18-01-57-26-2482592.jpg",
+   "data": 1797579360,
+   "autor": "",
+   "categoria": "FC Porto",
+   "id": "37550817110e30351ee1f45485e248c5",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Samu tem golo no sapatinho",
+   "resumo_original": "Avançado do FC Porto resolve pelo segundo jogo seguido e volta a bisar quase um ano depois",
+   "traduzido": false
+  },
+  {
+   "titulo": "South Africa begin reply to England's 372 all out in first Test LIVE!",
+   "link": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-marques-ackerman_7414537.jpg?20261123150229",
+   "data": 1797579000,
+   "autor": "",
+   "categoria": "Liveblog",
+   "id": "4da5ed29ae8f5a2557d52291c295583e",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "South Africa begin reply to England's 372 all out in first Test LIVE!",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Vignal de olho no cargo de treinador principal do Dundee – rumores",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eb85/live/386d9900-fab4-11f1-857b-116d6e26972c.png",
+   "data": 1797578922,
+   "autor": "",
+   "categoria": "",
+   "id": "40b1ef9f0340834969be8b7ec3b78f81",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Vignal eyes Dundee head coach job - gossip",
+   "resumo_original": "Gregory Vignal wants to be Dundee head coach, while Neil Lennon would never rule out another Celtic return as Aalborg are linked with St Mirren's Eseosa Sule.",
+   "traduzido": true
+  },
+  {
+   "titulo": "José Peseiro: «Ricardo Horta conquistou respeito»",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/jose-peseiro-ricardo-horta-conquistou-respeito",
+   "resumo": "Treinador do Al Ula respondeu a perguntas de Record sobre o capitão do Sp. Braga",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-18-01-41-52-2482590.jpg",
+   "data": 1797578640,
+   "autor": "",
+   "categoria": "Sp. Braga",
+   "id": "2e09e7b4a8cd9667f8702d27c0eb9ef9",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "José Peseiro: «Ricardo Horta conquistou respeito»",
+   "resumo_original": "Treinador do Al Ula respondeu a perguntas de Record sobre o capitão do Sp. Braga",
+   "traduzido": false
+  },
+  {
+   "titulo": "É hora de comprar os atacantes do Chelsea? Dilemas da 16ª rodada do FPL",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f3a8/live/78c8d5e0-fa33-11f1-83aa-1be806eb3ef7.png",
+   "data": 1797577881,
+   "autor": "",
+   "categoria": "",
+   "id": "fa9506d21628d03c221f84e87439fedc",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+   "resumo_original": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Leeds United nearly sacked Daniel Farke days after promotion but 18 months on he has them eyeing Europe",
+   "link": "https://www.fourfourtwo.com/person/coaches-managers/leeds-united-nearly-sacked-daniel-farke-days-after-promotion-but-18-months-on-he-has-them-eyeing-europe",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/DNpXQUVCm2aoSnDDcQQqVE-1920-80.jpg",
+   "data": 1797577200,
+   "autor": "Greg Lea",
+   "categoria": "Coaches & Managers",
+   "id": "c537f2563927190dff85986fdf4ad7a9",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Leeds United nearly sacked Daniel Farke days after promotion but 18 months on he has them eyeing Europe",
+   "resumo_original": "The Whites have become one of the toughest nuts to crack in the Premier League",
+   "traduzido": false
+  },
+  {
+   "titulo": "Rafael Nel pressiona Paulo Fonseca e abre debate no Sporting",
+   "link": "https://www.noticiasaominuto.com/desporto/3101075/rafael-nel-pressiona-paulo-fonseca-e-abre-debate-no-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b239db1e42ef.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6NDMyLCJjcm9wWSI6MTJ9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjg0NSwiY3JvcEhlaWdodCI6MTUwMiwiY3JvcFgiOjExNjgsImNyb3BZIjowfX0=",
+   "data": 1797577123,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "92d7e497267aee74c82f5f97989c1663",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Rafael Nel pressiona Paulo Fonseca e abre debate no Sporting",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "A infalível epopeia de um deus grego: Pavlidis iguala Magnusson no top3 de artilheiros estrangeiros do Benfica",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/a-infalivel-epopeia-de-um-deus-grego-pavlidis-iguala-magnusson-no-top3-de-artilheiros-estrangeiros-do-benfica",
+   "resumo": "Atacante bisou diante do Tondela e chegou aos 87 golos pelos encarnados",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-17-23-36-24-2482559.jpg",
+   "data": 1797576480,
+   "autor": "",
+   "categoria": "Benfica",
+   "id": "d0cd1f8331ac62dd07734c6d047a6a5e",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "A infalível epopeia de um deus grego: Pavlidis iguala Magnusson no top3 de artilheiros estrangeiros do Benfica",
+   "resumo_original": "Atacante bisou diante do Tondela e chegou aos 87 golos pelos encarnados",
+   "traduzido": false
+  },
+  {
+   "titulo": "Error inaudito del portero español Fran Vieites: encaja gol a los siete segundos... tras el saque de su equipo",
+   "link": "https://www.marca.com/futbol/liga-portuguesa/2026/12/18/error-inaudito-portero-espanol-fran-vieites-encaja-gol-siete-segundos-saque-equip-video.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/huMDI1h9DB8g50iI8.jpeg",
+   "data": 1797576242,
+   "autor": "Enrique Corbella",
+   "categoria": "Liga Portuguesa",
+   "id": "b11b27c75f671eecf64a26d88900a965",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Error inaudito del portero español Fran Vieites: encaja gol a los siete segundos... tras el saque de su equipo",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Thierry Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
+   "link": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b24d45608582.jpeg",
+   "data": 1797576198,
+   "autor": "Enrique Corbella",
+   "categoria": "Barcelona",
+   "id": "89dd80773fd26bf824ef9dbd9df22236",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Thierry Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
+   "resumo_original": "\"Entre las máquinas de cardio y las mancuernas, es Henry contra Henry. Su imponente físico es la mejor prueba de cuánto disfruta de este desafío\"",
+   "traduzido": false
+  },
+  {
+   "titulo": "Quem sou eu? E os outros quizzes de hoje",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
+   "resumo": "Teste os seus conhecimentos de futebol com o 'Quem sou eu?', o 'Five in Five' e o 'Brainteaser' de hoje.",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "data": 1797575474,
+   "autor": "",
+   "categoria": "",
+   "id": "b1436f2ac5d32a8a6754911db5bbb15f",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Who am I? Plus today's other quizzes",
+   "resumo_original": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Marco Silva avisa Benfica: \"Não pode ser sempre Prestianni e Pavlidis\"",
+   "link": "https://www.noticiasaominuto.com/desporto/3101729/marco-silva-avisa-benfica-nao-pode-ser-sempre-prestianni-e-pavlidis#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b12a92aa6407.webp",
+   "data": 1797573977,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "c749f74e37bd5b1bbd9f90f5e315d01a",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Marco Silva avisa Benfica: \"Não pode ser sempre Prestianni e Pavlidis\"",
+   "resumo_original": "",
+   "traduzido": false
+  },
+  {
+   "titulo": "Mardle: Price will be 'livid' after shock defeat to Smith",
+   "link": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
+   "resumo": "",
+   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-gerwyn-price_7436198.jpg?20261217224756",
+   "data": 1797573600,
+   "autor": "",
+   "categoria": "Article/Blog",
+   "id": "92a8499226c82c273ee22f3d5e2b507c",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Mardle: Price will be 'livid' after shock defeat to Smith",
+   "resumo_original": "Sky Sports Darts ' Wayne Mardle says Gerwyn Price will be \"livid\" after his shock defeat to Raymond Smith in the first round of the World Championship.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Purdy lifts rampant 49ers to win over Chargers",
+   "link": "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-brock-purdy-49ers_7436254.jpg?20261218062306",
+   "data": 1797573600,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "36066c1ad6a325bb51760a0eb0e416f5",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Purdy lifts rampant 49ers to win over Chargers",
+   "resumo_original": "Brock Purdy threw for three touchdowns to lift his tally to a career-high 32 on the season as the San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Susto en la Conference: el portero internacional Svedkauskas pierde el conocimiento tras un golpe",
+   "link": "https://www.marca.com/futbol/conference-league/2026/12/18/susto-conference-portero-internacional-svedkauskas-pierde-conocimiento-golpe.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b24c78509644.jpeg",
+   "data": 1797572762,
+   "autor": "Enrique Corbella",
+   "categoria": "Conference League",
+   "id": "68bd852f7aed863e866b0fcbeead74ff",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Susto en la Conference: el portero internacional Svedkauskas pierde el conocimiento tras un golpe",
+   "resumo_original": "En un balón dividido el portero Svedkauskas sufre un choque y al caer pierde el conocimiento",
+   "traduzido": false
+  },
+  {
+   "titulo": "Raúl no quiere repetir la historia: el Oviedo tiene los mismos puntos que el que se quedó a un paso de Primera",
+   "link": "https://www.marca.com/futbol/oviedo/2026/12/18/raul-quiere-repetir-historia-oviedo-puntos-quedo-paso-primera.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b241472b886b.jpeg",
+   "data": 1797570815,
+   "autor": "Chisco García",
+   "categoria": "Oviedo",
+   "id": "6160d5242c563410040a4cb1c4babe3a",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Raúl no quiere repetir la historia: el Oviedo tiene los mismos puntos que el que se quedó a un paso de Primera",
+   "resumo_original": "El técnico busca en Tenerife su primera victoria a domicilio y la quinta de los azules, tantas como lograron en toda la Liga regular 2023-24",
+   "traduzido": false
+  },
+  {
+   "titulo": "Netflix hace de oro a la FIFA con el contrato deportivo más costoso de su historia: 4.000 millones por dos Mundiales",
+   "link": "https://www.marca.com/futbol/mundial/2026/12/18/netflix-firma-mundial-futbol-contrato-deportivo-costoso-historia-4-000-millones.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b24b389c1ac8.jpeg",
+   "data": 1797567405,
+   "autor": "Enrique Corbella",
+   "categoria": "Mundial",
+   "id": "aa813338f22407b1b353d548b39bec97",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Netflix hace de oro a la FIFA con el contrato deportivo más costoso de su historia: 4.000 millones por dos Mundiales",
+   "resumo_original": "Netflix será la plataforma exclusiva en Estados Unidos para ver la Copa Mundial de la FIFA 2030 y 2034. Todos los partidos estarán disponibles en inglés y español",
+   "traduzido": false
+  },
+  {
+   "titulo": "La FIFA nombra Francisco Barbosa, exfiscal general de Colombia, como consejero de Infantino",
+   "link": "https://www.marca.com/futbol/2026/12/18/fifa-nombra-francisco-barbosa-exfiscal-general-colombia-consejero-infantino.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b24b15b6ed8b.jpeg",
+   "data": 1797566820,
+   "autor": "Enrique Corbella",
+   "categoria": "Fútbol",
+   "id": "c2fe146aa0c2c7257a3886ca0d533c9b",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "La FIFA nombra Francisco Barbosa, exfiscal general de Colombia, como consejero de Infantino",
+   "resumo_original": "\"Barbosa aporta una amplísima experiencia internacional en asuntos jurídicos, relaciones institucionales y cooperación internacional, así como en el mundo académico\"",
+   "traduzido": false
+  },
+  {
+   "titulo": "Presságios positivos no Famalicão para Ricardo Silva",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/pressagios-positivos-no-famalicao-para-ricardo-silva",
+   "resumo": "Treinador dos famalicenses bateu o pé ao FC Porto como treinador e jogador",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-13-18-44-43-2481397.jpg",
+   "data": 1797566700,
+   "autor": "",
+   "categoria": "Famalicão",
+   "id": "458beb31785a0323dbea1f2f7fa823ec",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Presságios positivos no Famalicão para Ricardo Silva",
+   "resumo_original": "Treinador dos famalicenses bateu o pé ao FC Porto como treinador e jogador",
+   "traduzido": false
   },
   {
    "titulo": "Samu: «Sinto-me cada vez melhor, mas ainda não estou a 100 por cento»",
@@ -421,7 +1050,7 @@ window.FOOTGW = {
   {
    "titulo": "Das críticas aos rufias do FC Porto ao manto verde. Varandas abre o livro",
    "link": "https://www.noticiasaominuto.com/desporto/3101670/varandas-ironico-durante-algum-tempo-falou-se-do-manto-verde#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Discurso inicial : \"Primeiro, agradecer por mais uma grande noite de Sporting. Mas gostaria também de relembrar que esta gala é num ano marcante para o Sporting. 120 anos de história, de Sporting neste País. Gostaria de agradecer a todos os premiados, sejam eles atletas, treinadores, coordenadores, dirigentes, sócios. Muito obrigado por elevarem o nome do Sporting Clube de Portugal e muito obrigado por todo o empenho, dedicação e entrega. Este é um ano especial. Não há muitas instituições ou clubes que possam dizer que têm 120 anos de história e de vida. Mas nós podemos dizer que também temos 120 anos de princípios. Não precisámos de ninguém, de nenhuma pressão, de nenhum movimento. Apenas…",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a1bf8c30fc8f.webp",
    "data": 1797550567,
    "autor": "",
@@ -432,7 +1061,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Das críticas aos rufias do FC Porto ao manto verde. Varandas abre o livro",
-   "resumo_original": "Discurso inicial : \"Primeiro, agradecer por mais uma grande noite de Sporting. Mas gostaria também de relembrar que esta gala é num ano marcante para o Sporting. 120 anos de história, de Sporting neste País. Gostaria de agradecer a todos os premiados, sejam eles atletas, treinadores, coordenadores, dirigentes, sócios. Muito obrigado por elevarem o nome do Sporting Clube de Portugal e muito obrigado por todo o empenho, dedicação e entrega. Este é um ano especial. Não há muitas instituições ou clubes que possam dizer que têm 120 anos de história e de vida. Mas nós podemos dizer que também temos 120 anos de princípios. Não precisámos de ninguém, de nenhuma pressão, de nenhum movimento. Apenas…",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -472,7 +1101,7 @@ window.FOOTGW = {
   {
    "titulo": "Centralização. Liga revela que respondeu às questões feitas pelo Benfica",
    "link": "https://www.noticiasaominuto.com/desporto/3101673/liga-responde-as-10-questoes-do-benfica-sobre-centralizacao-audiovisual#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Liga Portuguesa de Futebol Profissional (LPFP) respondeu às 10 questões colocadas pelo Benfica sobre a centralização dos direitos audiovisuais das I e II Ligas, disse hoje fonte oficial do organismo, um dia antes do prazo estipulado pelo clube.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_68000427539fe.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ5LCJjcm9wSGVpZ2h0IjoxMTUzLCJjcm9wWCI6MCwiY3JvcFkiOjE0NH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6NzY4LCJjcm9wSGVpZ2h0IjoxMzY2LCJjcm9wWCI6MTA2MywiY3JvcFkiOjB9fQ==",
    "data": 1797550192,
    "autor": "",
@@ -483,13 +1112,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Centralização. Liga revela que respondeu às questões feitas pelo Benfica",
-   "resumo_original": "A Liga Portuguesa de Futebol Profissional (LPFP) respondeu às 10 questões colocadas pelo Benfica sobre a centralização dos direitos audiovisuais das I e II Ligas, disse hoje fonte oficial do organismo, um dia antes do prazo estipulado pelo clube.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "\"O Benfica foi ao banco e o Ricardo Costa não tem o banco do Benfica\"",
    "link": "https://www.noticiasaominuto.com/desporto/3101677/o-benfica-foi-ao-banco-e-o-ricardo-costa-nao-tem-o-banco-do-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Análise : \"Quero agradecer aos adeptos do Tondela. Estavam com a mesma ilusão que nós em campo. Resumindo o jogo, sentimos que fomos uma equipa capaz, com alma e entreajuda. Adorei ver a equipa na primeira parte, pelo domínio e pela estratégia. Conseguimos fazer um golo e estivemos por cima do jogo. Na segunda parte, as coisas iam mudar. O Benfica teve de ir ao banco e o Ricardo Costa não tem o banco do Benfica, porque seria mais competitivo. Mas é dar os parabéns ao Benfica pela qualidade dos seus jogadores, que são fora do normal e desequilibraram na segunda parte. O resultado é um pouco excessivo.\"",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2465cd1dc58.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYzLCJjcm9wSGVpZ2h0IjoxNDQyLCJjcm9wWCI6LTEsImNyb3BZIjowfX0=",
    "data": 1797550105,
    "autor": "",
@@ -500,7 +1129,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "\"O Benfica foi ao banco e o Ricardo Costa não tem o banco do Benfica\"",
-   "resumo_original": "Análise : \"Quero agradecer aos adeptos do Tondela. Estavam com a mesma ilusão que nós em campo. Resumindo o jogo, sentimos que fomos uma equipa capaz, com alma e entreajuda. Adorei ver a equipa na primeira parte, pelo domínio e pela estratégia. Conseguimos fazer um golo e estivemos por cima do jogo. Na segunda parte, as coisas iam mudar. O Benfica teve de ir ao banco e o Ricardo Costa não tem o banco do Benfica, porque seria mais competitivo. Mas é dar os parabéns ao Benfica pela qualidade dos seus jogadores, que são fora do normal e desequilibraram na segunda parte. O resultado é um pouco excessivo.\"",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -846,7 +1475,7 @@ window.FOOTGW = {
   {
    "titulo": "EM DIRETO: Banco rende apuramento a Benfica e FC Porto. Faltam 3 jogos",
    "link": "https://www.noticiasaominuto.com/desporto/3100428/em-direto-vianense-mafra-abre-os-oitavos-da-taca-de-portugal#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Parece que a temporada desportiva de 2026/27 começou ainda ontem, mas a verdade é que já vai quase a meio, de tal maneira que chegou a hora de dar o 'tiro de partida' para os oitavos de final da Taça de Portugal, numa eliminatória que promete ser recheada de grandes emoções, um pouco por todo o país.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2465b64fc31.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjB9fQ==",
    "data": 1797547860,
    "autor": "",
@@ -857,7 +1486,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "EM DIRETO: Banco rende apuramento a Benfica e FC Porto. Faltam 3 jogos",
-   "resumo_original": "Parece que a temporada desportiva de 2026/27 começou ainda ontem, mas a verdade é que já vai quase a meio, de tal maneira que chegou a hora de dar o 'tiro de partida' para os oitavos de final da Taça de Portugal, numa eliminatória que promete ser recheada de grandes emoções, um pouco por todo o país.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -965,7 +1594,7 @@ window.FOOTGW = {
   {
    "titulo": "Solução estava no banco. Benfica sobrevive ao susto e elimina o Tondela",
    "link": "https://www.noticiasaominuto.com/desporto/3101651/solucao-estava-no-banco-benfica-sobrevive-ao-susto-e-elimina-o-tondela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Benfica e Tondela encontraram-se esta quinta-feira nos oitavos de final da Taça de Portugal e as águias acabaram a voar mais alto, com um triunfo por 3-1, no Estádio da Luz, depois de um susto na primeira parte.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b246308af288.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjIzMH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6ODkyLCJjcm9wWSI6MH19",
    "data": 1797547053,
    "autor": "",
@@ -976,7 +1605,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Solução estava no banco. Benfica sobrevive ao susto e elimina o Tondela",
-   "resumo_original": "Benfica e Tondela encontraram-se esta quinta-feira nos oitavos de final da Taça de Portugal e as águias acabaram a voar mais alto, com um triunfo por 3-1, no Estádio da Luz, depois de um susto na primeira parte.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1085,7 +1714,7 @@ window.FOOTGW = {
    "titulo": "Endrick suelta la bomba: \"Quiero salir\"",
    "link": "https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html",
    "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/htxik1h96GLdzTmWk.jpeg",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2024/12/19/C.jpeg",
    "data": 1797546592,
    "autor": "Miguel Ángel Lara Adan",
    "categoria": "Real Madrid",
@@ -1197,7 +1826,7 @@ window.FOOTGW = {
    "idioma": "es",
    "gb": false,
    "titulo_original": "Terzic: \"Damos muchísima importancia a la Copa\"",
-   "resumo_original": "El técnico da mucho valor al triunfo de su equipo sin tres de sus titulares Gayá, Folquier y Rioja que no jugaron por acumulación de amarillas",
+   "resumo_original": "El alemán tiene claro que el torneo del KO es un objetivo del equipo para esta temporada",
    "traduzido": false
   },
   {
@@ -1218,7 +1847,7 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+   "titulo": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
    "link": "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/08/1920x1080/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
@@ -1230,42 +1859,8 @@ window.FOOTGW = {
    "fonte_nome": "Sky Sports",
    "idioma": "en",
    "gb": false,
-   "titulo_original": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+   "titulo_original": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
    "resumo_original": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-   "traduzido": false
-  },
-  {
-   "titulo": "La emoción del Tenerife tras eliminar al Andorra: \"No se imaginan por lo que estamos pasando\"",
-   "link": "https://www.marca.com/futbol/copa-rey/2026/12/17/emocion-tenerife-eliminar-andorra-imaginan-pasan-video.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b246026a063d.jpeg",
-   "data": 1797546045,
-   "autor": "Cristina Navarro",
-   "categoria": "Copa Rey",
-   "id": "011be4613ca28c5c5fd2f3c1c54fda05",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "La emoción del Tenerife tras eliminar al Andorra: \"No se imaginan por lo que estamos pasando\"",
-   "resumo_original": "",
-   "traduzido": false
-  },
-  {
-   "titulo": "“Llevamos meses duros, hoy toca disfrutar\"",
-   "link": "https://www.marca.com/futbol/getafe/2026/12/17/david-soria-llevamos-meses-duros-hoy-toca-disfrutar.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b245ffa9df56.jpeg",
-   "data": 1797545999,
-   "autor": "Juan Carlos Navacerrada",
-   "categoria": "Getafe",
-   "id": "a61195a6b5c1ebda672f7f7b0423addc",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "“Llevamos meses duros, hoy toca disfrutar\"",
-   "resumo_original": "El guardameta azulón analizó el partido en Ámsterdam frente al Ajax",
    "traduzido": false
   },
   {
@@ -1286,40 +1881,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "La tanda de penaltis que sirvió al Tenerife para eliminar al Andorra",
-   "link": "https://www.marca.com/futbol/copa-rey/2026/12/17/tanda-penaltis-sirvio-tenerife-eliminar-andorra-video.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b245dbcccef3.jpeg",
-   "data": 1797545416,
-   "autor": "Javier Mancebo",
-   "categoria": "Copa Rey",
-   "id": "3ed903d921720d1c3b5293f536746665",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "La tanda de penaltis que sirvió al Tenerife para eliminar al Andorra",
-   "resumo_original": "",
-   "traduzido": false
-  },
-  {
-   "titulo": "El Getafe se permite seguir soñando",
-   "link": "https://www.marca.com/futbol/conference-league/cronica/2026/12/17/getafe-permite-seguir-sonando.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b247381e9b25.jpeg",
-   "data": 1797545337,
-   "autor": "Miguel Ángel García",
-   "categoria": "Conference League",
-   "id": "21e0eeb5f7a18a6e7d437636759672b9",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "El Getafe se permite seguir soñando",
-   "resumo_original": "Los de Bordalás, que jugaron prácticamente todo el partido con uno más, remontan en los minutos finales para seguir en la Conference",
-   "traduzido": false
-  },
-  {
    "titulo": "Varandas: «Sporting está em 3.º lugar porque é o 3.º melhor do campeonato. É a razão pela qual já ninguém fala de manto verde»",
    "link": "https://www.record.pt/multimedia/videos/detalhe/varandas-sporting-esta-em-3-lugar-porque-e-o-3-melhor-do-campeonato-e-a-razao-pela-qual-ja-ninguem-fala-de-manto-verde",
    "resumo": "Presidente do Sporting discursou durante a cerimónia dos Prémios Stromp",
@@ -1337,57 +1898,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Un sorteo con criba de Primeras, privilegio para los grandes y posible derbi sevillano",
-   "link": "https://www.marca.com/futbol/copa-rey/2026/12/17/sorteo-criba-primeras-privilegio-grandes-posible-derbi-sevillano.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b24567b1491f.jpeg",
-   "data": 1797544878,
-   "autor": "Javier Domínguez Sanz",
-   "categoria": "Copa Rey",
-   "id": "01601eb22989bcb44eed49534a8b1079",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Un sorteo con criba de Primeras, privilegio para los grandes y posible derbi sevillano",
-   "resumo_original": "Este viernes en Las Rozas se conocerán los cruces de octavos de final",
-   "traduzido": false
-  },
-  {
-   "titulo": "Con frialdad profesional",
-   "link": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/17/personal-negocios.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b245b89119e9.jpeg",
-   "data": 1797544860,
-   "autor": "Santiago Siguero",
-   "categoria": "Copa Rey",
-   "id": "5d9f0b95dc47fe61f400eb0e36bcbf4e",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Con frialdad profesional",
-   "resumo_original": "El Madrid resuelve el pase a octavos de Copa con un despliegue de seriedad y eficacia",
-   "traduzido": false
-  },
-  {
-   "titulo": "El Brighton empata en Grecia y el Friburgo acaba la 'fase liga' segundo",
-   "link": "https://www.marca.com/futbol/conference-league/cronica/2026/12/17/brighton-empata-grecia-friburgo-acaba-fase-liga-segundo.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b245a518aca5.jpeg",
-   "data": 1797544845,
-   "autor": "Irati Prat",
-   "categoria": "Conference League",
-   "id": "696a863eebb34e573ceb0ff31b566519",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "El Brighton empata en Grecia y el Friburgo acaba la 'fase liga' segundo",
-   "resumo_original": "A los ingleses les anularon el 1-2 en la recta final del partido",
-   "traduzido": false
-  },
-  {
    "titulo": "Marseille perde ponto e Lyon também é sancionado por brechas financeiras",
    "link": "https://www.noticiasaominuto.com/desporto/3101634/marselha-e-lyon-sancionados-por-ultrapassarem-limites-salariais#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "O Marselha e o Lyon foram hoje sancionados pela Direção Nacional de Controlo de Gestão (DNCG) da Liga Francesa de Futebol por terem ultrapassado os limites salariais autorizados, com os marselheses a perderem um ponto, além das restrições financeiras.",
@@ -1402,23 +1912,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Marseille perde ponto e Lyon também é sancionado por brechas financeiras",
    "resumo_original": "O Marselha e o Lyon foram hoje sancionados pela Direção Nacional de Controlo de Gestão (DNCG) da Liga Francesa de Futebol por terem ultrapassado os limites salariais autorizados, com os marselheses a perderem um ponto, além das restrições financeiras.",
-   "traduzido": false
-  },
-  {
-   "titulo": "FC Andorra 1 (1-3) 1 Tenerife | Copa del Rey",
-   "link": "https://www.marca.com/futbol/copa-rey/2026/12/17/fc-andorra-1-1-3-1-tenerife-copa-rey-video.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b245af478c6a.jpeg",
-   "data": 1797544750,
-   "autor": "Javier Mancebo",
-   "categoria": "Copa Rey",
-   "id": "6f4a1b2abe9d403dfb357219350eb105",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "FC Andorra 1 (1-3) 1 Tenerife | Copa del Rey",
-   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1453,23 +1946,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
    "resumo_original": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
-   "traduzido": false
-  },
-  {
-   "titulo": "La Atalanta no falla y mantiene a Italia en la carrera por el cupo extra de Champions",
-   "link": "https://www.marca.com/futbol/conference-league/cronica/2026/12/17/atalanta-falla-mantiene-italia-carrera-cupo-extra-champions.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/17/6b245153eaa0f.jpeg",
-   "data": 1797544472,
-   "autor": "Irati Prat",
-   "categoria": "Conference League",
-   "id": "63cef5345dfd11e111b1fd4cd4bbd2cc",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "La Atalanta no falla y mantiene a Italia en la carrera por el cupo extra de Champions",
-   "resumo_original": "Goleada... y directos a octavos de la Conference",
    "traduzido": false
   },
   {
@@ -1594,7 +2070,7 @@ window.FOOTGW = {
   {
    "titulo": "Farioli e entrada do FC Porto: \"Muitos erros técnicos e decisões pobres\"",
    "link": "https://www.noticiasaominuto.com/desporto/3101625/farioli-e-entrada-do-fc-porto-muitos-erros-tecnicos-e-decisoes-pobres#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Trocas ao intervalo deram energia : \"Claro. Foi uma injeção de energia vinda do banco, após uma primeira parte de muitos erros técnicos e decisões pobres. Sabíamos da dificuldade deste jogo. Já mais de 10 equipas da Liga foram eliminadas por equipas de divisões inferiores. Sabemos que a Taça é difícil. Apresentámos o jogo aos jogadores para que estivessem cientes das dificuldades pela fisicalidade e organização do Leiria. Não foi fácil. Na segunda parte, claro, o jogo foi melhor, a entrada dos suplentes foi muito positiva e ajudou-nos a avançar [na prova].\"",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6ade08eb789bb.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjEzMn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6MTEwOSwiY3JvcFkiOjB9fQ==",
    "data": 1797543631,
    "autor": "",
@@ -1605,7 +2081,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Farioli e entrada do FC Porto: \"Muitos erros técnicos e decisões pobres\"",
-   "resumo_original": "Trocas ao intervalo deram energia : \"Claro. Foi uma injeção de energia vinda do banco, após uma primeira parte de muitos erros técnicos e decisões pobres. Sabíamos da dificuldade deste jogo. Já mais de 10 equipas da Liga foram eliminadas por equipas de divisões inferiores. Sabemos que a Taça é difícil. Apresentámos o jogo aos jogadores para que estivessem cientes das dificuldades pela fisicalidade e organização do Leiria. Não foi fácil. Na segunda parte, claro, o jogo foi melhor, a entrada dos suplentes foi muito positiva e ajudou-nos a avançar [na prova].\"",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1645,7 +2121,7 @@ window.FOOTGW = {
   {
    "titulo": "Futebol ou UFC? Agressão de Arokodare deixa Ajax com 10 frente ao Getafe",
    "link": "https://www.noticiasaominuto.com/desporto/3101620/futebol-ou-ufc-agressao-de-arokodare-deixa-ajax-com-10-frente-ao-getafe#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Foi aos cinco minutos que o encontro entre o Ajax e o Getafe, desta quinta-feira, a contar para a sexta e última jornada da fase de liga única da Liga Conferência, ficou com menos um jogador em campo, em Amesterdão.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b244f946c7c1.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMDE3LCJjcm9wSGVpZ2h0Ijo1NzIsImNyb3BYIjoyNSwiY3JvcFkiOjI2N30sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MzQ2LCJjcm9wSGVpZ2h0Ijo2MTUsImNyb3BYIjoxNzAsImNyb3BZIjoyMzl9fQ==",
    "data": 1797542708,
    "autor": "",
@@ -1656,7 +2132,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Futebol ou UFC? Agressão de Arokodare deixa Ajax com 10 frente ao Getafe",
-   "resumo_original": "Foi aos cinco minutos que o encontro entre o Ajax e o Getafe, desta quinta-feira, a contar para a sexta e última jornada da fase de liga única da Liga Conferência, ficou com menos um jogador em campo, em Amesterdão.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1679,7 +2155,7 @@ window.FOOTGW = {
   {
    "titulo": "Arrepiante. Choque entre jogador e guarda-redes acaba com saída de maca",
    "link": "https://www.noticiasaominuto.com/desporto/3101617/arrepiante-choque-entre-jogador-e-guarda-redes-acaba-com-saida-de-maca#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Foram vividos momentos de tensão na Lituânia, no encontro entre o Kauno Zalgiris e o Friburgo, a contar para a sexta e última jornada da fase de liga única da Liga Conferência, com uma ambulância envolvida no desfecho.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b244a8d782a1.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNzQ2LCJjcm9wSGVpZ2h0Ijo5ODIsImNyb3BYIjo3MSwiY3JvcFkiOjB9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjM0NywiY3JvcEhlaWdodCI6NjE3LCJjcm9wWCI6NzA0LCJjcm9wWSI6MTY3fX0=",
    "data": 1797541489,
    "autor": "",
@@ -1690,13 +2166,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Arrepiante. Choque entre jogador e guarda-redes acaba com saída de maca",
-   "resumo_original": "Foram vividos momentos de tensão na Lituânia, no encontro entre o Kauno Zalgiris e o Friburgo, a contar para a sexta e última jornada da fase de liga única da Liga Conferência, com uma ambulância envolvida no desfecho.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Samu vale bilhete para os quartos em vitória com polémica do FC Porto",
    "link": "https://www.noticiasaominuto.com/desporto/3101599/samu-vale-bilhete-para-os-quartos-em-vitoria-com-polemica-do-fc-porto#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto garantiu, na noite desta quinta-feira, um lugar nos quartos de final da Taça de Portugal, depois de vencer, por 2-0, a União de Leiria, em mais um jogo que foi válido para os oitavos de final da prova rainha do futebol português.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b244b604f3fe.webp",
    "data": 1797540900,
    "autor": "",
@@ -1707,13 +2183,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Samu vale bilhete para os quartos em vitória com polémica do FC Porto",
-   "resumo_original": "O FC Porto garantiu, na noite desta quinta-feira, um lugar nos quartos de final da Taça de Portugal, depois de vencer, por 2-0, a União de Leiria, em mais um jogo que foi válido para os oitavos de final da prova rainha do futebol português.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Cada golo na 15.ª ronda da I Liga vale mil euros a instituição solidária",
    "link": "https://www.noticiasaominuto.com/desporto/3101596/cada-golo-na-15-ronda-da-i-liga-futebol-vale-1000-euros-a-instituicao-solidaria#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Cada golo marcado na 15.ª jornada da I Liga portuguesa de futebol vai valer 1.000 euros a uma instituição de solidariedade social, em forma de \"presentes de Natal\", anunciou hoje a Fundação do Futebol.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a6e5a4850e28.webp",
    "data": 1797538792,
    "autor": "",
@@ -1724,13 +2200,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Cada golo na 15.ª ronda da I Liga vale mil euros a instituição solidária",
-   "resumo_original": "Cada golo marcado na 15.ª jornada da I Liga portuguesa de futebol vai valer 1.000 euros a uma instituição de solidariedade social, em forma de \"presentes de Natal\", anunciou hoje a Fundação do Futebol.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Ricardo Horta atinge 500 jogos pelo Sporting de Braga",
    "link": "https://www.noticiasaominuto.com/desporto/3101592/ricardo-horta-atinge-500-jogos-pelo-sporting-de-braga#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O avançado Ricardo Horta atingiu hoje, com a titularidade frente aos albaneses do Egnatia, na sexta jornada da Liga Conferência de futebol, 500 jogos pelo Sporting de Braga, na sua 11.ª temporada consecutiva pelo clube minhoto.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_692e00f72b028.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNjM4LCJjcm9wSGVpZ2h0Ijo5MjEsImNyb3BYIjowLCJjcm9wWSI6MjQ2fX0=",
    "data": 1797538517,
    "autor": "",
@@ -1741,7 +2217,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Ricardo Horta atinge 500 jogos pelo Sporting de Braga",
-   "resumo_original": "O avançado Ricardo Horta atingiu hoje, com a titularidade frente aos albaneses do Egnatia, na sexta jornada da Liga Conferência de futebol, 500 jogos pelo Sporting de Braga, na sua 11.ª temporada consecutiva pelo clube minhoto.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1764,7 +2240,7 @@ window.FOOTGW = {
   {
    "titulo": "Sporting multado por moeda atirada ao árbitro. Processo à SAD do FC Porto",
    "link": "https://www.noticiasaominuto.com/desporto/3101590/sporting-multado-por-moeda-atirada-ao-arbitro-processo-a-sad-do-fc-porto#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Conselho de Disciplina (CD) da Federação Portuguesa de Futebol (FPF) divulgou, na tarde desta quinta-feira, o mapa de castigos relativo às recentes jornadas da I Liga, com grande destaque para os castigos que foram aplicados a Sporting e FC Porto.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b243f7864777.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjQ2MH19",
    "data": 1797538435,
    "autor": "",
@@ -1775,7 +2251,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Sporting multado por moeda atirada ao árbitro. Processo à SAD do FC Porto",
-   "resumo_original": "O Conselho de Disciplina (CD) da Federação Portuguesa de Futebol (FPF) divulgou, na tarde desta quinta-feira, o mapa de castigos relativo às recentes jornadas da I Liga, com grande destaque para os castigos que foram aplicados a Sporting e FC Porto.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1815,7 +2291,7 @@ window.FOOTGW = {
   {
    "titulo": "Oficial: Sporting renova com avançada Telma Encarnação",
    "link": "https://www.noticiasaominuto.com/desporto/3101580/oficial-sporting-renova-com-avancada-telma-encarnacao#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A atacante Telma Encarnação, de 25 anos, prolongou contrato com o Sporting até 2029, realçando o \"orgulho\" por manter a ligação à equipa feminina de futebol do clube 'leonino', anunciaram hoje os 'verdes e brancos'.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b243c0def5a3.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNjAyLCJjcm9wSGVpZ2h0Ijo5MDEsImNyb3BYIjotMSwiY3JvcFkiOjEyMH19",
    "data": 1797536797,
    "autor": "",
@@ -1826,7 +2302,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Oficial: Sporting renova com avançada Telma Encarnação",
-   "resumo_original": "A atacante Telma Encarnação, de 25 anos, prolongou contrato com o Sporting até 2029, realçando o \"orgulho\" por manter a ligação à equipa feminina de futebol do clube 'leonino', anunciaram hoje os 'verdes e brancos'.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1849,7 +2325,7 @@ window.FOOTGW = {
   {
    "titulo": "Marco Silva muda 10 na Taça. Os onzes iniciais para o Benfica-Tondela",
    "link": "https://www.noticiasaominuto.com/desporto/3101394/marco-silva-muda-10-na-taca-os-onzes-iniciais-para-o-benfica-tondela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Benfica e Tondela anunciaram os onzes titulares para a partida desta quinta-feira, a contar para a eliminatória dos oitavos de final da Taça de Portugal, com o pontapé de saída no Estádio da Luz a estar agendado para as 20h45 (horário de Portugal Continental).",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6aaafba298673.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYyLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjozMH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYxLCJjcm9wSGVpZ2h0IjoxNzA4LCJjcm9wWCI6ODk2LCJjcm9wWSI6MH19",
    "data": 1797535919,
    "autor": "",
@@ -1860,7 +2336,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Marco Silva muda 10 na Taça. Os onzes iniciais para o Benfica-Tondela",
-   "resumo_original": "Benfica e Tondela anunciaram os onzes titulares para a partida desta quinta-feira, a contar para a eliminatória dos oitavos de final da Taça de Portugal, com o pontapé de saída no Estádio da Luz a estar agendado para as 20h45 (horário de Portugal Continental).",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -1968,7 +2444,7 @@ window.FOOTGW = {
   {
    "titulo": "\"Se morressem por Ronaldo o que morrem por Messi, CR7 estava na seleção\"",
    "link": "https://www.noticiasaominuto.com/desporto/3101552/se-morressem-por-ronaldo-o-que-morrem-por-messi-cr7-estava-na-selecao#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Patrice Evra voltou a falar de Cristiano Ronaldo, ao conceder uma extensa entrevista ao programa Sports Uncensored, de Simon Jordan e Piers Morgan, defendendo que o internacional português não tem o mesmo apoio dos colegas da seleção nacional que, por exemplo, Messi tem na Argentina.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b24295054e2e.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjQzfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjE3MDcsImNyb3BYIjo3MDcsImNyb3BZIjowfX0=",
    "data": 1797533306,
    "autor": "",
@@ -1979,13 +2455,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "\"Se morressem por Ronaldo o que morrem por Messi, CR7 estava na seleção\"",
-   "resumo_original": "Patrice Evra voltou a falar de Cristiano Ronaldo, ao conceder uma extensa entrevista ao programa Sports Uncensored, de Simon Jordan e Piers Morgan, defendendo que o internacional português não tem o mesmo apoio dos colegas da seleção nacional que, por exemplo, Messi tem na Argentina.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Jogadores do Chelsea interrompem conferência de Xabi e motivo é insólito",
    "link": "https://www.noticiasaominuto.com/desporto/3101542/jogadores-do-chelsea-interrompem-conferencia-de-xabi-e-motivo-e-insolito#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Xabi Alonso fez, ao início da manhã desta quinta-feira, a conferência de imprensa de lançamento do jogo entre o Chelsea e o Aston Villa, para a próxima ronda da Premier League, que acontece na segunda-feira, quando foi interrompido.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b242b68a53d4.webp",
    "data": 1797532573,
    "autor": "",
@@ -1996,7 +2472,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Jogadores do Chelsea interrompem conferência de Xabi e motivo é insólito",
-   "resumo_original": "Xabi Alonso fez, ao início da manhã desta quinta-feira, a conferência de imprensa de lançamento do jogo entre o Chelsea e o Aston Villa, para a próxima ronda da Premier League, que acontece na segunda-feira, quando foi interrompido.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -2017,7 +2493,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Police called after masked man invades Bayern Munich’s training ground",
+   "titulo": "Polícia foi chamada após homem mascarado invadir o campo de treinamento do Bayern de Munique",
    "link": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/1af8b99e79226dbcbf063e97eb1d529a3b94b3fc/308_0_4098_3278/master/4098.jpg?width=140&quality=85&auto=format&fit=max&s=dc8fb04df1830f771ce281e614461f8b",
@@ -2031,7 +2507,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Police called after masked man invades Bayern Munich’s training ground",
    "resumo_original": "He is barefoot and demands to speak to Joshua Kimmich He ‘had a firelighter in his hand’ according to reports Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Joshua Kimmich. Sky Sport News in Germany broadcast footage showing a masked man with no shoes at least 10 metres up the floodlight overlooking the field where the Bayern players had been training. The reporter Torben Hoffmann said the man “absolutely wanted to speak to Joshua Kimmich”, and that the midfielder and the Bayern head coach, Vincent Kompany, had attempted to talk him down. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Everton go strong as Fleetwood eye another upset LIVE!",
@@ -2070,7 +2546,7 @@ window.FOOTGW = {
   {
    "titulo": "Farioli aposta em mudanças na Taça. Os onzes do União de Leiria-FC Porto",
    "link": "https://www.noticiasaominuto.com/desporto/3101399/farioli-aposta-em-mudancas-na-taca-os-onzes-do-uniao-de-leiria-fc-porto#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A União de Leiria e o FC Porto anunciaram os onzes titulares para a partida desta quinta-feira, a contar para os oitavos de final da Taça de Portugal, com o pontapé de saída no Estádio Dr. Magalhães Pessoas a estar agendado para as 19 horas (horário de Portugal Continental). Francesco Farioli voltou a mexer e remexer na equipa.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1d4dc7eddab.webp",
    "data": 1797530107,
    "autor": "",
@@ -2081,13 +2557,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Farioli aposta em mudanças na Taça. Os onzes do União de Leiria-FC Porto",
-   "resumo_original": "A União de Leiria e o FC Porto anunciaram os onzes titulares para a partida desta quinta-feira, a contar para os oitavos de final da Taça de Portugal, com o pontapé de saída no Estádio Dr. Magalhães Pessoas a estar agendado para as 19 horas (horário de Portugal Continental). Francesco Farioli voltou a mexer e remexer na equipa.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "AC Milan, de Amorim, entra na corrida por alvo do FC Porto para a defesa",
    "link": "https://www.noticiasaominuto.com/desporto/3101485/ac-milan-de-amorim-entra-na-corrida-por-alvo-do-fc-porto-para-a-defesa#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O AC Milan há muito que já definiu que vai investir em grande na reabertura do mercado de transferências, em janeiro, preparando-se para gastar mais de 100 milhões de euros em reforços para dotar o plantel de Ruben Amorim das armas necessárias para lutar pela conquista não só da Serie A, como também para as restantes competições.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2417c3a862e.webp",
    "data": 1797529273,
    "autor": "",
@@ -2098,7 +2574,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "AC Milan, de Amorim, entra na corrida por alvo do FC Porto para a defesa",
-   "resumo_original": "O AC Milan há muito que já definiu que vai investir em grande na reabertura do mercado de transferências, em janeiro, preparando-se para gastar mais de 100 milhões de euros em reforços para dotar o plantel de Ruben Amorim das armas necessárias para lutar pela conquista não só da Serie A, como também para as restantes competições.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -2306,7 +2782,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Willie Johnston obituary",
+   "titulo": "Obituário de Willie Johnston",
    "link": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/a85961d78fa0377739695f0bf46e79ba43e889a7/131_0_1944_1555/master/1944.jpg?width=140&quality=85&auto=format&fit=max&s=cf25b3a361027ca4c9a0913741be9d51",
@@ -2320,7 +2796,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Willie Johnston obituary",
    "resumo_original": "Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 World Cup for failing a drugs test Willie Johnston had a fine career as a footballer with Rangers, West Bromwich Albion and Scotland, but will be remembered by many for failing a drugs test at the 1978 World Cup finals in Argentina, a transgression that led to a lifetime ban from the international game. During the formative days of world sport’s battle against underhand performance enhancement, Johnston tested positive for the banned stimulant fencamfamin following Scotland’s 3–1 defeat in their opening group game against Peru. He was then sent home in disgrace by the Scottish FA, which ignored the world governing…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Sunderland latest: Xhaka suffers setback",
@@ -2357,7 +2833,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+   "titulo": "\"O futebol era o que eu estava disposto a correr todos os riscos\": Brad Friedel sobre seu longo caminho até Shrewsbury",
    "link": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/ebff8d4bdbd61144f8e82ab3f125b9a3eb5022f0/856_452_4753_3802/master/4753.jpg?width=140&quality=85&auto=format&fit=max&s=388cf4928eef24acf689487a939f1a79",
@@ -2371,7 +2847,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
    "resumo_original": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club. “Yeah, why not?” he says deadpan, albeit with glistening eyes. “Perfect. I have a British passport. I can stay.” Friedel is six weeks into the gig, having arrived as part of Biscayne ST LLC’s acquisition of an 87.4% shareholding from the 85-year-old Roland Wycherley. “Hopefully…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Clubes portugueses pagaram 89,4 milhões em comissões a agentes em 2026",
@@ -2442,7 +2918,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Paul Ince charged with assaulting a police officer and motoring offences",
+   "titulo": "Paul Ince foi acusado de agredir um policial e de cometer infrações de trânsito",
    "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/c2ace3efe154ec1f22c893bd5a3c61f054530f26/301_0_3029_2424/master/3029.jpg?width=140&quality=85&auto=format&fit=max&s=79dd81b3a462e11f85af0c837e71e27b",
@@ -2456,7 +2932,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Paul Ince charged with assaulting a police officer and motoring offences",
    "resumo_original": "Former England captain arrested early on Wednesday 59-year-old bailed to appear in court on 15 February The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stopped a car in the early hours of Wednesday, a spokesperson for Merseyside police said. Ince, 59, is charged with failing to provide a specimen, failing to stop, exceeding a 30mph speed limit, assaulting a police constable and resisting arrest. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Futebol Diário",
@@ -2850,57 +3326,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Previsões da PL: como seu time se sairá neste fim de semana?",
-   "link": "https://www.skysports.com/football/news/12040/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-   "data": 1797516000,
-   "autor": "",
-   "categoria": "Article/Blog",
-   "id": "0c2c2ff5ea47c9b28ae8c5d1d6c4bf39",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "PL Predictions: How will your team fare this weekend?",
-   "resumo_original": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-   "traduzido": true
-  },
-  {
-   "titulo": "Hayter hits back at social media abuse over Ally Pally 'draft'",
-   "link": "https://www.skysports.com/darts/news/12040/13624882/world-darts-championship-gemma-hayter-receives-online-abuse-after-unreal-on-stage-draft-during-alexandra-palace-loss",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-gemma-hayter-darts_7435611.jpg?20261217141631",
-   "data": 1797516000,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "90b27ab62f56c296d5b250fc297976fc",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Hayter hits back at social media abuse over Ally Pally 'draft'",
-   "resumo_original": "Gemma Hayter has made her social media account private after receiving online abuse for suggesting there was an on-stage draft during her World Darts Championship defeat.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Bentley warns McKenna: I'll come to Ireland and cause an upset!",
-   "link": "https://www.skysports.com/watch/video/13624902/denzel-bentley-warns-aaron-mckenna-ill-come-to-ireland-and-cause-an-upset",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-aaron-mckenna-denzel-bentley_7435596.jpg?20261217140509",
-   "data": 1797515460,
-   "autor": "",
-   "categoria": "Video",
-   "id": "e2378b6e3a32847828568e280b13c8c4",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Bentley warns McKenna: I'll come to Ireland and cause an upset!",
-   "resumo_original": "Denzel Bentley has claimed he is willing to go to Ireland to get a shot at Aaron McKenna's IBF middleweight title.",
-   "traduzido": false
-  },
-  {
    "titulo": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video",
    "link": "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
    "resumo": "",
@@ -2932,40 +3357,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Manchester United ready to trigger release clause for Mauricio Pochettino's first signing: report",
    "resumo_original": "Manchester United are hoping to strengthen a squad languishing in 19th",
-   "traduzido": false
-  },
-  {
-   "titulo": "Man Utd make contact with Al Nassr over defender Simakan",
-   "link": "https://www.skysports.com/football/news/12040/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-simakan-man-utd_7435565.jpg?20261217134359",
-   "data": 1797514920,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "b99428ec8d7d06c9694f97fcc3dda22f",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Man Utd make contact with Al Nassr over defender Simakan",
-   "resumo_original": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Koepka, Korda headline PNC Championship, as Woods skips team event",
-   "link": "https://www.skysports.com/golf/news/12040/13624369/pnc-championship-field-format-prize-purse-as-brooks-koepka-headlines-field-while-tiger-woods-opts-to-skip-team-event",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-brooks-koepka_7434363.jpg?20261216093233",
-   "data": 1797514080,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "d082f5a8abdbb18919ad0f9b976ac994",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Koepka, Korda headline PNC Championship, as Woods skips team event",
-   "resumo_original": "Nelly Korda and Brooks Koepka will headline the field at this year's PNC Championship but Tiger Woods is not set to feature. Here's all you need to know about the annual family team event...",
    "traduzido": false
   },
   {
@@ -3005,7 +3396,7 @@ window.FOOTGW = {
   {
    "titulo": "Benfica não assusta Tondela: \"Quem tem medo, compra um cão\"",
    "link": "https://www.noticiasaominuto.com/desporto/3101296/benfica-nao-assusta-tondela-quem-tem-medo-compra-um-cao#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "É um Tondela recheado de ambição aquele que, às 20h45 (hora de Portugal Continental) desta quinta-feira, irá deslocar-se ao Estádio da Luz, para medir forças com o Benfica, em encontro a contar para os oitavos de final da Taça de Portugal, no qual o objetivo passa por contrariar todas as expetativas.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b23e04f91344.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNDEyLCJjcm9wSGVpZ2h0Ijo3OTQsImNyb3BYIjoxMDg5LCJjcm9wWSI6MzY3fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo3NTAsImNyb3BIZWlnaHQiOjEzMzQsImNyb3BYIjoxNzUwLCJjcm9wWSI6MjcxfX0=",
    "data": 1797513333,
    "autor": "",
@@ -3016,7 +3407,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Benfica não assusta Tondela: \"Quem tem medo, compra um cão\"",
-   "resumo_original": "É um Tondela recheado de ambição aquele que, às 20h45 (hora de Portugal Continental) desta quinta-feira, irá deslocar-se ao Estádio da Luz, para medir forças com o Benfica, em encontro a contar para os oitavos de final da Taça de Portugal, no qual o objetivo passa por contrariar todas as expetativas.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -3107,7 +3498,7 @@ window.FOOTGW = {
   {
    "titulo": "Do Sporting à centralização. Frederico Varandas vai falar",
    "link": "https://www.noticiasaominuto.com/desporto/3101281/do-sporting-a-centralizacao-frederico-varandas-vai-falar#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "É num momento particularmente conturbado, não só do Sporting, como do próprio futebol português, que Frederico Varandas se prepara para falar, ao início da noite desta quinta-feira, na 64.ª edição dos Prémios Stromp, aos sócios e adeptos do clube, situação que está a gerar alguma expetativa.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_68c41c9d3481b.webp",
    "data": 1797512019,
    "autor": "",
@@ -3118,7 +3509,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Do Sporting à centralização. Frederico Varandas vai falar",
-   "resumo_original": "É num momento particularmente conturbado, não só do Sporting, como do próprio futebol português, que Frederico Varandas se prepara para falar, ao início da noite desta quinta-feira, na 64.ª edição dos Prémios Stromp, aos sócios e adeptos do clube, situação que está a gerar alguma expetativa.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -3617,7 +4008,7 @@ window.FOOTGW = {
   {
    "titulo": "Diego Callai emocionado após a estreia pelo Sporting: \"É incrível...\"",
    "link": "https://www.noticiasaominuto.com/desporto/3101091/diego-callai-emocionado-apos-a-estreia-pelo-sporting-e-incrivel#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Sporting garantiu, esta quarta-feira, a qualificação para os quartos de final da Taça de Portugal, ao receber e bater o Atlético CP, por categóricos 7-1, num jogo que ficou marcado pela estreia de Diego Callai ao serviço da equipa principal.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b239fb99dd2f.webp",
    "data": 1797496828,
    "autor": "",
@@ -3628,41 +4019,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Diego Callai emocionado após a estreia pelo Sporting: \"É incrível...\"",
-   "resumo_original": "O Sporting garantiu, esta quarta-feira, a qualificação para os quartos de final da Taça de Portugal, ao receber e bater o Atlético CP, por categóricos 7-1, num jogo que ficou marcado pela estreia de Diego Callai ao serviço da equipa principal.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Um milhão de euros para a conta: Vítor Pereira indemnizado pelo Corinthians",
-   "link": "https://www.record.pt/internacional/paises/brasil/detalhe/vitor-pereira-indemnizado-pelo-corinthians",
-   "resumo": "Treinador português exigia pagamento de quantias do fundo de garantia do tempo de serviço, bem como o subsídio de Natal e de férias",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-17-00-37-41-2482315.jpg",
-   "data": 1797495660,
-   "autor": "",
-   "categoria": "Brasil",
-   "id": "831597e0683028c152dfc951d1d7ca12",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Um milhão de euros para a conta: Vítor Pereira indemnizado pelo Corinthians",
-   "resumo_original": "Treinador português exigia pagamento de quantias do fundo de garantia do tempo de serviço, bem como o subsídio de Natal e de férias",
-   "traduzido": false
-  },
-  {
-   "titulo": "Timor-Leste apoia reeleição de Gianni Infantino para a presidência da FIFA",
-   "link": "https://www.record.pt/multimedia/videos/internacional/detalhe/timor-leste-apoia-reeleicao-de-gianni-infantino-para-a-presidencia-da-fifa",
-   "resumo": "Votação para a liderança do organismo que rege o futebol mundial terá lugar a 18 de março",
-   "imagem": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-21-18-42-00-2476454.jpg",
-   "data": 1797495340,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "d84350b0814cb9433f95f353f33d617e",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Timor-Leste apoia reeleição de Gianni Infantino para a presidência da FIFA",
-   "resumo_original": "Votação para a liderança do organismo que rege o futebol mundial terá lugar a 18 de março",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -3683,26 +4040,26 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Dedicatória a Paulinho e várias estrelas atentas: jogadores do Sporting celebram triunfo frente ao Atlético",
-   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/dedicatoria-a-paulinho-e-varias-estrelas-atentas-jogadores-do-sporting-celebram-triunfo-frente-ao-atletico",
-   "resumo": "Rafael Nel, Luís Guilherme ou João Simões reagiram ao apuramento dos leões para os 'quartos' da Taça de Portugal",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-17-00-22-22-2482312.jpg",
-   "data": 1797495271,
+   "titulo": "Timor-Leste apoia reeleição de Gianni Infantino para a presidência da FIFA",
+   "link": "https://www.rtp.pt/noticias/futebol-internacional/timor-leste-apoia-reeleicao-de-gianni-infantino-para-a-presidencia-da-fifa_d1786053",
+   "resumo": "A Federação de Futebol de Timor-Leste (FFTL) garantiu hoje o seu apoio à reeleição de Gianni Infantino como presidente da FIFA para o mandato de 2027 a 2031.",
+   "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/fa/faf871ac0dc3e9f1eb6f8165dd22b137.jfif?auto=format&q=50&w=350",
+   "data": 1797495075,
    "autor": "",
-   "categoria": "Sporting",
-   "id": "26bc397f3de5d79d918ecbff8c301184",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
+   "categoria": "Futebol Internacional",
+   "id": "c64ab8c79e71bad7930ab71b9da804ad",
+   "fonte_id": "rtp",
+   "fonte_nome": "RTP Notícias",
    "idioma": "pt",
    "gb": false,
-   "titulo_original": "Dedicatória a Paulinho e várias estrelas atentas: jogadores do Sporting celebram triunfo frente ao Atlético",
-   "resumo_original": "Rafael Nel, Luís Guilherme ou João Simões reagiram ao apuramento dos leões para os 'quartos' da Taça de Portugal",
+   "titulo_original": "Timor-Leste apoia reeleição de Gianni Infantino para a presidência da FIFA",
+   "resumo_original": "A Federação de Futebol de Timor-Leste (FFTL) garantiu hoje o seu apoio à reeleição de Gianni Infantino como presidente da FIFA para o mandato de 2027 a 2031.",
    "traduzido": false
   },
   {
    "titulo": "Timor-Leste apoia reeleição de Gianni Infantino na presidência da FIFA",
    "link": "https://www.noticiasaominuto.com/desporto/3101069/timor-leste-apoia-reeleicao-de-gianni-infantino-para-a-presidencia-da-fifa#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "\"Desde o início, a Federação de Futebol de Timor-Leste manifestou o seu total apoio à reeleição de Gianni Infantino como presidente da FIFA\", afirmou à Lusa o presidente da FFTL, Nilton Gusmão.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_5b48865d3963c.webp",
    "data": 1797494890,
    "autor": "",
@@ -3713,7 +4070,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Timor-Leste apoia reeleição de Gianni Infantino na presidência da FIFA",
-   "resumo_original": "\"Desde o início, a Federação de Futebol de Timor-Leste manifestou o seu total apoio à reeleição de Gianni Infantino como presidente da FIFA\", afirmou à Lusa o presidente da FFTL, Nilton Gusmão.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -3802,23 +4159,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Mourinho responde ao agente de Endrick: «Se um jogador me fizer cara feia terá mais dificuldades...»",
-   "link": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/mourinho-responde-ao-agente-de-endrick-se-um-jogador-me-fizer-cara-feia-tera-mais-dificuldades",
-   "resumo": "Treinador do Real Madrid rejeita pressão feita por Frederico Pena e deixa sério aviso",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-17-07-58-00-2482333.jpg",
-   "data": 1797494371,
-   "autor": "",
-   "categoria": "Real Madrid",
-   "id": "42da8d603abd5376773831f31303f18b",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Mourinho responde ao agente de Endrick: «Se um jogador me fizer cara feia terá mais dificuldades...»",
-   "resumo_original": "Treinador do Real Madrid rejeita pressão feita por Frederico Pena e deixa sério aviso",
-   "traduzido": false
-  },
-  {
    "titulo": "O jogador do Tottenham que voltou quatro meses após uma cirurgia cerebral",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -3836,26 +4176,9 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Viktor Gyökeres vence Bola de Ouro da Suécia: «2026 dificilmente poderia ter sido melhor»",
-   "link": "https://www.record.pt/internacional/detalhe/viktor-gyokeres-vence-bola-de-ouro-da-suecia-2026-dificilmente-poderia-ter-sido-melhor",
-   "resumo": "Avançado do Arsenal já tinha vencido o prémio ao serviço do Sporting",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-17-00-24-55-2482313.jpg",
-   "data": 1797493680,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "48043f27ae6a703f7acebcb94821ff17",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Viktor Gyökeres vence Bola de Ouro da Suécia: «2026 dificilmente poderia ter sido melhor»",
-   "resumo_original": "Avançado do Arsenal já tinha vencido o prémio ao serviço do Sporting",
-   "traduzido": false
-  },
-  {
    "titulo": "Revolução à vista? O onze provável de Marco Silva para o Benfica-Tondela",
    "link": "https://www.noticiasaominuto.com/desporto/3100002/revolucao-a-vista-o-onze-provavel-de-marco-silva-para-o-benfica-tondela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Benfica recebe esta quinta-feira o Tondela num jogo referente à eliminatória dos oitavos de final da Taça de Portugal, que se irá disputar no Estádio da Luz, pelas 20h45 (horário de Portugal Continental).",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2150ca8e3ed.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMjgwLCJjcm9wSGVpZ2h0Ijo3MjAsImNyb3BYIjowLCJjcm9wWSI6MTQ3fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo1MjQsImNyb3BIZWlnaHQiOjkzMiwiY3JvcFgiOjQ2MiwiY3JvcFkiOjB9fQ==",
    "data": 1797492920,
    "autor": "",
@@ -3866,13 +4189,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Revolução à vista? O onze provável de Marco Silva para o Benfica-Tondela",
-   "resumo_original": "O Benfica recebe esta quinta-feira o Tondela num jogo referente à eliminatória dos oitavos de final da Taça de Portugal, que se irá disputar no Estádio da Luz, pelas 20h45 (horário de Portugal Continental).",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Farioli apronta uma revolução? O onze provável do FC Porto em Leiria",
    "link": "https://www.noticiasaominuto.com/desporto/3100773/farioli-apronta-uma-revolucao-o-onze-provavel-do-fc-porto-em-leiria#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto desloca-se, esta quinta-feira, até à zona centro de Portugal para defrontar a União de Leiria, num jogo que é válido para os oitavos de final da Taça.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6add18c581ff0.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjQ5fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjE3MDcsImNyb3BYIjoxMTgzLCJjcm9wWSI6MH19",
    "data": 1797492883,
    "autor": "",
@@ -3883,13 +4206,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Farioli apronta uma revolução? O onze provável do FC Porto em Leiria",
-   "resumo_original": "O FC Porto desloca-se, esta quinta-feira, até à zona centro de Portugal para defrontar a União de Leiria, num jogo que é válido para os oitavos de final da Taça.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "'Carroça' de Alcântara sem travões para Sporting em velocidade extrema",
    "link": "https://www.noticiasaominuto.com/desporto/3100983/carroca-de-alcantara-sem-travoes-para-sporting-em-velocidade-extrema#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O ditado popular diz-nos para não colocar a carroça à frente dos bois. Pois bem, e na noite de quarta-feira, o Sporting não só não o fez, como também teve velocidade a mais perante a 'Carroça' de Pedro D'Oliveira e do Atlético CP.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b23173cb92fe.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6MCwiY3JvcFkiOjB9LCJzdGFtcCI6eyJjYXRlZ29yeSI6ImRlc3BvcnRvIiwibGFiZWwiOiJub3Rhc19kb19qb2dvIiwiY29sb3IiOiJicmFuY28iLCJwb3NpdGlvbiI6InRvcC1yaWdodCJ9fQ==",
    "data": 1797492848,
    "autor": "",
@@ -3900,7 +4223,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "'Carroça' de Alcântara sem travões para Sporting em velocidade extrema",
-   "resumo_original": "O ditado popular diz-nos para não colocar a carroça à frente dos bois. Pois bem, e na noite de quarta-feira, o Sporting não só não o fez, como também teve velocidade a mais perante a 'Carroça' de Pedro D'Oliveira e do Atlético CP.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -3957,7 +4280,7 @@ window.FOOTGW = {
   {
    "titulo": "Benfica-Tondela: Beirões na Luz à procura de repetir 'choque' de 2017/18",
    "link": "https://www.noticiasaominuto.com/desporto/3099985/benfica-tondela-beiroes-na-luz-a-procura-de-repetir-choque-de-201718#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Taça de Portugal volta ao Estádio da Luz e logo para uma eliminatória dos oitavos de final da prova rainha. Benfica e Tondela defrontam-se esta quinta-feira, pelas 20h45 (horário de Portugal Continental), para decidir quem seguirá em frente na competição.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6ad11fc3d3955.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjIzMH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6ODk2LCJjcm9wWSI6MH19",
    "data": 1797491178,
    "autor": "",
@@ -3968,13 +4291,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Benfica-Tondela: Beirões na Luz à procura de repetir 'choque' de 2017/18",
-   "resumo_original": "A Taça de Portugal volta ao Estádio da Luz e logo para uma eliminatória dos oitavos de final da prova rainha. Benfica e Tondela defrontam-se esta quinta-feira, pelas 20h45 (horário de Portugal Continental), para decidir quem seguirá em frente na competição.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "União de Leiria-FC Porto: Dragão no ataque ao Castelo após jogo de loucos",
    "link": "https://www.noticiasaominuto.com/desporto/3100740/uniao-de-leiria-fc-porto-dragao-no-ataque-ao-castelo-apos-jogo-de-loucos#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Taça de Portugal está de regresso à zona centro de Portugal. O Estádio Doutor Magalhães Pessoa vai receber, na noite desta quinta-feira, o duelo entre a União de Leiria e o FC Porto, que é válido para os oitavos de final da Taça de Portugal.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b088ab16394e.webp",
    "data": 1797491141,
    "autor": "",
@@ -3985,13 +4308,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "União de Leiria-FC Porto: Dragão no ataque ao Castelo após jogo de loucos",
-   "resumo_original": "A Taça de Portugal está de regresso à zona centro de Portugal. O Estádio Doutor Magalhães Pessoa vai receber, na noite desta quinta-feira, o duelo entre a União de Leiria e o FC Porto, que é válido para os oitavos de final da Taça de Portugal.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Por cá: Sporting dá \"chapada\" rumo aos 'quartos' da Taça de Portugal",
    "link": "https://www.noticiasaominuto.com/desporto/3101057/por-ca-sporting-da-chapada-rumo-aos-quartos-da-taca-de-portugal#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A imprensa desportiva nacional centra, esta quinta-feira, todas as atenções na goleada aplicada pelo Sporting ao Atlético CP, no Estádio José Alvalade, por 7-1, que valeu o apuramento para os quartos de final da Taça de Portugal. Isto, antes do União de Leiria-FC Porto e do Benfica-Tondela.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2387fd0a905.webp",
    "data": 1797491014,
    "autor": "",
@@ -4002,13 +4325,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Por cá: Sporting dá \"chapada\" rumo aos 'quartos' da Taça de Portugal",
-   "resumo_original": "A imprensa desportiva nacional centra, esta quinta-feira, todas as atenções na goleada aplicada pelo Sporting ao Atlético CP, no Estádio José Alvalade, por 7-1, que valeu o apuramento para os quartos de final da Taça de Portugal. Isto, antes do União de Leiria-FC Porto e do Benfica-Tondela.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Abril, golo mil? A meta de Cristiano Ronaldo... com confusão pelo meio",
    "link": "https://www.noticiasaominuto.com/desporto/3101048/abril-golo-mil-a-meta-de-cristiano-ronaldo-com-confusao-pelo-meio#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Cristiano Ronaldo continua imparável, e voltou, esta quarta-feira, a fazer das suas, ao contribuir com dois golos para a vitória alcançada pelo 'seu' Al Nassr, na deslocação ao King Salman Bin Abdoulaziz Sport City Stadium, em Al Majma'ah, por 2-4, o que significa que está, agora, a apenas nove de se tornar no primeiro jogador da história do futebol mundial a atingir a 'redonda' marca dos 1.000 ao longo da carreira.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b23819c3ef38.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjI1OX19",
    "data": 1797489170,
    "autor": "",
@@ -4019,25 +4342,8 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Abril, golo mil? A meta de Cristiano Ronaldo... com confusão pelo meio",
-   "resumo_original": "Cristiano Ronaldo continua imparável, e voltou, esta quarta-feira, a fazer das suas, ao contribuir com dois golos para a vitória alcançada pelo 'seu' Al Nassr, na deslocação ao King Salman Bin Abdoulaziz Sport City Stadium, em Al Majma'ah, por 2-4, o que significa que está, agora, a apenas nove de se tornar no primeiro jogador da história do futebol mundial a atingir a 'redonda' marca dos 1.000 ao longo da carreira.",
+   "resumo_original": "",
    "traduzido": false
-  },
-  {
-   "titulo": "Quem sou eu? E os outros quizzes de hoje",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
-   "resumo": "Teste os seus conhecimentos de futebol com o 'Quem sou eu?', o 'Five in Five' e o 'Brainteaser' de hoje.",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "data": 1797488884,
-   "autor": "",
-   "categoria": "",
-   "id": "200f7d57f04f6434358ce31895ff60cd",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Who am I? Plus today's other quizzes",
-   "resumo_original": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "traduzido": true
   },
   {
    "titulo": "\"Adiantamos nossa festa de Natal\" – agora o Cod Army quer estragar a festa do Everton",
@@ -4059,7 +4365,7 @@ window.FOOTGW = {
   {
    "titulo": "Sporting goleia, mas Fonseca avisa: \"Falta uma coisa importantíssima...\"",
    "link": "https://www.noticiasaominuto.com/desporto/3101042/sporting-goleia-mas-fonseca-avisa-falta-uma-coisa-importantissima#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Sporting carimbou, esta quarta-feira, o passaporte para os quartos de final da Taça de Portugal, ao levar a melhor sobre o Atlético CP, no Estádio José Alvalade, por categóricos 7-1, à 'boleia' dos golos marcados por Fotis Ioannidis, Rodrigo Zalazar, Luís Guilherme, Nestory Irankunda, Issa Doumbia, Pedro Lima e Rafael Nel.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1be1611bf49.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjU0MCwiY3JvcFgiOjAsImNyb3BZIjo4Mn19",
    "data": 1797487667,
    "autor": "",
@@ -4070,7 +4376,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Sporting goleia, mas Fonseca avisa: \"Falta uma coisa importantíssima...\"",
-   "resumo_original": "O Sporting carimbou, esta quarta-feira, o passaporte para os quartos de final da Taça de Portugal, ao levar a melhor sobre o Atlético CP, no Estádio José Alvalade, por categóricos 7-1, à 'boleia' dos golos marcados por Fotis Ioannidis, Rodrigo Zalazar, Luís Guilherme, Nestory Irankunda, Issa Doumbia, Pedro Lima e Rafael Nel.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4093,7 +4399,7 @@ window.FOOTGW = {
   {
    "titulo": "Sporting de Braga joga a sobrevivência europeia contra o Egnatia",
    "link": "https://www.noticiasaominuto.com/desporto/3101040/lce-sporting-de-braga-procura-garantir-continuidade-na-rececao-ao-egnatia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A partir das 20:00, no Estádio Municipal de Braga, os minhotos discutem o apuramento para a ronda a eliminar da terceira prova europeia de clubes, na qual o tricampeão e primeiro classificado da Liga albanesa já garantiu uma vaga, na sua estreia numa fase principal das competições da UEFA.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a6bbb143c604.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjg2fX0=",
    "data": 1797486466,
    "autor": "",
@@ -4104,7 +4410,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Sporting de Braga joga a sobrevivência europeia contra o Egnatia",
-   "resumo_original": "A partir das 20:00, no Estádio Municipal de Braga, os minhotos discutem o apuramento para a ronda a eliminar da terceira prova europeia de clubes, na qual o tricampeão e primeiro classificado da Liga albanesa já garantiu uma vaga, na sua estreia numa fase principal das competições da UEFA.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4144,7 +4450,7 @@ window.FOOTGW = {
   {
    "titulo": "Callai: \"Disseram-me que nunca ia ser guarda-redes de clube grande\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100975/callai-disseram-me-que-nunca-ia-ser-guarda-redes-de-clube-grande#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Emoção da estreia : \"O que dizer desta noite. Para mim, é um momento muito especial. Trabalhei muitos, muitos anos por este momento. Ainda para mais sendo em casa, é especial. Estava muito tranquilo com o ambiente. Uma vez, uma pessoa, um entendido do futebol, disse-me que eu nunca ia ser guarda-redes de equipa grande. Hoje, felizmente, estou a poder cumprir esse sonho, com a minha equipa de coração. Aproveito para passar a mensagem: todos os miúdos que tenham um sonho, em qualquer ramo da vossa vida, lutem por isso. Acreditem muito, é possível, os sonhos realizam-se.\"",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2316ff258d1.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYzLCJjcm9wSGVpZ2h0IjoxNDQyLCJjcm9wWCI6LTEsImNyb3BZIjowfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjoxMDU0LCJjcm9wSGVpZ2h0IjoxODc0LCJjcm9wWCI6NjYyLCJjcm9wWSI6MH19",
    "data": 1797463835,
    "autor": "",
@@ -4155,13 +4461,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Callai: \"Disseram-me que nunca ia ser guarda-redes de clube grande\"",
-   "resumo_original": "Emoção da estreia : \"O que dizer desta noite. Para mim, é um momento muito especial. Trabalhei muitos, muitos anos por este momento. Ainda para mais sendo em casa, é especial. Estava muito tranquilo com o ambiente. Uma vez, uma pessoa, um entendido do futebol, disse-me que eu nunca ia ser guarda-redes de equipa grande. Hoje, felizmente, estou a poder cumprir esse sonho, com a minha equipa de coração. Aproveito para passar a mensagem: todos os miúdos que tenham um sonho, em qualquer ramo da vossa vida, lutem por isso. Acreditem muito, é possível, os sonhos realizam-se.\"",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Endrick pode reforçar Sporting? Paulo Fonseca taxativo: \"Não se colocará\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100972/endrick-pode-reforcar-sporting-paulo-fonseca-taxativo-nao-se-colocara#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Poucas razões para sorrir na primeira parte : \"Muito poucas, acho que tínhamos a obrigação de fazer muito melhor na primeira parte. Penso que há coisas que não funcionaram como nós desejaríamos. Acho que o intervalo foi bom para corrigir e acho que a segunda parte foi totalmente diferente. Ainda assim, marcar sete golos é sempre bom, penso que poderíamos ter feito mais. Mas, no computo geral, uma primeira parte com coisas a corrigir, uma segunda parte muito melhor.\"",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b23174f35ba5.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjEwNjIsImNyb3BIZWlnaHQiOjE4ODgsImNyb3BYIjozMzgsImNyb3BZIjowfX0=",
    "data": 1797463578,
    "autor": "",
@@ -4172,7 +4478,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Endrick pode reforçar Sporting? Paulo Fonseca taxativo: \"Não se colocará\"",
-   "resumo_original": "Poucas razões para sorrir na primeira parte : \"Muito poucas, acho que tínhamos a obrigação de fazer muito melhor na primeira parte. Penso que há coisas que não funcionaram como nós desejaríamos. Acho que o intervalo foi bom para corrigir e acho que a segunda parte foi totalmente diferente. Ainda assim, marcar sete golos é sempre bom, penso que poderíamos ter feito mais. Mas, no computo geral, uma primeira parte com coisas a corrigir, uma segunda parte muito melhor.\"",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4195,7 +4501,7 @@ window.FOOTGW = {
   {
    "titulo": "Pedro D'Oliveira agastado com goleada ante Sporting: \"Nós não somos isto\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100968/pedro-doliveira-agastado-com-goleada-nao-demonstra-aquilo-que-somos#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Atlético criou dificuldades ao Sporting: \"Se calhar, começar pelas coisas boas e agradecer à moldura humana, apoiaram-nos sempre. Vai ficar gravado que somos o gigante adormecido. Agora, nós não somos isto, não trabalhamos para um resultado assim, não trabalhamos para perder contra ninguém e nós não somos isto. Nós somos aquilo que foi a caminhada até aqui, orgulhosos do que fizemos até aqui. Orgulhosos do que fizemos, se calhar, até ao intervalo, quando podia dar para nós ou para eles. O golo antes do intervalo, faz parte, é futebol. Na segunda parte, desequilibrámo-nos muitas vezes. São jogadores que, se calhar, nunca passaram por isto, eu próprio nunca passei por um resultado assim e…",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2305fa8ae4b.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjB9fQ==",
    "data": 1797463209,
    "autor": "",
@@ -4206,7 +4512,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Pedro D'Oliveira agastado com goleada ante Sporting: \"Nós não somos isto\"",
-   "resumo_original": "Atlético criou dificuldades ao Sporting: \"Se calhar, começar pelas coisas boas e agradecer à moldura humana, apoiaram-nos sempre. Vai ficar gravado que somos o gigante adormecido. Agora, nós não somos isto, não trabalhamos para um resultado assim, não trabalhamos para perder contra ninguém e nós não somos isto. Nós somos aquilo que foi a caminhada até aqui, orgulhosos do que fizemos até aqui. Orgulhosos do que fizemos, se calhar, até ao intervalo, quando podia dar para nós ou para eles. O golo antes do intervalo, faz parte, é futebol. Na segunda parte, desequilibrámo-nos muitas vezes. São jogadores que, se calhar, nunca passaram por isto, eu próprio nunca passei por um resultado assim e…",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4229,7 +4535,7 @@ window.FOOTGW = {
   {
    "titulo": "Benfica e Sporting metem calendários em dia e mantêm registo sem derrotas",
    "link": "https://www.noticiasaominuto.com/desporto/3100964/benfica-e-sporting-metem-calendarios-em-dia-e-mantem-registo-sem-derrotas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Está colocado em dia o calendário do campeonato nacional de futsal. Benfica e Sporting disputaram, esta quarta-feira, os seus encontros em atraso referentes à sexta jornada, frente a Torreense e Ferreira do Zêzere, respetivamente.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2310ee745cf.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNjM4LCJjcm9wSGVpZ2h0Ijo5MjEsImNyb3BYIjowLCJjcm9wWSI6MjY1fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjoxMTUyLCJjcm9wSGVpZ2h0IjoyMDQ4LCJjcm9wWCI6MzYxLCJjcm9wWSI6MH19",
    "data": 1797462005,
    "autor": "",
@@ -4240,13 +4546,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Benfica e Sporting metem calendários em dia e mantêm registo sem derrotas",
-   "resumo_original": "Está colocado em dia o calendário do campeonato nacional de futsal. Benfica e Sporting disputaram, esta quarta-feira, os seus encontros em atraso referentes à sexta jornada, frente a Torreense e Ferreira do Zêzere, respetivamente.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Pote entra para marcar penálti e ajuda Fiorentina a vergar Napoli",
    "link": "https://www.noticiasaominuto.com/desporto/3100951/fiorentina-bate-napoles-nos-penaltis-rumo-aos-quartos-da-taca-da-italia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Fiorentina apurou-se hoje para os quartos de final da Taça de Itália em futebol, ao vencer o Nápoles no desempate por grandes penalidades (5-4), após um empate a um golo no final dos 90 minutos.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2313411493a.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjB9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjk2MCwiY3JvcEhlaWdodCI6MTcwNywiY3JvcFgiOjU1NCwiY3JvcFkiOjB9fQ==",
    "data": 1797460940,
    "autor": "",
@@ -4257,13 +4563,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Pote entra para marcar penálti e ajuda Fiorentina a vergar Napoli",
-   "resumo_original": "A Fiorentina apurou-se hoje para os quartos de final da Taça de Itália em futebol, ao vencer o Nápoles no desempate por grandes penalidades (5-4), após um empate a um golo no final dos 90 minutos.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Humilhação em Alvalade. Sporting esmaga Atlético rumo aos quartos da Taça",
    "link": "https://www.noticiasaominuto.com/desporto/3100944/humilhacao-em-alvalade-sporting-esmaga-atletico-rumo-aos-quartos-da-taca#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Sporting garantiu, na noite desta quarta-feira, o apuramento para os quartos de final da Taça de Portugal, depois de golear na receção ao Atlético CP, por 7-1.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b230c0277c08.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjU2fX0=",
    "data": 1797460864,
    "autor": "",
@@ -4274,13 +4580,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Humilhação em Alvalade. Sporting esmaga Atlético rumo aos quartos da Taça",
-   "resumo_original": "O Sporting garantiu, na noite desta quarta-feira, o apuramento para os quartos de final da Taça de Portugal, depois de golear na receção ao Atlético CP, por 7-1.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Oficial: Goran Pandev é o novo selecionador da Macedónia do Norte",
    "link": "https://www.noticiasaominuto.com/desporto/3100948/goran-pandev-inicia-carreira-de-treinador-como-selecionador-da-macedonia-do-norte#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O antigo avançado Goran Pandev vai iniciar a carreira de treinador como selecionador da Macedónia do Norte, aos 43 anos, anunciou hoje a federação de futebol daquele país dos Balcãs.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b23104a77f73.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjEwOH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6NzgyLCJjcm9wWSI6MH19",
    "data": 1797460120,
    "autor": "",
@@ -4291,7 +4597,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Oficial: Goran Pandev é o novo selecionador da Macedónia do Norte",
-   "resumo_original": "O antigo avançado Goran Pandev vai iniciar a carreira de treinador como selecionador da Macedónia do Norte, aos 43 anos, anunciou hoje a federação de futebol daquele país dos Balcãs.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4399,7 +4705,7 @@ window.FOOTGW = {
   {
    "titulo": "Loucura. Benfica está nos oitavos da Champions após golo no último lance",
    "link": "https://www.noticiasaominuto.com/desporto/3100935/hecatombe-total-benfica-cai-da-champions-apos-reviravolta-supersonica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Parece que a sorte está mesmo com as equipas do Benfica. Depois de João Palhinha salvar o conjunto masculino frente ao Sporting de Braga no último momento do encontro, eis que, poucos dias depois, houve novo momento de loucura, desta feita na equipa feminina, e a contar para a Liga dos Campeões.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2308c4f06b1.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjEwNH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6NDU2LCJjcm9wWSI6MH19",
    "data": 1797458147,
    "autor": "",
@@ -4410,7 +4716,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Loucura. Benfica está nos oitavos da Champions após golo no último lance",
-   "resumo_original": "Parece que a sorte está mesmo com as equipas do Benfica. Depois de João Palhinha salvar o conjunto masculino frente ao Sporting de Braga no último momento do encontro, eis que, poucos dias depois, houve novo momento de loucura, desta feita na equipa feminina, e a contar para a Liga dos Campeões.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4433,7 +4739,7 @@ window.FOOTGW = {
   {
    "titulo": "De jogar a Champions à despromoção no Boavista: \"Ambiente catastrófico\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100923/de-jogar-a-champions-a-despromocao-no-boavista-ambiente-catastrofico#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Layvin Kurzawa terminou há menos de um mês a carreira de futebolista e abriu o livro sobre o ponto final na ligação ao futebol profissional. Numa extensa entrevista que foi concedida, esta quarta-feira, ao canal The Elevate House , o francês, que chegou a jogar a Liga dos Campeões ao serviço do Paris Saint-Germain, recordou a passagem pelo Boavista.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_67bc7a50f22eb.webp",
    "data": 1797456629,
    "autor": "",
@@ -4444,13 +4750,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "De jogar a Champions à despromoção no Boavista: \"Ambiente catastrófico\"",
-   "resumo_original": "Layvin Kurzawa terminou há menos de um mês a carreira de futebolista e abriu o livro sobre o ponto final na ligação ao futebol profissional. Numa extensa entrevista que foi concedida, esta quarta-feira, ao canal The Elevate House , o francês, que chegou a jogar a Liga dos Campeões ao serviço do Paris Saint-Germain, recordou a passagem pelo Boavista.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Benfica ultrapassa Sporting e luta pela contratação do 'Messi marroquino'",
    "link": "https://www.noticiasaominuto.com/desporto/3100909/benfica-ultrapassa-sporting-e-luta-pela-contratacao-do-messi-marroquino#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Há uma luta feroz à vista pelo novo talento mais apetecido após o Mundial sub-17, já que Ibrahim Rabbaj esteve ao mais alto nível ao serviço de Marrocos, despertando a atenção de vários clubes.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b22f21d4d85c.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjI0OH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MTczNywiY3JvcEhlaWdodCI6MzA4OCwiY3JvcFgiOjM3MywiY3JvcFkiOjB9fQ==",
    "data": 1797452993,
    "autor": "",
@@ -4461,7 +4767,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Benfica ultrapassa Sporting e luta pela contratação do 'Messi marroquino'",
-   "resumo_original": "Há uma luta feroz à vista pelo novo talento mais apetecido após o Mundial sub-17, já que Ibrahim Rabbaj esteve ao mais alto nível ao serviço de Marrocos, despertando a atenção de vários clubes.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4518,7 +4824,7 @@ window.FOOTGW = {
   {
    "titulo": "Paulo Fonseca confirma surpresas. Os onzes para o Sporting-Atlético CP",
    "link": "https://www.noticiasaominuto.com/desporto/3100789/paulo-fonseca-confirma-surpresas-os-onzes-para-o-sporting-atletico-cp#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Taça de Portugal está de regresso e, nos oitavos de final da prova, o Sporting prepara-se receber o Atlético CP, numa reedição de um histórico dérbi de Lisboa. Paulo Fonseca voltou, assim, a mexer e a remexer no onze inicial.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1bfbf6d1bd8.webp",
    "data": 1797450262,
    "autor": "",
@@ -4529,13 +4835,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Paulo Fonseca confirma surpresas. Os onzes para o Sporting-Atlético CP",
-   "resumo_original": "A Taça de Portugal está de regresso e, nos oitavos de final da prova, o Sporting prepara-se receber o Atlético CP, numa reedição de um histórico dérbi de Lisboa. Paulo Fonseca voltou, assim, a mexer e a remexer no onze inicial.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Egnatia coloca pressão do lado do Sp. Braga: \"O futebol é imprevisível\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100887/lce-treinador-do-egnatia-coloca-pressao-do-lado-do-sporting-de-braga#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador do Egnatia, Nevil Dede, considerou hoje que a pressão está do lado do Sporting de Braga, quinta-feira, na sexta jornada da Liga Conferência de futebol, e garantiu a sua equipa fiel à sua identidade.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b22e89d0bd69.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjM4fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjE3MDcsImNyb3BYIjozMTYsImNyb3BZIjowfX0=",
    "data": 1797449950,
    "autor": "",
@@ -4546,7 +4852,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Egnatia coloca pressão do lado do Sp. Braga: \"O futebol é imprevisível\"",
-   "resumo_original": "O treinador do Egnatia, Nevil Dede, considerou hoje que a pressão está do lado do Sporting de Braga, quinta-feira, na sexta jornada da Liga Conferência de futebol, e garantiu a sua equipa fiel à sua identidade.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4671,7 +4977,7 @@ window.FOOTGW = {
   {
    "titulo": "FIFA aprova distribuição de 250 milhões de dólares aos clubes",
    "link": "https://www.noticiasaominuto.com/desporto/3100831/fifa-aprova-distribuicao-de-250-milhoes-de-dolares-aos-clubes#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A FIFA vai distribuir 250 milhões de dólares (234 milhões de euros ao câmbio atual) aos clubes de futebol, através de um programa de solidariedade sem precedentes aprovado hoje pelo organismo regulador da modalidade.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_59f31deb34129.webp",
    "data": 1797445230,
    "autor": "",
@@ -4682,7 +4988,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "FIFA aprova distribuição de 250 milhões de dólares aos clubes",
-   "resumo_original": "A FIFA vai distribuir 250 milhões de dólares (234 milhões de euros ao câmbio atual) aos clubes de futebol, através de um programa de solidariedade sem precedentes aprovado hoje pelo organismo regulador da modalidade.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -4926,7 +5232,7 @@ window.FOOTGW = {
   {
    "titulo": "FIFA mantém 48 seleções no Mundial2030 e vai atribuir 46 vagas diretas",
    "link": "https://www.noticiasaominuto.com/desporto/3100772/mundial2030-fifa-mantem-48-selecoes-na-fase-final-e-vai-atribuir-46-vagas-diretas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Mundial2030 de futebol, coorganizado por Portugal, Espanha e Marrocos, vai ser disputado por 48 seleções, das quais 46 terão acesso direto à fase final, enquanto duas serão apuradas num torneio de repescagem intercontinental, anunciou hoje a FIFA.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_5874b81b36720.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjozNTAwLCJjcm9wSGVpZ2h0IjoxOTY5LCJjcm9wWCI6MCwiY3JvcFkiOjMwNn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MTQwNiwiY3JvcEhlaWdodCI6MjUwMCwiY3JvcFgiOjExODgsImNyb3BZIjotMX19",
    "data": 1797440009,
    "autor": "",
@@ -4937,13 +5243,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "FIFA mantém 48 seleções no Mundial2030 e vai atribuir 46 vagas diretas",
-   "resumo_original": "O Mundial2030 de futebol, coorganizado por Portugal, Espanha e Marrocos, vai ser disputado por 48 seleções, das quais 46 terão acesso direto à fase final, enquanto duas serão apuradas num torneio de repescagem intercontinental, anunciou hoje a FIFA.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Mafra trava Vianense nos penáltis e chega aos quartos da Taça de Portugal",
    "link": "https://www.noticiasaominuto.com/desporto/3100769/mafra-trava-vianense-nos-penaltis-e-chega-aos-quartos-da-taca-de-portugal#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Mafra garantiu, no decorrer da tarde desta quarta-feira, a primeira vaga nos quartos de final da Taça de Portugal, depois de eliminar o Vianense, num jogo que ficou resolvido apenas depois do desempate através dos pontapés da marca de grande penalidade, com o guarda-redes Pedro Silva em destaque.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b22c0b8bf45f.webp",
    "data": 1797439566,
    "autor": "",
@@ -4954,7 +5260,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Mafra trava Vianense nos penáltis e chega aos quartos da Taça de Portugal",
-   "resumo_original": "O Mafra garantiu, no decorrer da tarde desta quarta-feira, a primeira vaga nos quartos de final da Taça de Portugal, depois de eliminar o Vianense, num jogo que ficou resolvido apenas depois do desempate através dos pontapés da marca de grande penalidade, com o guarda-redes Pedro Silva em destaque.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5062,7 +5368,7 @@ window.FOOTGW = {
   {
    "titulo": "André Villas-Boas suspenso por 30 dias após insultos no FC Porto-Estrela",
    "link": "https://www.noticiasaominuto.com/desporto/3100704/andre-villas-boas-suspenso-por-30-dias-apos-insultos-no-fc-porto-estrela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Conselho de Disciplina (CD) da Federação Portuguesa de Futebol (FPF) anunciou, esta quarta-feira, o mapa de castigos referente aos encontros da 14.ª jornada da I e II Liga, com o destaque a ir mesmo para a suspensão de André Villas-Boas, presidente do FC Porto, pelos insultos proferidos na direção dos jogadores do Estrela da Amadora.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_69f37bcbde3e5.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYyLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjo4MX0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYxLCJjcm9wSGVpZ2h0IjoxNzA4LCJjcm9wWCI6NzM0LCJjcm9wWSI6MH19",
    "data": 1797435754,
    "autor": "",
@@ -5073,7 +5379,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "André Villas-Boas suspenso por 30 dias após insultos no FC Porto-Estrela",
-   "resumo_original": "O Conselho de Disciplina (CD) da Federação Portuguesa de Futebol (FPF) anunciou, esta quarta-feira, o mapa de castigos referente aos encontros da 14.ª jornada da I e II Liga, com o destaque a ir mesmo para a suspensão de André Villas-Boas, presidente do FC Porto, pelos insultos proferidos na direção dos jogadores do Estrela da Amadora.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5128,23 +5434,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "O Arsenal venceu a Premier League em 2025–26, apesar de liderar a tabela de lesões da primeira divisão",
-   "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/4f78dcb4a682af5d6febe6e0d8d37db0ac1e2257/278_129_1873_1498/master/1873.jpg?width=140&quality=85&auto=format&fit=max&s=9a75a7859ca5443ee78286354c9e9e63",
-   "data": 1797433242,
-   "autor": "Sean Ingle",
-   "categoria": "Arsenal",
-   "id": "8812c611bf0b9e7139c9bb9fee7ff39b",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
-   "resumo_original": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup. Continue reading...",
-   "traduzido": true
-  },
-  {
    "titulo": "O Arsenal conquistou o título apesar de ter o maior número de lesões na Europa",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -5181,7 +5470,7 @@ window.FOOTGW = {
   {
    "titulo": "Newcastle quer construir novo estádio para substituir o St. James' Park",
    "link": "https://www.noticiasaominuto.com/desporto/3100655/newcastle-quer-construir-novo-estadio-para-substituir-emblematico-st-james-park#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "\"O conselho de administração do Newcastle United definiu uma diretriz preferencial para a futura casa do clube a longo prazo: estudar a possibilidade de construir um novo estádio de nível mundial no coração de Newcastle, nas proximidades do St. James' Park\", indicam os 'magpies' em comunicado.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_66f7bbac45d6f.webp",
    "data": 1797432898,
    "autor": "",
@@ -5192,7 +5481,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Newcastle quer construir novo estádio para substituir o St. James' Park",
-   "resumo_original": "\"O conselho de administração do Newcastle United definiu uma diretriz preferencial para a futura casa do clube a longo prazo: estudar a possibilidade de construir um novo estádio de nível mundial no coração de Newcastle, nas proximidades do St. James' Park\", indicam os 'magpies' em comunicado.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5232,7 +5521,7 @@ window.FOOTGW = {
   {
    "titulo": "\"Neste tipo de jogos, somos os pequenos e o Benfica é o gigante\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100642/taca-de-portugal-tondela-vai-a-luz-com-estrategia-para-vencer-ao-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador do Tondela assumiu hoje que a equipa vai ao estádio da Luz, na quinta-feira, com \"estratégia para vencer\" ao Benfica e passar aos quartos de final da Taça de Portugal de futebol.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a39a770bbc7d.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMTQwLCJjcm9wSGVpZ2h0Ijo2NDEsImNyb3BYIjowLCJjcm9wWSI6MH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MzYxLCJjcm9wSGVpZ2h0Ijo2NDEsImNyb3BYIjozMDgsImNyb3BZIjowfX0=",
    "data": 1797432047,
    "autor": "",
@@ -5243,7 +5532,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "\"Neste tipo de jogos, somos os pequenos e o Benfica é o gigante\"",
-   "resumo_original": "O treinador do Tondela assumiu hoje que a equipa vai ao estádio da Luz, na quinta-feira, com \"estratégia para vencer\" ao Benfica e passar aos quartos de final da Taça de Portugal de futebol.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5317,7 +5606,7 @@ window.FOOTGW = {
   {
    "titulo": "UEFA distribui 350 mil euros em apoios após explosão na Sérvia",
    "link": "https://www.noticiasaominuto.com/desporto/3100571/uefa-doa-350-mil-euros-para-apoiar-comunidade-afetada-pela-explosao-na-servia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Deste montante, 300 mil euros destinam-se a apoiar a comunidade local, enquanto 50 mil euros serão atribuídos ao clube local, o FK Prva Iskra Baric, para ajudar na reconstrução das suas instalações, que ficaram danificadas na explosão.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_545287ac7441f.webp",
    "data": 1797427366,
    "autor": "",
@@ -5328,7 +5617,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "UEFA distribui 350 mil euros em apoios após explosão na Sérvia",
-   "resumo_original": "Deste montante, 300 mil euros destinam-se a apoiar a comunidade local, enquanto 50 mil euros serão atribuídos ao clube local, o FK Prva Iskra Baric, para ajudar na reconstrução das suas instalações, que ficaram danificadas na explosão.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5400,23 +5689,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "O Newcastle confirma o plano de deixar o St. James' Park para um novo estádio no Leazes Park, que custará £ 1,3 bilhão",
-   "link": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/ed02af29a69b2e8bc13288f27e9f8b1146aa8c84/1336_0_5670_4536/master/5670.jpg?width=140&quality=85&auto=format&fit=max&s=cc49fdf7a7c1e6b17a6c2aba443b51dd",
-   "data": 1797423361,
-   "autor": "Louise Taylor",
-   "categoria": "Newcastle United",
-   "id": "9fc36e859b1bf0ebc900d6f1da16481e",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-   "resumo_original": "Project rests on planning permission and finance PIF prepared to sell up to a 25% stake to new investors Newcastle United have announced that moving to a new purpose‑­built stadium just north of St James’ Park is their “preferred direction of travel”. The club believe the minimum 66,000‑capacity ground, projected to cost about £1.3bn, could help to regenerate Newcastle and the wider region and inject £2bn into the ­economy. Club directors believe it represents a “once‑in‑a‑generation opportunity”, while emphasising that a project they claim can create 26,000 jobs will proceed only if the necessary outside investment and planning permission are secured. Continue reading...",
-   "traduzido": true
-  },
-  {
    "titulo": "O Everton vai realizar shows no Estádio Hill Dickinson",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -5468,40 +5740,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Arsenal approach for Portuguese manager revealed, with 'trouble stirring' mentioned",
-   "link": "https://www.fourfourtwo.com/team/arsenal-approach-for-portuguese-manager-revealed-with-trouble-stirring-mentioned",
-   "resumo": "",
-   "imagem": "https://cdn.mos.cms.futurecdn.net/BpUVbzdFYzxXhDHt5ob7Vf-1920-80.jpg",
-   "data": 1797422122,
-   "autor": "Mark White",
-   "categoria": "Team",
-   "id": "f7569f4aeff849bdb1e3bd26323ada55",
-   "fonte_id": "fourfourtwo",
-   "fonte_nome": "FourFourTwo",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Arsenal approach for Portuguese manager revealed, with 'trouble stirring' mentioned",
-   "resumo_original": "Arsenal recently extended Mikel Arteta's contract to take him to a decade in charge in North London",
-   "traduzido": false
-  },
-  {
-   "titulo": "Glazers won't sell Manchester United until the Premier League's 35th anniversary - and this is why",
-   "link": "https://www.fourfourtwo.com/transfer/glazers-wont-sell-manchester-united-until-the-premier-leagues-35th-anniversary-and-this-is-why",
-   "resumo": "",
-   "imagem": "https://cdn.mos.cms.futurecdn.net/EGTpn47Qz3Ry9H7t5EkZRh-1920-80.jpg",
-   "data": 1797419365,
-   "autor": "Mark White",
-   "categoria": "Transfer",
-   "id": "0338fb049f8455c8cee335ce5b4e15db",
-   "fonte_id": "fourfourtwo",
-   "fonte_nome": "FourFourTwo",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Glazers won't sell Manchester United until the Premier League's 35th anniversary - and this is why",
-   "resumo_original": "Manchester United's despised Glazer ownership are reportedly close to selling",
-   "traduzido": false
-  },
-  {
    "titulo": "Alívio no Barcelona. O que diz o relatório do árbitro sobre João Cancelo",
    "link": "https://www.noticiasaominuto.com/desporto/3100454/alivio-no-barcelona-o-que-diz-o-relatorio-do-arbitro-sobre-joao-cancelo#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "O Barcelona carimbou, esta terça-feira, o apuramento para os oitavos de final da Taça do Rei, ao sair do Estadio de la Romareda com um categórico triunfo sobre o Real Zaragoza, por 0-3, num encontro em que João Cancelo esteve em plano de evidência pelos melhores e também pelos piores motivos.",
@@ -5521,7 +5759,7 @@ window.FOOTGW = {
   {
    "titulo": "Serie A ativa modo SOS. Os dois clubes que pensam em Sérgio Conceição",
    "link": "https://www.noticiasaominuto.com/desporto/3100434/serie-a-ativa-modo-sos-os-dois-clubes-que-pensam-em-sergio-conceicao#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Sérgio Conceição pode estar em vias de regressar ao ativo, cerca de meio ano depois de ter abandonado o leme do Al-Ittihad Jeddah. Isto porque a crise de resultados desportivos que assola dois dos maiores clubes da Serie A levaram a que fosse incluído numa lista de potenciais soluções a ter em conta.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_69e87624d1f1a.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjoyMDF9fQ==",
    "data": 1797416928,
    "autor": "",
@@ -5532,13 +5770,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Serie A ativa modo SOS. Os dois clubes que pensam em Sérgio Conceição",
-   "resumo_original": "Sérgio Conceição pode estar em vias de regressar ao ativo, cerca de meio ano depois de ter abandonado o leme do Al-Ittihad Jeddah. Isto porque a crise de resultados desportivos que assola dois dos maiores clubes da Serie A levaram a que fosse incluído numa lista de potenciais soluções a ter em conta.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Ruben Amorim tem 100 milhões de euros para gastar e faz mira ao Sporting",
    "link": "https://www.noticiasaominuto.com/desporto/3100411/ruben-amorim-tem-100-milhoes-de-euros-para-gastar-e-faz-mira-ao-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Stadio Giuseppe Meazza foi, esta semana, palco de uma reunião entre o proprietário do AC Milan, Gerry Cardinale, e o novo diretor executivo para a área do futebol, Markus Krosche, onde, de acordo com a edição desta quarta-feira do jornal italiano La Repubblica , ficou decidido que o orçamento alocado para investir no próximo mercado de transferências de inverno será de entre 100 a 150 milhões de euros.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b03e25aa9a8e.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjIyfX0=",
    "data": 1797414417,
    "autor": "",
@@ -5549,7 +5787,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Ruben Amorim tem 100 milhões de euros para gastar e faz mira ao Sporting",
-   "resumo_original": "O Stadio Giuseppe Meazza foi, esta semana, palco de uma reunião entre o proprietário do AC Milan, Gerry Cardinale, e o novo diretor executivo para a área do futebol, Markus Krosche, onde, de acordo com a edição desta quarta-feira do jornal italiano La Repubblica , ficou decidido que o orçamento alocado para investir no próximo mercado de transferências de inverno será de entre 100 a 150 milhões de euros.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5589,7 +5827,7 @@ window.FOOTGW = {
   {
    "titulo": "Diretor de futebol do Atlético de Madrid em Itália por Gustavo Varela",
    "link": "https://www.noticiasaominuto.com/desporto/3100381/diretor-de-futebol-do-atletico-de-madrid-em-italia-por-gustavo-varela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Aos 21 anos de idade, Gustavo Varela está a levar a cabo aquela que é já a temporada desportiva mais produtiva de toda a (ainda curta) carreira, com 14 golos, uma assistência e todo um lote de boas exibições, ao cabo de 15 jogos oficiais com a camisola do Monza, em todas as competições, situação que não passou despercebida a alguns dos maiores clubes do futebol europeu.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6aada5e257b94.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjQyfX0=",
    "data": 1797411421,
    "autor": "",
@@ -5600,13 +5838,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Diretor de futebol do Atlético de Madrid em Itália por Gustavo Varela",
-   "resumo_original": "Aos 21 anos de idade, Gustavo Varela está a levar a cabo aquela que é já a temporada desportiva mais produtiva de toda a (ainda curta) carreira, com 14 golos, uma assistência e todo um lote de boas exibições, ao cabo de 15 jogos oficiais com a camisola do Monza, em todas as competições, situação que não passou despercebida a alguns dos maiores clubes do futebol europeu.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Wembanyama... o futebolista? Estrela da NBA revela dotes desconhecidos",
    "link": "https://www.noticiasaominuto.com/desporto/3100378/wembanyama-o-futebolista-estrela-da-nba-revela-dotes-desconhecidos#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Os San Antonio Spurs foram, na madrugada de terça para quarta-feira, à Rocket Arena levarem a melhor sobre os Cleveland Cavaliers, por 113-117, num jogo em que Victor Wembanyama voltou a ser decisivo, com um duplo-duplo composto por 39 pontos e 12 ressaltos.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b224c9af15df.webp",
    "data": 1797409997,
    "autor": "",
@@ -5617,7 +5855,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Wembanyama... o futebolista? Estrela da NBA revela dotes desconhecidos",
-   "resumo_original": "Os San Antonio Spurs foram, na madrugada de terça para quarta-feira, à Rocket Arena levarem a melhor sobre os Cleveland Cavaliers, por 113-117, num jogo em que Victor Wembanyama voltou a ser decisivo, com um duplo-duplo composto por 39 pontos e 12 ressaltos.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5640,7 +5878,7 @@ window.FOOTGW = {
   {
    "titulo": "Bisneto de Mussolini bate à porta da seleção: \"Se continuar assim...\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100368/bisneto-de-mussolini-bate-a-porta-da-selecao-se-continuar-assim#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Romano Benito Floriani Mussolini é um dos nomes do momento, no futebol italiano, depois, aos 23 anos de de ter conquistado a titularidade no lado direito da defesa da Lazio, clube com o qual tem contrato válido até junho de 2031, e ao qual voltou, após empréstimos consecutivos a Pescara, Juve Stabia e, mais recentemente, Cremonese.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b22496121bb7.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjEzfX0=",
    "data": 1797409145,
    "autor": "",
@@ -5651,7 +5889,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Bisneto de Mussolini bate à porta da seleção: \"Se continuar assim...\"",
-   "resumo_original": "Romano Benito Floriani Mussolini é um dos nomes do momento, no futebol italiano, depois, aos 23 anos de de ter conquistado a titularidade no lado direito da defesa da Lazio, clube com o qual tem contrato válido até junho de 2031, e ao qual voltou, após empréstimos consecutivos a Pescara, Juve Stabia e, mais recentemente, Cremonese.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5725,7 +5963,7 @@ window.FOOTGW = {
   {
    "titulo": "Uma confirmação e mudanças. O onze provável do Sporting com o Atlético CP",
    "link": "https://www.noticiasaominuto.com/desporto/3100054/uma-confirmacao-e-mudancas-o-onze-provavel-do-sporting-com-o-atletico-cp#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Sporting regressa ao Estádio de Alvalade, esta quarta-feira, com a receção ao Atlético CP a ditar aquele que vai ser o fim do percurso de uma das equipas na Taça de Portugal.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b116e40c9336.webp",
    "data": 1797406040,
    "autor": "",
@@ -5736,13 +5974,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Uma confirmação e mudanças. O onze provável do Sporting com o Atlético CP",
-   "resumo_original": "O Sporting regressa ao Estádio de Alvalade, esta quarta-feira, com a receção ao Atlético CP a ditar aquele que vai ser o fim do percurso de uma das equipas na Taça de Portugal.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Cláudio Ramos gera dilema para Farioli e FC Porto na Taça de Portugal",
    "link": "https://www.noticiasaominuto.com/desporto/3099278/claudio-ramos-gera-dilema-para-farioli-e-fc-porto-na-taca-de-portugal#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Após a vitória histórica, em Inglaterra, e o regresso aos triunfos, no campeonato, o FC Porto centra, agora, as baterias na Taça de Portugal, tendo como próximo adversário a União de Leiria, já amanhã, quinta-feira. Perante um adversário do segundo escalão, e também tendo em conta o apertado calendário dos dragões, Francesco Farioli poderá fazer algumas mexidas no onze, mas, na baliza, há um dilema que promete baralhar as contas do técnico italiano.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1ff6a92d8fe.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MjM0LCJjcm9wWSI6MTR9fQ==",
    "data": 1797406007,
    "autor": "",
@@ -5753,13 +5991,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Cláudio Ramos gera dilema para Farioli e FC Porto na Taça de Portugal",
-   "resumo_original": "Após a vitória histórica, em Inglaterra, e o regresso aos triunfos, no campeonato, o FC Porto centra, agora, as baterias na Taça de Portugal, tendo como próximo adversário a União de Leiria, já amanhã, quinta-feira. Perante um adversário do segundo escalão, e também tendo em conta o apertado calendário dos dragões, Francesco Farioli poderá fazer algumas mexidas no onze, mas, na baliza, há um dilema que promete baralhar as contas do técnico italiano.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Marco Silva fora do banco no dérbi? \"Poderia ser benéfico para o Benfica\"",
    "link": "https://www.noticiasaominuto.com/desporto/3099869/marco-silva-fora-do-banco-no-derbi-poderia-ser-benefico-para-o-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Benfica tem um caso complicado em mãos para a partida frente ao Rio Ave, mas em vez de estar preocupado com os cartões amarelos dos seus jogadores, tem agora de ficar em suspense... com Marco Silva.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b212964a9385.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxOTQzLCJjcm9wSGVpZ2h0IjoxMDkzLCJjcm9wWCI6MCwiY3JvcFkiOjQ4MX0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MTQ3MiwiY3JvcEhlaWdodCI6MjYxNiwiY3JvcFgiOjIzMywiY3JvcFkiOjB9fQ==",
    "data": 1797405915,
    "autor": "",
@@ -5770,13 +6008,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Marco Silva fora do banco no dérbi? \"Poderia ser benéfico para o Benfica\"",
-   "resumo_original": "O Benfica tem um caso complicado em mãos para a partida frente ao Rio Ave, mas em vez de estar preocupado com os cartões amarelos dos seus jogadores, tem agora de ficar em suspense... com Marco Silva.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Por cá: FC Porto 'amarra' Zaidu e João Palhinha causa lágrimas no Benfica",
    "link": "https://www.noticiasaominuto.com/desporto/3100347/por-ca-fc-porto-amarra-zaidu-e-joao-palhinha-causa-lagrimas-no-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A 'louca' vitória alcançada pelo Benfica sobre o Sporting de Braga, por 3-2, na sequência de um golo de João Palhinha, aos 90+5 minutos, continua a dar que falar, esta quarta-feira, na imprensa desportiva nacional. Dia em que se fala, ainda, da renovação do contrato de Zaidu Sanusi com o FC Porto, até junho de 2029.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2238d8f25a6.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo3MjgsImNyb3BIZWlnaHQiOjQxMCwiY3JvcFgiOjAsImNyb3BZIjoxODR9fQ==",
    "data": 1797405285,
    "autor": "",
@@ -5787,7 +6025,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Por cá: FC Porto 'amarra' Zaidu e João Palhinha causa lágrimas no Benfica",
-   "resumo_original": "A 'louca' vitória alcançada pelo Benfica sobre o Sporting de Braga, por 3-2, na sequência de um golo de João Palhinha, aos 90+5 minutos, continua a dar que falar, esta quarta-feira, na imprensa desportiva nacional. Dia em que se fala, ainda, da renovação do contrato de Zaidu Sanusi com o FC Porto, até junho de 2029.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -5810,7 +6048,7 @@ window.FOOTGW = {
   {
    "titulo": "Sporting-Atlético CP: Alvalade reedita dérbi lisboeta com pendor leonino",
    "link": "https://www.noticiasaominuto.com/desporto/3100030/sporting-atletico-cp-alvalade-reedita-derbi-lisboeta-com-pendor-leonino#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Em Lisboa apontam-se os jogos entre Benfica e Sporting como os grandes dérbis da capital, mas também os há envolvendo outros clubes. O Estádio de Alvalade vai ser palco, na noite desta quarta-feira, de um duelo a envolver duas equipas lisboetas que lutam por um lugar nos quartos de final da Taça de Portugal.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_65b66d7ab247f.webp",
    "data": 1797403763,
    "autor": "",
@@ -5821,13 +6059,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Sporting-Atlético CP: Alvalade reedita dérbi lisboeta com pendor leonino",
-   "resumo_original": "Em Lisboa apontam-se os jogos entre Benfica e Sporting como os grandes dérbis da capital, mas também os há envolvendo outros clubes. O Estádio de Alvalade vai ser palco, na noite desta quarta-feira, de um duelo a envolver duas equipas lisboetas que lutam por um lugar nos quartos de final da Taça de Portugal.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Roger Schmidt 'volta' ao Benfica. Do \"selvagem\" às \"batalhas\" com Amorim",
    "link": "https://www.noticiasaominuto.com/desporto/3100337/roger-schmidt-volta-ao-benfica-do-selvagem-as-batalhas-com-amorim#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Roger Schmidt concedeu uma extensa entrevista à edição desta terça-feira do jornal italiano Gazzetta dello Sport , na qual 'apresentou' Markus Krosche, o novo diretor executivo do AC Milan para a área do futebol, que tão bem conhece, visto que foi seu jogador (no Paderborn) e, mais tarde, treinador-adjunto (no Bayer Leverkusen).",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2230407e4b7.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MzAyLCJjcm9wWSI6MTh9fQ==",
    "data": 1797403624,
    "autor": "",
@@ -5838,7 +6076,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Roger Schmidt 'volta' ao Benfica. Do \"selvagem\" às \"batalhas\" com Amorim",
-   "resumo_original": "Roger Schmidt concedeu uma extensa entrevista à edição desta terça-feira do jornal italiano Gazzetta dello Sport , na qual 'apresentou' Markus Krosche, o novo diretor executivo do AC Milan para a área do futebol, que tão bem conhece, visto que foi seu jogador (no Paderborn) e, mais tarde, treinador-adjunto (no Bayer Leverkusen).",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6031,7 +6269,7 @@ window.FOOTGW = {
   {
    "titulo": "Momento ternurento com jogadores do Espanyol já se tornou viral",
    "link": "https://www.noticiasaominuto.com/desporto/3100285/momento-ternurento-com-jogadores-do-espanyol-ja-se-tornou-viral#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Os jogadores do Espanyol protagonizaram, na noite de domingo, um momento emocionante, antes do duelo em casa diante do Celta de Vigo, para a La Liga.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21d20ff2845.webp",
    "data": 1797378596,
    "autor": "",
@@ -6042,13 +6280,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Momento ternurento com jogadores do Espanyol já se tornou viral",
-   "resumo_original": "Os jogadores do Espanyol protagonizaram, na noite de domingo, um momento emocionante, antes do duelo em casa diante do Celta de Vigo, para a La Liga.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Bologna afasta Palermo nos penáltis e está nos quartos da Taça de Itália",
    "link": "https://www.noticiasaominuto.com/desporto/3100274/bolonha-afasta-palermo-nos-penaltis-e-esta-nos-quartos-de-final-da-taca-de-italia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O primodivisionário Bolonha apurou-se hoje para os quartos de final da Taça de Itália de futebol, ao eliminar em casa o Palermo, líder isolado do segundo escalão, no desempate por penáltis (2-1), após igualdade 1-1 no tempo regulamentar.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21cb8b62caa.webp",
    "data": 1797376967,
    "autor": "",
@@ -6059,7 +6297,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Bologna afasta Palermo nos penáltis e está nos quartos da Taça de Itália",
-   "resumo_original": "O primodivisionário Bolonha apurou-se hoje para os quartos de final da Taça de Itália de futebol, ao eliminar em casa o Palermo, líder isolado do segundo escalão, no desempate por penáltis (2-1), após igualdade 1-1 no tempo regulamentar.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6133,7 +6371,7 @@ window.FOOTGW = {
   {
    "titulo": "FC Porto cilindra Carvalhos e segura o trono. Sporting goleia no dérbi",
    "link": "https://www.noticiasaominuto.com/desporto/3100255/fc-porto-cilindra-carvalhos-e-segura-o-trono-sporting-goleia-no-derbi#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto continua imparável na presente edição do campeonato nacional de andebol e, na noite desta terça-feira, conquistou a 16.ª vitória em outros tantos jogos na prova. Num duelo de opostos que abriu a 16.ª jornada da competição, líder invicto FC Porto recebeu o lanterna vermelha Carvalhos e arrecadou um robusto triunfo, por 48-26, terminando o jogo com uma vantagem superior a 20 golos sobre o adversário.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21bc995eaca.webp",
    "data": 1797373093,
    "autor": "",
@@ -6144,7 +6382,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "FC Porto cilindra Carvalhos e segura o trono. Sporting goleia no dérbi",
-   "resumo_original": "O FC Porto continua imparável na presente edição do campeonato nacional de andebol e, na noite desta terça-feira, conquistou a 16.ª vitória em outros tantos jogos na prova. Num duelo de opostos que abriu a 16.ª jornada da competição, líder invicto FC Porto recebeu o lanterna vermelha Carvalhos e arrecadou um robusto triunfo, por 48-26, terminando o jogo com uma vantagem superior a 20 golos sobre o adversário.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6269,7 +6507,7 @@ window.FOOTGW = {
   {
    "titulo": "Ex-FC Porto recorda episódio de tensão com Jesus: \"Segurei-o pelo braço…\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100213/ex-fc-porto-recorda-episodio-de-tensao-com-jesus-segurei-o-pelo-braco#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Foi esta segunda-feira que Diego Ribas, antigo jogador do Flamengo, onde foi treinado por Jorge Jesus, e do FC Porto, revelou um episódio com o atual selecionador de Portugal, onde foi necessário acalmar o técnico luso.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2191dbbc546.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjcxfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjoxMDgyLCJjcm9wSGVpZ2h0IjoxOTIzLCJjcm9wWCI6MTAyOCwiY3JvcFkiOjB9fQ==",
    "data": 1797364137,
    "autor": "",
@@ -6280,13 +6518,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Ex-FC Porto recorda episódio de tensão com Jesus: \"Segurei-o pelo braço…\"",
-   "resumo_original": "Foi esta segunda-feira que Diego Ribas, antigo jogador do Flamengo, onde foi treinado por Jorge Jesus, e do FC Porto, revelou um episódio com o atual selecionador de Portugal, onde foi necessário acalmar o técnico luso.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Oficial: FC Porto anuncia renovação de Zaidu até 2029",
    "link": "https://www.noticiasaominuto.com/desporto/3100201/oficial-fc-porto-anuncia-renovacao-de-zaidu-ate-2029#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto anunciou esta terça-feira a renovação de contrato de Zaidu Sanusi, que aos 29 anos renova por mais duas temporadas e meia, com o término do seu novo vínculo a ser até junho de 2029.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21964f68376.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MCwiY3JvcFkiOjEyNH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6NzY4LCJjcm9wSGVpZ2h0IjoxMzY1LCJjcm9wWCI6NjIyLCJjcm9wWSI6MH19",
    "data": 1797362563,
    "autor": "",
@@ -6297,7 +6535,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Oficial: FC Porto anuncia renovação de Zaidu até 2029",
-   "resumo_original": "O FC Porto anunciou esta terça-feira a renovação de contrato de Zaidu Sanusi, que aos 29 anos renova por mais duas temporadas e meia, com o término do seu novo vínculo a ser até junho de 2029.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6320,7 +6558,7 @@ window.FOOTGW = {
   {
    "titulo": "Leonardo Jardim não exclui o Sporting da luta pelo título",
    "link": "https://www.noticiasaominuto.com/desporto/3100189/leonardo-jardim-nao-exclui-o-sporting-da-luta-pelo-titulo#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador português Leonardo Jardim considerou hoje \"muito difícil\" o Sporting alcançar o título da I Liga de futebol, mas recusou afastar os 'leões' da corrida, evocando a recuperação protagonizada pelo 'seu' Flamengo na conquista do campeonato brasileiro.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a6742c354cd4.webp",
    "data": 1797361933,
    "autor": "",
@@ -6331,7 +6569,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Leonardo Jardim não exclui o Sporting da luta pelo título",
-   "resumo_original": "O treinador português Leonardo Jardim considerou hoje \"muito difícil\" o Sporting alcançar o título da I Liga de futebol, mas recusou afastar os 'leões' da corrida, evocando a recuperação protagonizada pelo 'seu' Flamengo na conquista do campeonato brasileiro.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6354,7 +6592,7 @@ window.FOOTGW = {
   {
    "titulo": "O drama de antigo jogador do Benfica: \"Enterrei o meu próprio pai\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100164/o-drama-de-antigo-jogador-do-benfica-enterrei-o-meu-proprio-pai#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Alexandre da Silva Mariano, conhecido no mundo do futebol simplesmente por Amaral, vestiu as cores do Benfica entre 1997 e 1998. Antes de se tornar futebolista, o brasileiro, que ficou conhecido como 'o coveiro', passou a infância e parte da juventude a trabalhar num cemitério na terra natal... precisamente como coveiro.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21874e26035.webp",
    "data": 1797360506,
    "autor": "",
@@ -6365,7 +6603,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "O drama de antigo jogador do Benfica: \"Enterrei o meu próprio pai\"",
-   "resumo_original": "Alexandre da Silva Mariano, conhecido no mundo do futebol simplesmente por Amaral, vestiu as cores do Benfica entre 1997 e 1998. Antes de se tornar futebolista, o brasileiro, que ficou conhecido como 'o coveiro', passou a infância e parte da juventude a trabalhar num cemitério na terra natal... precisamente como coveiro.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6388,7 +6626,7 @@ window.FOOTGW = {
   {
    "titulo": "O que fizeste, Galeno? Ex-FC Porto 'senta' adversários e faz obra de arte",
    "link": "https://www.noticiasaominuto.com/desporto/3100152/o-que-fizeste-galeno-ex-fc-porto-senta-adversarios-e-faz-obra-de-arte#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O minuto 41 do encontro entre o Al Ahli Jeddah e o Al Ettifaq foi de magia pura para quem esteve a assistir, esta terça-feira, com uma obra de arte a ter lugar no King Abdullah Sports City.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21828c8f621.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMjc1LCJjcm9wSGVpZ2h0Ijo3MTcsImNyb3BYIjoyNDEsImNyb3BZIjoxNDR9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjQ0MiwiY3JvcEhlaWdodCI6Nzg2LCJjcm9wWCI6NjAyLCJjcm9wWSI6OTJ9fQ==",
    "data": 1797358800,
    "autor": "",
@@ -6399,7 +6637,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "O que fizeste, Galeno? Ex-FC Porto 'senta' adversários e faz obra de arte",
-   "resumo_original": "O minuto 41 do encontro entre o Al Ahli Jeddah e o Al Ettifaq foi de magia pura para quem esteve a assistir, esta terça-feira, com uma obra de arte a ter lugar no King Abdullah Sports City.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6422,7 +6660,7 @@ window.FOOTGW = {
   {
    "titulo": "No fim houve 'D. Duarte Cunha'. O golo da vitória do FC Porto B em Chaves",
    "link": "https://www.noticiasaominuto.com/desporto/3100142/no-fim-houve-d-duarte-cunha-o-golo-da-vitoria-do-fc-porto-b-em-chaves#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Foi com um remate no último lance do encontro que o FC Porto B 'roubou' os três pontos frente ao Desportivo de Chaves, esta terça-feira, num encontro que 'durou' mais de 20 horas, ao ser adiado desde a noite de ontem por um nevoeiro carregado.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b217ce52e178.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxODM1LCJjcm9wSGVpZ2h0IjoxMDMyLCJjcm9wWCI6NDMsImNyb3BZIjowfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo1ODEsImNyb3BIZWlnaHQiOjEwMzIsImNyb3BYIjo3NzEsImNyb3BZIjowfX0=",
    "data": 1797357702,
    "autor": "",
@@ -6433,13 +6671,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "No fim houve 'D. Duarte Cunha'. O golo da vitória do FC Porto B em Chaves",
-   "resumo_original": "Foi com um remate no último lance do encontro que o FC Porto B 'roubou' os três pontos frente ao Desportivo de Chaves, esta terça-feira, num encontro que 'durou' mais de 20 horas, ao ser adiado desde a noite de ontem por um nevoeiro carregado.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "FC Porto B finta nevoeiro e vence Desportivo de Chaves nos descontos",
    "link": "https://www.noticiasaominuto.com/desporto/3100134/ii-liga-fc-porto-b-vence-desportivo-de-chaves-com-golo-solitario-nos-descontos#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto B venceu hoje o Desportivo de Chaves, por 1-0, com um golo de Duarte Cunha nos descontos, no encontro da 14.ª jornada da II Liga de futebol, interrompido na segunda-feira devido ao forte nevoeiro.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b217e03f3d04.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo4NjcsImNyb3BIZWlnaHQiOjQ4OCwiY3JvcFgiOjAsImNyb3BZIjoxMTN9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjY1MSwiY3JvcEhlaWdodCI6MTE1NywiY3JvcFgiOjk1LCJjcm9wWSI6MH19",
    "data": 1797357150,
    "autor": "",
@@ -6450,7 +6688,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "FC Porto B finta nevoeiro e vence Desportivo de Chaves nos descontos",
-   "resumo_original": "O FC Porto B venceu hoje o Desportivo de Chaves, por 1-0, com um golo de Duarte Cunha nos descontos, no encontro da 14.ª jornada da II Liga de futebol, interrompido na segunda-feira devido ao forte nevoeiro.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6473,7 +6711,7 @@ window.FOOTGW = {
   {
    "titulo": "Pedro D'Oliveira e o duelo com o Sporting: \"Se sentirmos medo...\"",
    "link": "https://www.noticiasaominuto.com/desporto/3100120/taca-de-portugal-atletico-visita-sporting-sem-medo-ou-mudanca-de-abordagem-caudio-e-cvideo#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador do Atlético, Pedro D'Oliveira, realçou hoje que a visita ao Sporting, na Taça de Portugal de futebol, \"é a mais fácil de preparar\" e rejeitou mudar a abordagem ao jogo da sua equipa.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6920ef784e241.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjB9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjEwNDQsImNyb3BIZWlnaHQiOjE4NTYsImNyb3BYIjoxMzk3LCJjcm9wWSI6MH19",
    "data": 1797355826,
    "autor": "",
@@ -6484,13 +6722,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Pedro D'Oliveira e o duelo com o Sporting: \"Se sentirmos medo...\"",
-   "resumo_original": "O treinador do Atlético, Pedro D'Oliveira, realçou hoje que a visita ao Sporting, na Taça de Portugal de futebol, \"é a mais fácil de preparar\" e rejeitou mudar a abordagem ao jogo da sua equipa.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Especialistas alertam para dificuldades na recuperação dos futebolistas",
    "link": "https://www.noticiasaominuto.com/desporto/3100123/especialistas-alertam-para-dificuldades-na-recuperacao-dos-futebolistas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O aumento da intensidade do futebol e a sobrecarga dos calendários competitivos motivaram hoje alertas de especialistas em saúde e performance desportiva para as dificuldades de recuperação dos jogadores e o consequente risco acrescido de lesões.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_64a0b3f7a3cfd.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMzYzLCJjcm9wSGVpZ2h0Ijo3NjcsImNyb3BYIjowLCJjcm9wWSI6MH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6NTEyLCJjcm9wSGVpZ2h0Ijo5MTEsImNyb3BYIjo3MDUsImNyb3BZIjowfX0=",
    "data": 1797355303,
    "autor": "",
@@ -6501,13 +6739,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Especialistas alertam para dificuldades na recuperação dos futebolistas",
-   "resumo_original": "O aumento da intensidade do futebol e a sobrecarga dos calendários competitivos motivaram hoje alertas de especialistas em saúde e performance desportiva para as dificuldades de recuperação dos jogadores e o consequente risco acrescido de lesões.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Luís Tralhão quer defender baliza como o Castelo de Leiria ante FC Porto",
    "link": "https://www.noticiasaominuto.com/desporto/3100109/taca-de-portugal-treinador-da-uniao-quer-defender-baliza-como-o-castelo-de-leiria-ante-fc-porto-caudio-e-cvideo#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador da União de Leiria disse hoje que a equipa vai defender a sua baliza como o castelo da cidade, no jogo dos oitavos de final da Taça de Portugal frente ao FC Porto, na quinta-feira.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a5fa431938bd.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjY5fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjE3MDcsImNyb3BYIjo4MjksImNyb3BZIjowfX0=",
    "data": 1797354454,
    "autor": "",
@@ -6518,7 +6756,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Luís Tralhão quer defender baliza como o Castelo de Leiria ante FC Porto",
-   "resumo_original": "O treinador da União de Leiria disse hoje que a equipa vai defender a sua baliza como o castelo da cidade, no jogo dos oitavos de final da Taça de Portugal frente ao FC Porto, na quinta-feira.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6609,7 +6847,7 @@ window.FOOTGW = {
   {
    "titulo": "Messi bate ex-Benfica e é melhor jogador da MLS pelo 3.º ano consecutivo",
    "link": "https://www.noticiasaominuto.com/desporto/3100073/messi-eleito-melhor-jogador-da-mls-pelo-terceiro-ano-consecutivo#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O argentino Lionel Messi, jogador do Inter Miami, conquistou hoje pelo terceiro ano consecutivo o prémio de 'Jogador Mais Valioso' (MVP) da época regular do campeonato norte-americano de futebol (MLS).",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1059275f313.webp",
    "data": 1797352079,
    "autor": "",
@@ -6620,7 +6858,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Messi bate ex-Benfica e é melhor jogador da MLS pelo 3.º ano consecutivo",
-   "resumo_original": "O argentino Lionel Messi, jogador do Inter Miami, conquistou hoje pelo terceiro ano consecutivo o prémio de 'Jogador Mais Valioso' (MVP) da época regular do campeonato norte-americano de futebol (MLS).",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6677,7 +6915,7 @@ window.FOOTGW = {
   {
    "titulo": "Oficial: Paco López é o novo treinador do Málaga",
    "link": "https://www.noticiasaominuto.com/desporto/3100032/paco-lopez-e-o-novo-treinador-do-malaga#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador espanhol Paco López é o novo treinador do Málaga, sucedendo ao compatriota Juanfran Funes, despedido na passada quinta-feira, na sequência da derrota por 6-1 frente ao Sevilha, anunciou hoje clube espanhol de futebol.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b215db41fd88.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxODkxLCJjcm9wSGVpZ2h0IjoxMDY0LCJjcm9wWCI6MCwiY3JvcFkiOjczfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjoxMDY0LCJjcm9wSGVpZ2h0IjoxODkxLCJjcm9wWCI6Mzg5LCJjcm9wWSI6MH19",
    "data": 1797348959,
    "autor": "",
@@ -6688,7 +6926,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Oficial: Paco López é o novo treinador do Málaga",
-   "resumo_original": "O treinador espanhol Paco López é o novo treinador do Málaga, sucedendo ao compatriota Juanfran Funes, despedido na passada quinta-feira, na sequência da derrota por 6-1 frente ao Sevilha, anunciou hoje clube espanhol de futebol.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6711,7 +6949,7 @@ window.FOOTGW = {
   {
    "titulo": "Lamine Yamal descola de Haaland e é o jogador mais valioso da história",
    "link": "https://www.noticiasaominuto.com/desporto/3099996/lamine-yamal-descola-de-haaland-e-e-o-jogador-mais-valioso-da-historia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Lamine Yamal vincou, esta terça-feira, ainda mais o nome na história do futebol mundial, ao tornar-se no jogador mais valioso de sempre do portal especializado Transfermarkt, na sequência da mais recente atualização de La Liga, que levou a que o seu passe 'disparasse' em 30 milhões de euros, para os 250 milhões de euros.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6ae6648d1b9ae.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjM0fX0=",
    "data": 1797346304,
    "autor": "",
@@ -6722,7 +6960,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Lamine Yamal descola de Haaland e é o jogador mais valioso da história",
-   "resumo_original": "Lamine Yamal vincou, esta terça-feira, ainda mais o nome na história do futebol mundial, ao tornar-se no jogador mais valioso de sempre do portal especializado Transfermarkt, na sequência da mais recente atualização de La Liga, que levou a que o seu passe 'disparasse' em 30 milhões de euros, para os 250 milhões de euros.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6796,7 +7034,7 @@ window.FOOTGW = {
   {
    "titulo": "LPFP procura reforçar iniciativas de proteção da saúde dos jogadores",
    "link": "https://www.noticiasaominuto.com/desporto/3099953/liga-de-clubes-quer-reforcar-iniciativas-de-protecao-da-saude-dos-jogadores#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O presidente da Liga Portuguesa de Futebol Profissional (LPFP), Reinaldo Teixeira, defendeu hoje o reforço das iniciativas de proteção da saúde dos jogadores, através de uma maior articulação entre sociedades desportivas e profissionais das diferentes especialidades médicas.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_67f915c4c7129.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNjAwLCJjcm9wSGVpZ2h0Ijo5MDAsImNyb3BYIjowLCJjcm9wWSI6ODd9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjYyMiwiY3JvcEhlaWdodCI6MTEwNiwiY3JvcFgiOjc0NSwiY3JvcFkiOjB9fQ==",
    "data": 1797342254,
    "autor": "",
@@ -6807,7 +7045,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "LPFP procura reforçar iniciativas de proteção da saúde dos jogadores",
-   "resumo_original": "O presidente da Liga Portuguesa de Futebol Profissional (LPFP), Reinaldo Teixeira, defendeu hoje o reforço das iniciativas de proteção da saúde dos jogadores, através de uma maior articulação entre sociedades desportivas e profissionais das diferentes especialidades médicas.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6847,7 +7085,7 @@ window.FOOTGW = {
   {
    "titulo": "FC Porto em sentido em Leiria: \"Já houve um sinal de preocupação...\"",
    "link": "https://www.noticiasaominuto.com/desporto/3099942/fc-porto-em-sentido-em-leiria-ja-houve-um-sinal-de-preocupacao#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto desloca-se, na próxima quinta-feira, pelas 19h00 (hora de Portugal Continental), ao Estádio Dr. Magalhães Pessoa, onde terá pela frente a União de Leiria, em encontro a contar para os oitavos de final da Taça de Portugal, depois de, na última ronda, ter necessitado de recorrer ao desempate por grandes penalidades para evitar a surpresa, diante do Paredes.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b0d8158f0ee8.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjE0fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo3NjgsImNyb3BIZWlnaHQiOjEzNjYsImNyb3BYIjoxNzksImNyb3BZIjo0N319",
    "data": 1797341497,
    "autor": "",
@@ -6858,7 +7096,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "FC Porto em sentido em Leiria: \"Já houve um sinal de preocupação...\"",
-   "resumo_original": "O FC Porto desloca-se, na próxima quinta-feira, pelas 19h00 (hora de Portugal Continental), ao Estádio Dr. Magalhães Pessoa, onde terá pela frente a União de Leiria, em encontro a contar para os oitavos de final da Taça de Portugal, depois de, na última ronda, ter necessitado de recorrer ao desempate por grandes penalidades para evitar a surpresa, diante do Paredes.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6881,7 +7119,7 @@ window.FOOTGW = {
   {
    "titulo": "Presidente da Liga responde ao Benfica: \"Sinceramente, não me agrada\"",
    "link": "https://www.noticiasaominuto.com/desporto/3099926/presidente-da-liga-responde-ao-benfica-sinceramente-nao-me-agrada#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Reinaldo Teixeira, presidente da Liga Portugal, aproveitou, ao final da manhã desta terça-feira, a presença na Conferência Anual em Saúde e Portugal promovida pelo organismo para quebrar o silêncio a propósito da 'guerra' declarada pelo Benfica ao processo de centralização dos direitos televisivos.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6ab2bc8723613.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MTgyLCJjcm9wWSI6Mjg4fX0=",
    "data": 1797340271,
    "autor": "",
@@ -6892,7 +7130,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Presidente da Liga responde ao Benfica: \"Sinceramente, não me agrada\"",
-   "resumo_original": "Reinaldo Teixeira, presidente da Liga Portugal, aproveitou, ao final da manhã desta terça-feira, a presença na Conferência Anual em Saúde e Portugal promovida pelo organismo para quebrar o silêncio a propósito da 'guerra' declarada pelo Benfica ao processo de centralização dos direitos televisivos.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -6966,7 +7204,7 @@ window.FOOTGW = {
   {
    "titulo": "Mateus Fernandes em queda no Tottenham: \"Precisamos de grandes jogadores\"",
    "link": "https://www.noticiasaominuto.com/desporto/3099854/mateus-fernandes-em-queda-no-tottenham-precisamos-de-grandes-jogadores#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Adquirido ao West Ham, no passado mercado de transferências de verão, a troco de uma verba próxima dos 100 milhões de euros, Mateus Fernandes viu-se, de súbito, em 'queda livre', no Tottenham, ao ponto de não ter saído nos dois últimos jogos, contra Arsenal (empate a uma bola) e Hull City (derrota, por 2-0).",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2129d68cff1.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjIxfX0=",
    "data": 1797335580,
    "autor": "",
@@ -6977,7 +7215,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Mateus Fernandes em queda no Tottenham: \"Precisamos de grandes jogadores\"",
-   "resumo_original": "Adquirido ao West Ham, no passado mercado de transferências de verão, a troco de uma verba próxima dos 100 milhões de euros, Mateus Fernandes viu-se, de súbito, em 'queda livre', no Tottenham, ao ponto de não ter saído nos dois últimos jogos, contra Arsenal (empate a uma bola) e Hull City (derrota, por 2-0).",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -7000,7 +7238,7 @@ window.FOOTGW = {
   {
    "titulo": "UEFA nomeia árbitro esloveno para o Sporting de Braga-Egnatia",
    "link": "https://www.noticiasaominuto.com/desporto/3099844/lce-arbitro-esloveno-martin-matosa-no-sporting-de-braga-egnatia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Matosa, de 31 anos, terá como assistentes os compatriotas Matej Zunic e Aleksandar Kasapovic, Asmir Sagrkovic como videoárbitro (VAR), coadjuvado por Aleksandar Matkovic, e Mateo Tozan como quarto árbitro.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21252692393.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjIyfX0=",
    "data": 1797334329,
    "autor": "",
@@ -7011,13 +7249,13 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "UEFA nomeia árbitro esloveno para o Sporting de Braga-Egnatia",
-   "resumo_original": "Matosa, de 31 anos, terá como assistentes os compatriotas Matej Zunic e Aleksandar Kasapovic, Asmir Sagrkovic como videoárbitro (VAR), coadjuvado por Aleksandar Matkovic, e Mateo Tozan como quarto árbitro.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
    "titulo": "Dos jogos às folgas. Acordo revoluciona descanso dos jogadores na Europa",
    "link": "https://www.noticiasaominuto.com/desporto/3099835/futebol-europeu-acorda-dois-dias-entre-jogos-e-tres-semanas-de-ferias-seguidas#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A resolução conjunta, adotada no âmbito do diálogo social da União Europeia (UE), estabelece orientações comuns sobre períodos de descanso e recuperação, tendo em conta as diferentes exigências competitivas, as deslocações, os compromissos das seleções nacionais e as circunstâncias individuais dos jogadores.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6342649130066.webp",
    "data": 1797333799,
    "autor": "",
@@ -7028,7 +7266,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Dos jogos às folgas. Acordo revoluciona descanso dos jogadores na Europa",
-   "resumo_original": "A resolução conjunta, adotada no âmbito do diálogo social da União Europeia (UE), estabelece orientações comuns sobre períodos de descanso e recuperação, tendo em conta as diferentes exigências competitivas, as deslocações, os compromissos das seleções nacionais e as circunstâncias individuais dos jogadores.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -7085,7 +7323,7 @@ window.FOOTGW = {
   {
    "titulo": "Cédric Soares arrasa São Paulo: \"Não podem considerar o jogador burro\"",
    "link": "https://www.noticiasaominuto.com/desporto/3099788/cedric-soares-arrasa-sao-paulo-nao-podem-considerar-o-jogador-burro#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Cédric Soares concedeu, esta terça-feira, uma extensa entrevista ao portal brasileiro Globoesporte , na qual quebrou o silêncio a propósito do facto de ter sido afastado do plantel principal do São Paulo, motivo pelo qual terminou a temporada desportiva de 2026 com apenas 16 jogos realizados, o último dos quais a 16 de maio, quando foi lançado os últimos segundos da derrota sofrida na visita ao Fluminense, por 2-1.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b21143736264.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MjI5LCJjcm9wWSI6MjF9fQ==",
    "data": 1797330565,
    "autor": "",
@@ -7096,7 +7334,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Cédric Soares arrasa São Paulo: \"Não podem considerar o jogador burro\"",
-   "resumo_original": "Cédric Soares concedeu, esta terça-feira, uma extensa entrevista ao portal brasileiro Globoesporte , na qual quebrou o silêncio a propósito do facto de ter sido afastado do plantel principal do São Paulo, motivo pelo qual terminou a temporada desportiva de 2026 com apenas 16 jogos realizados, o último dos quais a 16 de maio, quando foi lançado os últimos segundos da derrota sofrida na visita ao Fluminense, por 2-1.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -7136,7 +7374,7 @@ window.FOOTGW = {
   {
    "titulo": "\"Cristiano Ronaldo é o melhor jogador da história do futebol mundial\"",
    "link": "https://www.noticiasaominuto.com/desporto/3099759/cristiano-ronaldo-e-o-melhor-jogador-da-historia-do-futebol-mundial#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Jorge Mendes concedeu uma extensa entrevista à edição desta terça-feira do jornal italiano Tuttosport , à margem da gala de entrega de entrega do Golden Boy, na qual se deixou render a Cristiano Ronaldo, compatriota que agenciou durante largos anos, e que está, agora, a apenas 11 golos de chegar aos 1.000 na carreira.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a11e3c77a00b.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MzMxLCJjcm9wWSI6MTU5fX0=",
    "data": 1797327772,
    "autor": "",
@@ -7147,7 +7385,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "\"Cristiano Ronaldo é o melhor jogador da história do futebol mundial\"",
-   "resumo_original": "Jorge Mendes concedeu uma extensa entrevista à edição desta terça-feira do jornal italiano Tuttosport , à margem da gala de entrega de entrega do Golden Boy, na qual se deixou render a Cristiano Ronaldo, compatriota que agenciou durante largos anos, e que está, agora, a apenas 11 golos de chegar aos 1.000 na carreira.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -7170,7 +7408,7 @@ window.FOOTGW = {
   {
    "titulo": "Sporting de Braga a um ponto do playoff da Liga Conferência Europa",
    "link": "https://www.noticiasaominuto.com/desporto/3099728/lce-sporting-de-braga-a-um-ponto-de-garantir-presenca-no-play-off#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "No 19.º lugar, com sete pontos, a equipa orientada por Franclim Carvalho, que na segunda-feira perdeu por 3-2 com o Benfica, para a I Liga portuguesa, recebe os albaneses do Egnatia, na quinta-feira, na sexta e última jornada, no Estádio Municipal de Braga, com o empate a assegurar a qualificação para o play-off de acesso aos oitavos de final com um empate.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a876b0414971.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ5LCJjcm9wSGVpZ2h0IjoxMTUzLCJjcm9wWCI6MCwiY3JvcFkiOjI0fX0=",
    "data": 1797325531,
    "autor": "",
@@ -7181,7 +7419,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Sporting de Braga a um ponto do playoff da Liga Conferência Europa",
-   "resumo_original": "No 19.º lugar, com sete pontos, a equipa orientada por Franclim Carvalho, que na segunda-feira perdeu por 3-2 com o Benfica, para a I Liga portuguesa, recebe os albaneses do Egnatia, na quinta-feira, na sexta e última jornada, no Estádio Municipal de Braga, com o empate a assegurar a qualificação para o play-off de acesso aos oitavos de final com um empate.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -7221,7 +7459,7 @@ window.FOOTGW = {
   {
    "titulo": "Benfica, FC Porto e Sporting com via aberta rumo aos 'quartos' da Taça",
    "link": "https://www.noticiasaominuto.com/desporto/3099724/taca-de-portugal-benfica-fc-porto-e-sporting-com-via-aberta-rumo-aos-quartos-de-final#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "As 'águias', recordistas de títulos da competição, com 26 conquistados, e os 'dragões', que venceram 20 vezes a Taça de Portugal, defrontam na quinta-feira duas equipas da II Liga, o Tondela (em casa) e a União de Leiria (fora), respetivamente, enquanto os 'leões', detentores de 18 troféus, recebem na quarta-feira o Atlético, da Liga 3.",
+   "resumo": "",
    "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b03638a3625b.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MjU3LCJjcm9wWSI6MzEwfX0=",
    "data": 1797325307,
    "autor": "",
@@ -7232,24 +7470,7 @@ window.FOOTGW = {
    "idioma": "pt",
    "gb": false,
    "titulo_original": "Benfica, FC Porto e Sporting com via aberta rumo aos 'quartos' da Taça",
-   "resumo_original": "As 'águias', recordistas de títulos da competição, com 26 conquistados, e os 'dragões', que venceram 20 vezes a Taça de Portugal, defrontam na quinta-feira duas equipas da II Liga, o Tondela (em casa) e a União de Leiria (fora), respetivamente, enquanto os 'leões', detentores de 18 troféus, recebem na quarta-feira o Atlético, da Liga 3.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Ferdinand não votou em CR7 para a Bola de Ouro: \"Não tenho lealdade cega\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3099734/ferdinand-nao-votou-em-cr7-para-a-bola-de-ouro-nao-tenho-lealdade-cega#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Rio Ferdinand aproveitou, esta segunda-feira, o mais recente episódio do próprio podcast, intitulado ' Rio Ferdinand Presents ', para explica os motivos pelos quais não votou em Cristiano Ronaldo, na Bola de Ouro de 2010, quando a mesma foi atribuída a Lionel Messi, tendo o antigo companheiro de equipa, no Manchester United, ficado pelo sexto lugar.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_648c79b141773.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxODI5LCJjcm9wSGVpZ2h0IjoxMDI5LCJjcm9wWCI6MjIzLCJjcm9wWSI6MTR9fQ==",
-   "data": 1797325213,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "e434f049a2880318638e4ba7da7d1350",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Ferdinand não votou em CR7 para a Bola de Ouro: \"Não tenho lealdade cega\"",
-   "resumo_original": "Rio Ferdinand aproveitou, esta segunda-feira, o mais recente episódio do próprio podcast, intitulado ' Rio Ferdinand Presents ', para explica os motivos pelos quais não votou em Cristiano Ronaldo, na Bola de Ouro de 2010, quando a mesma foi atribuída a Lionel Messi, tendo o antigo companheiro de equipa, no Manchester United, ficado pelo sexto lugar.",
+   "resumo_original": "",
    "traduzido": false
   },
   {
@@ -7270,23 +7491,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "O momento (único) em que João Palhinha é engolido por adeptos do Benfica",
-   "link": "https://www.noticiasaominuto.com/desporto/3099722/o-momento-unico-em-que-joao-palhinha-e-engolido-por-adeptos-do-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Benfica recebeu e bateu, esta segunda-feira, o Sporting de Braga, por 3-2, no ('louco') encontro de encerramento da 14.ª jornada da I Liga, que só ficou resolvido cinco minutos depois dos 90, na sequência de um golo de João Palhinha.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b20faf40a74d.webp",
-   "data": 1797323599,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "892f8bf6fe8ae46ce5074a32bf6c4f71",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "O momento (único) em que João Palhinha é engolido por adeptos do Benfica",
-   "resumo_original": "O Benfica recebeu e bateu, esta segunda-feira, o Sporting de Braga, por 3-2, no ('louco') encontro de encerramento da 14.ª jornada da I Liga, que só ficou resolvido cinco minutos depois dos 90, na sequência de um golo de João Palhinha.",
-   "traduzido": false
-  },
-  {
    "titulo": "O Cruz Azul conquista títulos consecutivos da Liga MX para acabar com a \"maldição\" infame do clube",
    "link": "https://www.espn.com/soccer/story/_/id/50778654/cruz-azul-liga-mx-2026-apertura",
    "resumo": "",
@@ -7302,23 +7506,6 @@ window.FOOTGW = {
    "titulo_original": "Cruz Azul win back-to-back Liga MX titles to banish club's infamous 'curse'",
    "resumo_original": "Cruz Azul had become synonymous with dramatic failures and bad luck. But that's all in the past after the Mexican giants claimed a second straight title.",
    "traduzido": true
-  },
-  {
-   "titulo": "Ver para crer. Neymar filma cabras e batiza uma de... Cristiano Ronaldo",
-   "link": "https://www.noticiasaominuto.com/desporto/3099715/ver-para-crer-neymar-filma-cabras-e-batiza-uma-de-cristiano-ronaldo#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Encerrada que está a temporada desportiva de 2026 do futebol brasileiro, Neymar vai aproveitando para desfrutar das férias na natureza, tendo recorrido, esta segunda-feira, às redes sociais para publicar um vídeo, no mínimo, caricato.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b20f7db6ccb8.webp",
-   "data": 1797322773,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "0bd0d8bc805304912801ac7dce22bdb2",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Ver para crer. Neymar filma cabras e batiza uma de... Cristiano Ronaldo",
-   "resumo_original": "Encerrada que está a temporada desportiva de 2026 do futebol brasileiro, Neymar vai aproveitando para desfrutar das férias na natureza, tendo recorrido, esta segunda-feira, às redes sociais para publicar um vídeo, no mínimo, caricato.",
-   "traduzido": false
   },
   {
    "titulo": "Rumores de transferências, notícias: a Juventus quer Balogun, da seleção dos EUA, por empréstimo",
@@ -7355,23 +7542,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Vozinha visa aproveitadores e atira: \"Tinha o sonho de jogar no Benfica\"",
-   "link": "https://www.noticiasaominuto.com/desporto/3099703/vozinha-visa-aproveitadores-e-atira-tinha-o-sonho-de-jogar-no-benfica#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Vozinha concedeu uma extensa entrevista à edição desta terça-feira do jornal espanhol Marca , na qual abordou aquele que foi \"o mês mais louco\" da sua vida, no qual, apesar de desempregado, virou herói nacional (e até mesmo internacional), por conta das boas exibições assinadas ao serviço de Cabo Verde, no Campeonato do Mundo.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a334c05dfaaf.webp",
-   "data": 1797322210,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "d0931db7c238d85f71d4beb10fec19e9",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Vozinha visa aproveitadores e atira: \"Tinha o sonho de jogar no Benfica\"",
-   "resumo_original": "Vozinha concedeu uma extensa entrevista à edição desta terça-feira do jornal espanhol Marca , na qual abordou aquele que foi \"o mês mais louco\" da sua vida, no qual, apesar de desempregado, virou herói nacional (e até mesmo internacional), por conta das boas exibições assinadas ao serviço de Cabo Verde, no Campeonato do Mundo.",
-   "traduzido": false
-  },
-  {
    "titulo": "Lista dos travessos da SPFL: quem precisa melhorar?",
    "link": "https://www.bbc.co.uk/sounds/play/p0pt9vpz?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -7404,40 +7574,6 @@ window.FOOTGW = {
    "titulo_original": "The Irishman thriving in Norway after leaving Liverpool",
    "resumo_original": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
    "traduzido": true
-  },
-  {
-   "titulo": "Não foi só Cristiano Ronaldo. Os portugueses que já jogaram pela Juventus",
-   "link": "https://www.noticiasaominuto.com/desporto/3091519/nao-foi-so-cristiano-ronaldo-os-portugueses-que-ja-jogaram-pela-juventus#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Juventus entrou em campo na segunda-feira para medir forças contra o Monza na mais recente jornada do campeonato italiano.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6a01df8d37c1b.webp",
-   "data": 1797320559,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "5edf26e54365bd681c5d99bd28b37b83",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Não foi só Cristiano Ronaldo. Os portugueses que já jogaram pela Juventus",
-   "resumo_original": "A Juventus entrou em campo na segunda-feira para medir forças contra o Monza na mais recente jornada do campeonato italiano.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Agora ou nunca. Taça de Portugal é 'final' para 3 jogadores do Sporting",
-   "link": "https://www.noticiasaominuto.com/desporto/3099054/agora-ou-nunca-taca-de-portugal-e-final-para-3-jogadores-do-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "Com a moral em alta, por conta da goleada aplicada, no passado fim de semana, ao Gil Vicente, em pleno Estádio Cidade de Barcelos, por 0-4, o Sporting centra, agora, todas as atenções no regresso ao Estádio José Alvalade, onde, pelas 20h45 (hora de Portugal Continental) de quarta-feira, terá pela frente o Atlético CP.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1fa48c0ad21.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjE2fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjoxMTExLCJjcm9wSGVpZ2h0IjoxOTc1LCJjcm9wWCI6NjY5LCJjcm9wWSI6MH19",
-   "data": 1797320524,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "be2edc821b65be52f2cef91e2ca3668c",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Agora ou nunca. Taça de Portugal é 'final' para 3 jogadores do Sporting",
-   "resumo_original": "Com a moral em alta, por conta da goleada aplicada, no passado fim de semana, ao Gil Vicente, em pleno Estádio Cidade de Barcelos, por 0-4, o Sporting centra, agora, todas as atenções no regresso ao Estádio José Alvalade, onde, pelas 20h45 (hora de Portugal Continental) de quarta-feira, terá pela frente o Atlético CP.",
-   "traduzido": false
   },
   {
    "titulo": "Chiakha, ligado ao Celtic, pode ser transferido em janeiro – rumores",
@@ -8936,57 +9072,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Será que Lewis-Potter está se esforçando para entrar na disputa pela seleção da Inglaterra?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a0d1/live/7175fd70-f684-11f1-8195-9b194497d3ab.jpg",
-   "data": 1797118878,
-   "autor": "",
-   "categoria": "",
-   "id": "248fa3b4ec6cb83df579042c1d189683",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Is Lewis-Potter forcing his way into England contention?",
-   "resumo_original": "Conor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Confira a partida do dia de sábado",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr1by.jpg",
-   "data": 1797118245,
-   "autor": "",
-   "categoria": "",
-   "id": "2a5e9f810b759c6bc24e3cb9396398a0",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Catch up on Saturday's Match of the Day",
-   "resumo_original": "With Man City v Chelsea, Liverpool v Leeds, Ipswich v Newcastle and Fulham v Brentford",
-   "traduzido": true
-  },
-  {
-   "titulo": "MacPhee se mostra fundamental enquanto o Chelsea aproveita o sucesso nas jogadas ensaiadas – análise",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a5df/live/70eefa80-f681-11f1-a11e-7d1d67700488.jpg",
-   "data": 1797118245,
-   "autor": "",
-   "categoria": "",
-   "id": "f5e5b20f4ff68c701bf04d67caae4f3a",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
-   "resumo_original": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-   "traduzido": true
-  },
-  {
    "titulo": "Reviravolta do Como frente ao Bolonha mantém perseguição aos primeiros",
    "link": "https://www.rtp.pt/noticias/futebol-internacional/reviravolta-do-como-frente-ao-bolonha-mantem-perseguicao-aos-primeiros_d1785131",
    "resumo": "O Como aproximou-se hoje dos clubes da frente da Liga italiana de futebol, depois de vencer em casa, graças a uma reviravolta, o Bolonha, por 2-1, em jogo da 15.ª jornada.",
@@ -9053,57 +9138,6 @@ window.FOOTGW = {
    "titulo_original": "Vitinha marca em vitória clara do PSG no dérbi de Paris",
    "resumo_original": "Um golo do português Vitinha aos 10 minutos, de grande penalidade, abriu hoje o marcador na vitória do PSG sobre o Paris FC, por 2-0, no dérbi parisiense da Liga francesa de futebol.",
    "traduzido": false
-  },
-  {
-   "titulo": "Drama, caos e incerteza – uma partida que resume a temporada do Manchester City",
-   "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg",
-   "data": 1797110341,
-   "autor": "",
-   "categoria": "",
-   "id": "5116fff46bbf926a39a0a38b32ccecc1",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-   "resumo_original": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Sem Lankshear, não há problema para o Boro – Conclusões de Sam Parkin sobre a EFL",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93db/live/2d4a1790-801e-11f0-ab3e-bd52082cd0ae.png",
-   "data": 1797109459,
-   "autor": "",
-   "categoria": "",
-   "id": "1b3ed945e711699f4eff7764697809c1",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
-   "resumo_original": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Manchester City empata com o Chelsea em um jogo emocionante de seis gols após um gol contra no final",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
-   "data": 1797109308,
-   "autor": "",
-   "categoria": "",
-   "id": "f574a8dc00b2c6d2a60db07343c71924",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Man City draw with Chelsea in six-goal thriller after late own goal",
-   "resumo_original": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-   "traduzido": true
   },
   {
    "titulo": "FC Barcelona goleia em Málaga e continua imparável na Liga espanhola",
@@ -9634,13 +9668,13 @@ window.FOOTGW = {
   },
   {
    "titulo": "Portugal em casa com Alemanha, Bielorrússia e Macedónia na corrida ao Euro de sub-17",
-   "link": "https://www.rtp.pt/noticias/futebol-internacional/portugal-em-casa-com-alemanha-bielorrussia-e-macedonia-na-corrida-ao-euro-de-sub-17_d1784578",
+   "link": "https://www.rtp.pt/noticias/selecao-nacional/portugal-em-casa-com-alemanha-bielorrussia-e-macedonia-na-corrida-ao-euro-de-sub-17_d1784578",
    "resumo": "Portugal vai defrontar, em Lisboa, Alemanha, Bielorrússia e Macedónia do Norte no Grupo A2 da segunda ronda de qualificação para o Europeu de futebol de sub-17 de 2027, ditou o sorteio realizado hoje na sede da UEFA.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/f0/f0675dcd9d4fad01dd0889f959c60e3e.jpg?w=350&q=50&auto=format",
    "data": 1796915413,
    "autor": "",
    "categoria": "Futebol Internacional",
-   "id": "a48acd3933db65d07577a6d0ece198cb",
+   "id": "259a47951c696db420716455403ffa0c",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
@@ -10310,40 +10344,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Médio Declan Rice renova com o Arsenal num acordo de “longa duração”",
    "resumo_original": "O médio Declan Rice renovou contrato com o Arsenal, revelou hoje o clube inglês de futebol, sem revelar a duração do mesmo, salientando que se trata de um acordo de “longa duração”.",
-   "traduzido": false
-  },
-  {
-   "titulo": "O campeão da Copa do Mundo pela Inglaterra ajuda a zona de conflito \"escondida\" dos Camarões",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/139f/live/98b9ad00-ed83-11f1-99a1-253766e7ad8b.png",
-   "data": 1796642178,
-   "autor": "",
-   "categoria": "",
-   "id": "5dd6b797b4154ea3fa4cb3f150f68ec2",
-   "fonte_id": "bbc-africa",
-   "fonte_nome": "BBC Sport África",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
-   "resumo_original": "Danny Namaso won the Under-17 World Cup with England but is now playing for Cameroon and using his profile to boost youth football in a part of the country beset by conflict.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Jovens promessas portuguesas e brasileiras brilharam nos Jogos Olímpicos da Juventude",
-   "link": "https://www.rfi.fr/pt/programas/desporto/20261130-jovens-promessas-portuguesas-e-brasileiras-brilharam-nos-jogos-ol%C3%ADmpicos-da-juventude",
-   "resumo": "O Senegal continua no centro das atenções. Actualmente em Saly, perto da capital, Dacar, decorre o Campeonato Africano das Nações de futebol de praia com a presença de Moçambique e de Angola. Há pouco mais de duas semanas, Dacar, Saly e Diamniadio, acolheram os Jogos Olímpicos da Juventude, onde as jovens promessas portuguesas e brasileiras acabaram por brilhar.",
-   "imagem": "https://s.rfi.fr/media/display/09a0e508-d568-11f1-b656-a575454bc579/w:1024/p:16x9/AP26304724782988.jpg",
-   "data": 1796047861,
-   "autor": "Marco Martins",
-   "categoria": "Desporto",
-   "id": "7f4848b26428884443aeb0431cd09b9a",
-   "fonte_id": "rfi",
-   "fonte_nome": "RFI África",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Jovens promessas portuguesas e brasileiras brilharam nos Jogos Olímpicos da Juventude",
-   "resumo_original": "O Senegal continua no centro das atenções. Actualmente em Saly, perto da capital, Dacar, decorre o Campeonato Africano das Nações de futebol de praia com a presença de Moçambique e de Angola. Há pouco mais de duas semanas, Dacar, Saly e Diamniadio, acolheram os Jogos Olímpicos da Juventude, onde as jovens promessas portuguesas e brasileiras acabaram por brilhar.",
    "traduzido": false
   }
  ]
