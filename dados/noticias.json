@@ -1,5 +1,5 @@
 {
- "atualizado_em": 1797724901,
+ "atualizado_em": 1797741959,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@
    "ok": true,
    "erro": null,
    "total": 1,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 63,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "total": 61,
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -53,8 +53,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,7 +64,7 @@
    "ok": false,
    "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 87,
-   "ultima_tentativa": 1797724901,
+   "ultima_tentativa": 1797741959,
    "ultimo_sucesso": 1797636055
   },
   "record": {
@@ -75,8 +75,8 @@
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@
    "ok": true,
    "erro": null,
    "total": 5,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,8 +130,8 @@
    "ok": true,
    "erro": null,
    "total": 8,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1797724901,
-   "ultimo_sucesso": 1797724901
+   "ultima_tentativa": 1797741959,
+   "ultimo_sucesso": 1797741959
   }
  },
  "itens": [
@@ -179,6 +179,176 @@
    "titulo_original": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "resumo_original": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "traduzido": true
+  },
+  {
+   "titulo": "Álvaro Pacheco prepara mais novidades no V. Guimarães",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/alvaro-pacheco-prepara-mais-novidades-no-v-guimaraes",
+   "resumo": "Treinador pondera optar pelo esquema de três centrais frente ao Santa Clara",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-00-32-34-2482997.jpg",
+   "data": 1797741060,
+   "autor": "",
+   "categoria": "V. Guimarães",
+   "id": "b36b77d2713e928cb77966c62e7be234",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Álvaro Pacheco prepara mais novidades no V. Guimarães",
+   "resumo_original": "Treinador pondera optar pelo esquema de três centrais frente ao Santa Clara",
+   "traduzido": false
+  },
+  {
+   "titulo": "Sporting anuncia regresso do videocast 'ADN de Leão' e Paulo Fonseca é o primeiro convidado",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/sporting-anuncia-regresso-do-videocast-adn-de-leao-e-paulo-fonseca-e-o-primeiro-convidado",
+   "resumo": "Treinador dos leões gravou episódio com o humorista Guilherme Geirinhas",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-00-46-44-2483003.jpg",
+   "data": 1797727620,
+   "autor": "",
+   "categoria": "Sporting",
+   "id": "109ae613781238e19bc4512221624e50",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Sporting anuncia regresso do videocast 'ADN de Leão' e Paulo Fonseca é o primeiro convidado",
+   "resumo_original": "Treinador dos leões gravou episódio com o humorista Guilherme Geirinhas",
+   "traduzido": false
+  },
+  {
+   "titulo": "Las portadas del día",
+   "link": "https://www.marca.com/futbol/album/2026/12/20/portadas-dia.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/20/6b27244fd3870.jpeg",
+   "data": 1797727491,
+   "autor": "Delfín Melero Castillo",
+   "categoria": "Fútbol",
+   "id": "18e12210e9dfd7730c00218b73de198d",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Las portadas del día",
+   "resumo_original": "Así vienen los periódicos deportivos de este domingo 20 de diciembre de 2026.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Sp. Braga vence dérbi minhoto frente ao V. Guimarães",
+   "link": "https://www.record.pt/futebol/futebol-feminino/detalhe/sp-braga-vence-derbi-minhoto-frente-ao-v-guimaraes",
+   "resumo": "Erros defensivos das vimaranenses foram bem aproveitados em jogo desnivelado",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-00-17-17-2482994.jpg",
+   "data": 1797725940,
+   "autor": "",
+   "categoria": "Futebol Feminino",
+   "id": "a4fac700a9e5efa844a6babe7b7dbcb6",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Sp. Braga vence dérbi minhoto frente ao V. Guimarães",
+   "resumo_original": "Erros defensivos das vimaranenses foram bem aproveitados em jogo desnivelado",
+   "traduzido": false
+  },
+  {
+   "titulo": "Amorim e os que diziam que não chegaria ao Natal: «O Man. United ajudou-me. O meu ego é muito mais pequeno...»",
+   "link": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/amorim-e-os-que-diziam-que-nao-chegaria-ao-natal-o-man-united-ajudou-me-o-meu-ego-e-muito-mais-pequeno",
+   "resumo": "Treinador do Milan após empate caseiro frente ao Como",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-00-16-05-2482993.jpg",
+   "data": 1797725760,
+   "autor": "",
+   "categoria": "AC Milan",
+   "id": "7953fac56a1763fdcd95adefe5a6c8a6",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Amorim e os que diziam que não chegaria ao Natal: «O Man. United ajudou-me. O meu ego é muito mais pequeno...»",
+   "resumo_original": "Treinador do Milan após empate caseiro frente ao Como",
+   "traduzido": false
+  },
+  {
+   "titulo": "Benfica vence na receção ao Santa Clara e isola-se no 2.º lugar",
+   "link": "https://www.record.pt/futebol/futebol-nacional/juniores/detalhe/benfica-vence-na-rececao-ao-santa-clara-e-isolam-se-no-2-lugar",
+   "resumo": "Após o desaire na última jornada, encarnados ganham com bis de Isaac",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-00-12-43-2482992.jpg",
+   "data": 1797725640,
+   "autor": "",
+   "categoria": "Juniores",
+   "id": "2960e7450cb7acf2bf6768d30cf4657a",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Benfica vence na receção ao Santa Clara e isola-se no 2.º lugar",
+   "resumo_original": "Após o desaire na última jornada, encarnados ganham com bis de Isaac",
+   "traduzido": false
+  },
+  {
+   "titulo": "\"Ele está forçando\" – O que deu errado no erro de Donnarumma?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg",
+   "data": 1797724907,
+   "autor": "",
+   "categoria": "",
+   "id": "67c2c8e33fc272cef7585720fba80617",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+   "resumo_original": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Donnarumma comete outro erro, deixando dúvidas sobre o goleiro do Manchester City",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg",
+   "data": 1797724896,
+   "autor": "",
+   "categoria": "",
+   "id": "d41c580d2ee0a516d2d696e42de95fa6",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Donnarumma slips up again to leave questions over Man City keeper",
+   "resumo_original": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Valdimarsson poderia ter defendido a cobrança de falta de Barnes?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg",
+   "data": 1797724893,
+   "autor": "",
+   "categoria": "",
+   "id": "ca2cec6d73fb14f6a8e2d6546de07e97",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Could Valdimarsson have saved Barnes' free-kick?",
+   "resumo_original": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+   "traduzido": true
+  },
+  {
+   "titulo": "A crónica do Arouca-Casa Pia, 1-1: festival do penálti merecia mais golos",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-arouca-casa-pia-1-1-festival-do-penalti-merecia-mais-golos",
+   "resumo": "Arranque caótico abriu caminho a um excelente encontro, cujo desfecho não deixa ninguém totalmente satisfeito",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-19-23-59-25-2482990.jpg",
+   "data": 1797724800,
+   "autor": "",
+   "categoria": "Liga Betclic",
+   "id": "657c06f93897aa7743bff837d16ee136",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "A crónica do Arouca-Casa Pia, 1-1: festival do penálti merecia mais golos",
+   "resumo_original": "Arranque caótico abriu caminho a um excelente encontro, cujo desfecho não deixa ninguém totalmente satisfeito",
+   "traduzido": false
   },
   {
    "titulo": "O Tottenham precisa desesperadamente de um artilheiro – e de um pênalti",
@@ -553,6 +723,23 @@
    "titulo_original": "Juskowiak destaca polacos do FC Porto e aponta Pietuszewski como \"cartão de visita da nova geração\"",
    "resumo_original": "Antigo jogador do Sporting abordou consistência de Bednarek e Kiwior",
    "traduzido": false
+  },
+  {
+   "titulo": "Por que o Tottenham deveria ter recebido um pênalti na derrota para o Liverpool",
+   "link": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+   "resumo": "Por que o Tottenham deveria ter recebido um pênalti na derrota para o Liverpool",
+   "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg",
+   "data": 1797721137,
+   "autor": "",
+   "categoria": "",
+   "id": "c4893533d74a208ed043384e98893237",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Why Spurs should have been given a penalty in Liverpool loss",
+   "resumo_original": "Why Spurs should have been given a penalty in Liverpool loss",
+   "traduzido": true
   },
   {
    "titulo": "Hansi Flick: \"Este Barça es el equipo del que he estado más enamorado en mi carrera\"",
@@ -1235,23 +1422,6 @@
    "traduzido": false
   },
   {
-   "titulo": "\"Comentarios sexistas y machistas\" de la afición del Puertollano en Valdebebas, según el acta arbitral",
-   "link": "https://www.marca.com/futbol/segunda-rfef/2026/12/19/comentarios-sexistas-machistas-aficion-puertollano-valdebebas-acta-arbitral.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/19/6b26f45489b9e.jpeg",
-   "data": 1797715039,
-   "autor": "Javier Domínguez Sanz",
-   "categoria": "Segunda RFEF",
-   "id": "effa5435bef9079cf8313df13c2ea050",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "\"Comentarios sexistas y machistas\" de la afición del Puertollano en Valdebebas, según el acta arbitral",
-   "resumo_original": "Paola Cebollada se encargó de arbitrar el partido acompañada de Elena Mainer y Coral Couso",
-   "traduzido": false
-  },
-  {
    "titulo": "Trubin eleito Desportista do Ano na Ucrânia",
    "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/trubin-eleito-desportista-do-ano-na-ucrania",
    "resumo": "Guarda-redes reconhecido no seu país, depois de ter conquistado a titularidade na Liga",
@@ -1439,7 +1609,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Futebol europeu: Afonso Moreira marca dois gols e leva o Leverkusen ao topo; Milan empatado com o Como",
+   "titulo": "Futebol europeu: Afonso Moreira marca dois gols e leva o Leverkusen ao topo; Juventus vence a Roma",
    "link": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/cece218c9fc145e094acbd83bc1827d9fe5cc156/1093_345_3326_2661/master/3326.jpg?width=140&quality=85&auto=format&fit=max&s=c89995008252dc686a4bb717805fbb65",
@@ -1451,8 +1621,8 @@
    "fonte_nome": "The Guardian",
    "idioma": "en",
    "gb": false,
-   "titulo_original": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
-   "resumo_original": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Milan seven points adrift of Lazio heading into break Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men. The champions, Bayern Munich , are in ⁠third place on 29 points after Friday’s 2-0 home victory over Werder Bremen , while Leipzig are ​fifth on 25. Continue reading...",
+   "titulo_original": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+   "resumo_original": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Roma suffer third successive Serie A defeat Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men. The champions, Bayern Munich , are in ⁠third place on 29 points after Friday’s 2-0 home victory over Werder Bremen , while Leipzig are ​fifth on 25. Continue reading...",
    "traduzido": true
   },
   {
@@ -1895,23 +2065,6 @@
    "gb": false,
    "titulo_original": "The Rangers 'revelation' who trains in his local park",
    "resumo_original": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Donnarumma comete outro erro, deixando dúvidas sobre o goleiro do Manchester City",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
-   "data": 1797705970,
-   "autor": "",
-   "categoria": "",
-   "id": "d41c580d2ee0a516d2d696e42de95fa6",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Donnarumma slips up again to leave questions over Man City keeper",
-   "resumo_original": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
    "traduzido": true
   },
   {
@@ -2391,7 +2544,7 @@
    "traduzido": true
   },
   {
-   "titulo": "Burnley battle back to hold Stoke to a draw",
+   "titulo": "O Burnley reage e consegue um empate contra o Stoke",
    "link": "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-burnley-stoke_7437538.jpg?20261219162505",
@@ -2405,7 +2558,7 @@
    "gb": false,
    "titulo_original": "Burnley battle back to hold Stoke to a draw",
    "resumo_original": "Burnley twice came from behind to rescue a point at Turf Moor in Saturday's 3-3 Championship draw with Stoke.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Futebol de 2026, medidas de 2006!",
@@ -2442,7 +2595,7 @@
    "traduzido": true
   },
   {
-   "titulo": "Falkirk comeback earns draw at St Mirren",
+   "titulo": "A virada do Falkirk garante o empate contra o St. Mirren",
    "link": "https://www.skysports.com/football/st-mirren-vs-falkirk/report/558446",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-ethan-laidlaw-falkirk_7437730.jpg?20261219180458",
@@ -2456,10 +2609,10 @@
    "gb": false,
    "titulo_original": "Falkirk comeback earns draw at St Mirren",
    "resumo_original": "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
+   "titulo": "O gol de Diabate nos acréscimos garante o empate do St. Johnstone contra o Hibs",
    "link": "https://www.skysports.com/football/hibernian-vs-st-johnstone/report/558443",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-cheick-diabate-st-johnstone_7437754.jpg?20261219181436",
@@ -2473,10 +2626,10 @@
    "gb": false,
    "titulo_original": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
    "resumo_original": "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Haaland sees off Hull despite scare after Donnarumma error",
+   "titulo": "Haaland vence o Hull apesar do susto após erro de Donnarumma",
    "link": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-manchester-city_7437507.jpg?20261219161021",
@@ -2490,10 +2643,10 @@
    "gb": false,
    "titulo_original": "Haaland sees off Hull despite scare after Donnarumma error",
    "resumo_original": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma’s awful error.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+   "titulo": "O cabeceio tardio de Sakamoto garante ao Coventry um ponto crucial contra o Bournemouth",
    "link": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-tatsuhiro-sakamoto_7437574.jpg?20261219165858",
@@ -2507,10 +2660,10 @@
    "gb": false,
    "titulo_original": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
    "resumo_original": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side's winless run stretched to six matches in all competitions.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+   "titulo": "Desempenho tardio do Leeds derruba o Fulham com 10 jogadores enquanto o VAR assume o centro das atenções",
    "link": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535",
@@ -2524,10 +2677,10 @@
    "gb": false,
    "titulo_original": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
    "resumo_original": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Dundee United end winless home run with Kilmarnock victory",
+   "titulo": "O Dundee United encerra sua sequência de jogos sem vitórias em casa com uma vitória sobre o Kilmarnock",
    "link": "https://www.skysports.com/football/dundee-united-vs-kilmarnock/report/558442",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-dundee-united-zac-sapsford_7437809.jpg?20261219184252",
@@ -2541,10 +2694,10 @@
    "gb": false,
    "titulo_original": "Dundee United end winless home run with Kilmarnock victory",
    "resumo_original": "Dundee United ended a run of successive home defeats with a 1-0 win over Kilmarnock at Tannadice.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Motherwell close in on top six with win against managerless Dundee",
+   "titulo": "O Motherwell se aproxima do top 6 com vitória sobre o Dundee, que está sem técnico",
    "link": "https://www.skysports.com/football/motherwell-vs-dundee/report/558444",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-motherwell-alex-lowry_7437790.jpg?20261219182702",
@@ -2558,7 +2711,7 @@
    "gb": false,
    "titulo_original": "Motherwell close in on top six with win against managerless Dundee",
    "resumo_original": "Motherwell pulled themselves to within touching distance of the Scottish Premiership top six with a 2-0 home win over managerless Dundee.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Igor Thiago on overcoming setbacks in his early days at Brentford",
@@ -3003,23 +3156,6 @@
    "traduzido": false
   },
   {
-   "titulo": "«No fim de semana falamos!»: Prestianni, Echeverri, Durán e Barrenechea juntos em jogo... diferente",
-   "link": "https://www.record.pt/multimedia/videos/detalhe/no-fim-de-semana-falamos-prestianni-echeverri-duran-e-barrenechea-juntos-em-jogo-diferente",
-   "resumo": "Jogadores do Benfica num desafio de videojogo",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-19-12-43-54-2482828.jpg",
-   "data": 1797684727,
-   "autor": "",
-   "categoria": "Vídeos",
-   "id": "2aa746fa6c238f7b8fe7d46d66863ac6",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "«No fim de semana falamos!»: Prestianni, Echeverri, Durán e Barrenechea juntos em jogo... diferente",
-   "resumo_original": "Jogadores do Benfica num desafio de videojogo",
-   "traduzido": false
-  },
-  {
    "titulo": "Luís Castro assume desejo de ficar \"muitos anos\" no Levante",
    "link": "https://www.noticiasaominuto.com/desporto/3102383/treinador-portugues-luis-castro-deseja-ficar-muitos-anos-no-levante#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "\"Não posso prometer que vou ficar até ao final do contrato. Gosto de estar aqui, mas, no futebol, tudo pode acontecer. Daqui a um ano posso querer ir embora, da mesma forma que o clube pode querer ir por outro caminho. Mas, tendo em conta o que sinto neste momento, podia ficar aqui muitos anos\", disse, em conferência de imprensa.",
@@ -3034,23 +3170,6 @@
    "gb": false,
    "titulo_original": "Luís Castro assume desejo de ficar \"muitos anos\" no Levante",
    "resumo_original": "\"Não posso prometer que vou ficar até ao final do contrato. Gosto de estar aqui, mas, no futebol, tudo pode acontecer. Daqui a um ano posso querer ir embora, da mesma forma que o clube pode querer ir por outro caminho. Mas, tendo em conta o que sinto neste momento, podia ficar aqui muitos anos\", disse, em conferência de imprensa.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Luís Castro quer ficar \"muitos anos\" no Levante mas atira: «Não posso prometer que vou ficar até ao final do contrato»",
-   "link": "https://www.record.pt/internacional/paises/espanha/detalhe/luis-castro-quer-ficar-muitos-anos-no-levante-mas-atira-nao-posso-prometer-que-vou-ficar-ate-ao-final-do-contrato",
-   "resumo": "Treinador português está prestes a cumprir um ano no clube, somando 12 vitórias, 12 empates e 16 derrotas em 40 jogos oficiais",
-   "imagem": "https://cdn.record.pt/images/2026-10/img_220x220uu2026-10-16-22-30-57-2468790.jpg",
-   "data": 1797682701,
-   "autor": "",
-   "categoria": "Espanha",
-   "id": "6afceaed602814f2b16ff58c4b03dc5d",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Luís Castro quer ficar \"muitos anos\" no Levante mas atira: «Não posso prometer que vou ficar até ao final do contrato»",
-   "resumo_original": "Treinador português está prestes a cumprir um ano no clube, somando 12 vitórias, 12 empates e 16 derrotas em 40 jogos oficiais",
    "traduzido": false
   },
   {
@@ -3122,23 +3241,6 @@
    "traduzido": true
   },
   {
-   "titulo": "Mundial'2030: Sudão invoca crise humanitária para pedir vaga direta à FIFA",
-   "link": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/mundial-2030-sudao-invoca-crise-humanitaria-para-pedir-vaga-direta-a-fifa",
-   "resumo": "Federação invoca crise provocada pela guerra civil e papel histórico do país no futebol africano para garantir presença excecional na prova do centenário",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-19-11-40-13-2482824.jpg",
-   "data": 1797680452,
-   "autor": "",
-   "categoria": "Mundial 2030",
-   "id": "d936cb52aa83e40199f8ad3bcbf5b337",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Mundial'2030: Sudão invoca crise humanitária para pedir vaga direta à FIFA",
-   "resumo_original": "Federação invoca crise provocada pela guerra civil e papel histórico do país no futebol africano para garantir presença excecional na prova do centenário",
-   "traduzido": false
-  },
-  {
    "titulo": "\"There is a simple pleasure in seeing a football shirt and immediately recognising the logo of the sponsor as opposed to the mark of a faceless gambling site\" Swindon Town 2010/11 – The Shirt's A Bit Special #7",
    "link": "https://www.fourfourtwo.com/products-kit/there-is-a-simple-pleasure-in-seeing-a-football-shirt-and-immediately-recognising-the-logo-of-the-sponsor-as-opposed-to-the-mark-of-a-faceless-gambling-site-swindon-town-2010-11-the-shirts-a-bit-special-7",
    "resumo": "",
@@ -3153,23 +3255,6 @@
    "gb": false,
    "titulo_original": "\"There is a simple pleasure in seeing a football shirt and immediately recognising the logo of the sponsor as opposed to the mark of a faceless gambling site\" Swindon Town 2010/11 – The Shirt's A Bit Special #7",
    "resumo_original": "The asymmetric football shirt era came just before the Asian betting firm era, and we know which one we prefer",
-   "traduzido": false
-  },
-  {
-   "titulo": "Vancouver Whitecaps batem os New England Revolution e sagram-se campeões da MLS pela 1.ª vez na história",
-   "link": "https://www.record.pt/internacional/detalhe/vancouver-whitecaps-batem-os-new-england-revolution-e-sagram-se-campeoes-da-mls-pela-1-vez-na-historia",
-   "resumo": "Ryan Gauld (ex-Sporting) capitaneou os canadianos rumo a um título inédito",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-19-10-53-47-2482817.jpg",
-   "data": 1797677683,
-   "autor": "",
-   "categoria": "Internacional",
-   "id": "b2708d2fd2af4c7d48e6c84f4345a178",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Vancouver Whitecaps batem os New England Revolution e sagram-se campeões da MLS pela 1.ª vez na história",
-   "resumo_original": "Ryan Gauld (ex-Sporting) capitaneou os canadianos rumo a um título inédito",
    "traduzido": false
   },
   {
@@ -3445,23 +3530,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Da 5.ª divisão a defrontar Ronaldo na Arábia: Julien Domingues tem raízes lusas e sonha com a Seleção",
-   "link": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/da-5-divisao-a-defrontar-ronaldo-na-arabia-julien-domingues-tem-raizes-lusas-e-sonha-com-a-selecao",
-   "resumo": "Avançado luso-francês, de 30 anos, joga na Arábia Saudita pelo Al Kholood e é um dos goleadores do campeonato saudita",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-18-20-13-25-2482745.jpg",
-   "data": 1797667260,
-   "autor": "",
-   "categoria": "Arábia Saudita",
-   "id": "e34986aa8d5bb974fd4bc0a1ccee05cf",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Da 5.ª divisão a defrontar Ronaldo na Arábia: Julien Domingues tem raízes lusas e sonha com a Seleção",
-   "resumo_original": "Avançado luso-francês, de 30 anos, joga na Arábia Saudita pelo Al Kholood e é um dos goleadores do campeonato saudita",
-   "traduzido": false
-  },
-  {
    "titulo": "Xaver Schlager: \"Treinamos nosso corpo todos os dias, mas também devemos treinar nossa mente\"",
    "link": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
    "resumo": "",
@@ -3528,23 +3596,6 @@
    "titulo_original": "Fernandez v Cherki - Man City's revolving door at number 10",
    "resumo_original": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
    "traduzido": true
-  },
-  {
-   "titulo": "Maxi Araújo soma novo interessado na Premier League: uruguaio é alternativa a titular da seleção inglesa",
-   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/maxi-araujo-soma-novo-interessado-na-premier-league-uruguaio-e-alternativa-a-titularissimo-da-selecao-inglesa",
-   "resumo": "Camisola 20 do Sporting está na lista de emblema histórico do país de Sua Majestade",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-15-17-07-57-2481928.jpg",
-   "data": 1797665400,
-   "autor": "",
-   "categoria": "Sporting",
-   "id": "329a9e07aeb5ce883ceee0938e5e9934",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Maxi Araújo soma novo interessado na Premier League: uruguaio é alternativa a titular da seleção inglesa",
-   "resumo_original": "Camisola 20 do Sporting está na lista de emblema histórico do país de Sua Majestade",
-   "traduzido": false
   },
   {
    "titulo": "Após Zaidu, André Villas-Boas aponta a mais duas renovações no FC Porto",
@@ -9259,40 +9310,6 @@
    "traduzido": true
   },
   {
-   "titulo": "Liga dos Campeões em risco – Podcast semanal do futebol feminino",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptjm8y.jpg",
-   "data": 1797271740,
-   "autor": "",
-   "categoria": "",
-   "id": "961c115dbdf9a20454e3017ad2164e88",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Champions League jeopardy - Women's Football Weekly podcast",
-   "resumo_original": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-   "traduzido": true
-  },
-  {
-   "titulo": "Rangers e Hibs enfrentam sanções por uso de sinalizadores, já que a SPFL está ciente dos cânticos sectários",
-   "link": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9d81/live/18c288e0-f7cb-11f1-9602-df1e2a6c7f07.jpg",
-   "data": 1797260559,
-   "autor": "",
-   "categoria": "",
-   "id": "450de9eb6c2add6ea573cfc4257596f6",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants",
-   "resumo_original": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-   "traduzido": true
-  },
-  {
    "titulo": "Senegal take third-place in U-17 FIFA World Cup, Italy crowned champions",
    "link": "http://www.africanews.com/2026/12/14/senegal-take-third-place-in-u-17-fifa-world-cup-italy-crowned-champions/",
    "resumo": "",
@@ -9341,23 +9358,6 @@
    "gb": false,
    "titulo_original": "In getting the best out of USMNT youth, Cherundolo is building on Pochettino's legacy",
    "resumo_original": "The USMNT's transition from Mauricio Pochettino to interim coach Steve Cherundolo has been effortlessly smooth, which puts the former LAFC boss firmly in the frame for the permanent job.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Rangers têm prejuízo de £ 14,7 milhões apesar do lucro com a venda de jogadores",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
-   "data": 1797256511,
-   "autor": "",
-   "categoria": "",
-   "id": "a1a23aa677035f30d20d23314021a63c",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Rangers lose £14.7m despite profit on player sales",
-   "resumo_original": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
    "traduzido": true
   },
   {
