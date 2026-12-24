@@ -1,5 +1,5 @@
 {
- "atualizado_em": 1798130342,
+ "atualizado_em": 1798147961,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@
    "ok": true,
    "erro": null,
    "total": 1,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 73,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "total": 69,
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -53,8 +53,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,7 +64,7 @@
    "ok": false,
    "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 83,
-   "ultima_tentativa": 1798130342,
+   "ultima_tentativa": 1798147961,
    "ultimo_sucesso": 1797817056
   },
   "record": {
@@ -75,8 +75,8 @@
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "africanews": {
    "nome": "Africanews",
@@ -129,9 +129,9 @@
    "idioma": "en",
    "ok": true,
    "erro": null,
-   "total": 8,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "total": 9,
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1798130342,
-   "ultimo_sucesso": 1798130342
+   "ultima_tentativa": 1798147961,
+   "ultimo_sucesso": 1798147961
   }
  },
  "itens": [
@@ -179,6 +179,244 @@
    "titulo_original": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "resumo_original": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "traduzido": true
+  },
+  {
+   "titulo": "«Acho que está mesmo fixe»: Jürgen Klopp abre o jogo sobre implante capilar e os seus dentes brancos",
+   "link": "https://www.record.pt/internacional/paises/alemanha/detalhe/acho-que-esta-mesmo-fixe-jurgen-klopp-abre-o-jogo-sobre-implante-capilar-e-os-seus-dentes-brancos",
+   "resumo": "Selecionador alemão em entrevista ao Bild",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-24-17-06-00-2483936.jpg",
+   "data": 1798146360,
+   "autor": "",
+   "categoria": "Alemanha",
+   "id": "a340ae7d6223bb6c23089fbfdd157ac2",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "«Acho que está mesmo fixe»: Jürgen Klopp abre o jogo sobre implante capilar e os seus dentes brancos",
+   "resumo_original": "Selecionador alemão em entrevista ao Bild",
+   "traduzido": false
+  },
+  {
+   "titulo": "Premier League: 10 coisas para ficar de olho neste fim de semana",
+   "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/8064d72b8906ec78c5c306a8ea0e8443f01788c4/0_0_4868_3895/master/4868.jpg?width=140&quality=85&auto=format&fit=max&s=2f4d954cc23a4a2b771c30630e8807fc",
+   "data": 1798142432,
+   "autor": "Guardian sport",
+   "categoria": "Sport",
+   "id": "a9e570b778cc5574e54185151db3cf1f",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Premier League: 10 things to look out for this weekend",
+   "resumo_original": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is also a meeting of first and fourth in the form table, with Leeds leading that pack. Dominic Calvert-Lewin, who scored twice against Fulham , is in the best form of his career. Nicolas Jackson did not score against Chelsea on Monday , but showed what his former club are missing in leading the line. If Prince William is unimpressed that last season’s Europa League-winning team was…",
+   "traduzido": true
+  },
+  {
+   "titulo": "José Chieira: «A IA é rapidíssima mas credibilizar o que está por trás implica muito trabalho e capital»",
+   "link": "https://www.record.pt/multimedia/videos/detalhe/jose-chieira-a-ia-e-rapidissima-mas-credibilizar-o-que-esta-por-tras-implica-muito-trabalho-e-capital",
+   "resumo": "Antigo scout de Sporting e FC Porto em grande entrevista a Record",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-13-36-45-2483042.jpg",
+   "data": 1798142400,
+   "autor": "",
+   "categoria": "Vídeos",
+   "id": "6c817c6e7b73ea44214c7115b6a040a9",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "José Chieira: «A IA é rapidíssima mas credibilizar o que está por trás implica muito trabalho e capital»",
+   "resumo_original": "Antigo scout de Sporting e FC Porto em grande entrevista a Record",
+   "traduzido": false
+  },
+  {
+   "titulo": "Six dead after lightning strikes South Africa football tournament",
+   "link": "http://www.africanews.com/2026/12/24/six-dead-after-lightning-strikes-south-africa-football-tournament/",
+   "resumo": "",
+   "imagem": "http://images.euronews.com/articles/stories/10/04/77/95/640x360_cmsv2_984e4ba6-777e-5130-99df-740718851f2f-10047795.jpg?1798130747",
+   "data": 1798139452,
+   "autor": "",
+   "categoria": "",
+   "id": "e124d9faf744ce1b0353d6fa892776df",
+   "fonte_id": "africanews",
+   "fonte_nome": "Africanews",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Six dead after lightning strikes South Africa football tournament",
+   "resumo_original": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa, municipal officials said Thursday.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
+   "data": 1798138758,
+   "autor": "",
+   "categoria": "",
+   "id": "d29343ca4b79269a96ae93a7cf8e0cca",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "resumo_original": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+   "traduzido": false
+  },
+  {
+   "titulo": "El Sevilla es el equipo con más anotadores de Europa",
+   "link": "https://www.marca.com/futbol/sevilla/2026/12/24/sevilla-equipo-anotadores-europa.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/19/6b26c13f89ba1.jpeg",
+   "data": 1798138229,
+   "autor": "Rocío Guevara",
+   "categoria": "Sevilla",
+   "id": "c96524c8a504bf5bbe3265e9e4ddc110",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "El Sevilla es el equipo con más anotadores de Europa",
+   "resumo_original": "Un total de 18 jugadores han visto portería en todas las competiciones hasta la fecha",
+   "traduzido": false
+  },
+  {
+   "titulo": "Los guardaespaldas de Mourinho",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/12/24/guardaespaldas-mourinho.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/6b29541402fb3.jpeg",
+   "data": 1798138155,
+   "autor": "José Luis Calderón",
+   "categoria": "Real Madrid",
+   "id": "d5bd538dc0c36c2b1515c5559d2c78e6",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Los guardaespaldas de Mourinho",
+   "resumo_original": "El técnico se blindó con 10 defensas en plantilla y ha exprimido al máximo los recursos: 14 zagas distintas en 25 partidos",
+   "traduzido": false
+  },
+  {
+   "titulo": "Draper to skip Australian Open as comeback delayed",
+   "link": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
+   "resumo": "",
+   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-jack-draper-2026_7439782.jpg?20261222094339",
+   "data": 1798137480,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "6f4d9326eb059390a29acf12812b8464",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Draper to skip Australian Open as comeback delayed",
+   "resumo_original": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Bélgica felicita la Navidad con una pulla a Estados Unidos por el Mundial",
+   "link": "https://www.marca.com/futbol/2026/12/24/belgica-felicita-navidad-pulla-estados-unidos-mundial.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d6327ceb04.jpeg",
+   "data": 1798136656,
+   "autor": "EFE (Agencia)",
+   "categoria": "Fútbol",
+   "id": "d5caa58544df817041c6d97b50c3ca63",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Bélgica felicita la Navidad con una pulla a Estados Unidos por el Mundial",
+   "resumo_original": "Tras la polémica intervención de Trump para que la FIFA revisara la expulsión de Balogun",
+   "traduzido": false
+  },
+  {
+   "titulo": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+   "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/49e43348c23180683e47ac000b0324aac0bd5454/137_0_3091_2473/master/3091.jpg?width=140&quality=85&auto=format&fit=max&s=2c67fb2246951f6261c2850d41301b9d",
+   "data": 1798135230,
+   "autor": "Will Unwin",
+   "categoria": "Premier League",
+   "id": "3a5b056b2195e9f427f1f4c3d14e1a15",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+   "resumo_original": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi-final before being sold to Manchester City for a £100m profit . Learning from past mistakes, Forest understood that a defined strategy was important when it came to building a team, a transformation their opponents on Sunday, Manchester United, are yet to go through. They also know that searching…",
+   "traduzido": false
+  },
+  {
+   "titulo": "José Chieira: «O que eu quero saber não é o xG, é como chegamos lá»",
+   "link": "https://www.record.pt/multimedia/videos/detalhe/jose-chieira-o-que-eu-quero-saber-nao-e-o-xg-e-como-chegamos-la",
+   "resumo": "Antigo scout de Sporting e FC Porto em grande entrevista a Record",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-13-37-27-2483043.jpg",
+   "data": 1798135200,
+   "autor": "",
+   "categoria": "Vídeos",
+   "id": "1e27cb4b1b7e5f6e832a79082bb26b27",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "José Chieira: «O que eu quero saber não é o xG, é como chegamos lá»",
+   "resumo_original": "Antigo scout de Sporting e FC Porto em grande entrevista a Record",
+   "traduzido": false
+  },
+  {
+   "titulo": "Disciplined England target statement series win to end year of chaos",
+   "link": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-ollie-robinson-harry-brook_7440972.jpg?20261224115358",
+   "data": 1798131600,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "b6e5b6cfd2c393cc1b035480df753e19",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Disciplined England target statement series win to end year of chaos",
+   "resumo_original": "What a difference a year makes, eh?",
+   "traduzido": false
+  },
+  {
+   "titulo": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
+   "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/NgZ9oxTo8sjx7hV57ryQzW-1920-80.jpg",
+   "data": 1798131600,
+   "autor": "Joe Donnohue",
+   "categoria": "Player",
+   "id": "b1467511b820a7351e670171d0574b1b",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
+   "resumo_original": "Marcelo reflects on big European nights at the Santiago Bernabeu, iconic comebacks at Real Madrid and the professional respect behind Barcelona’s famous 'pasillo'",
+   "traduzido": false
+  },
+  {
+   "titulo": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ec37/live/29782f90-ff8d-11f1-9dfe-497ae87e6995.jpg",
+   "data": 1798130954,
+   "autor": "",
+   "categoria": "",
+   "id": "929695bae71195b9aacf0e290aaf57d9",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+   "resumo_original": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
+   "traduzido": false
   },
   {
    "titulo": "«Que seja mais um ano verde e branco»: a mensagem de boas festas dos jogadores do Sporting",
@@ -266,23 +504,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
-   "link": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
-   "resumo": "Treinador do PSG surpreende",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-24-15-54-09-2483933.jpg",
-   "data": 1798128033,
-   "autor": "",
-   "categoria": "Vídeos",
-   "id": "2995eb01b902bf0d697271ac69c4d267",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
-   "resumo_original": "Treinador do PSG surpreende",
-   "traduzido": false
-  },
-  {
    "titulo": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
    "link": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
    "resumo": "",
@@ -297,6 +518,23 @@
    "gb": false,
    "titulo_original": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
    "resumo_original": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in September have gathered. Everton may have reached a cup semi-final for the first time in 11 seasons since their last home game but, in what Moyes describes as the “bread and butter” of the Premier League…",
+   "traduzido": false
+  },
+  {
+   "titulo": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
+   "link": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
+   "resumo": "Treinador do PSG surpreende",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-24-15-54-09-2483933.jpg",
+   "data": 1798128000,
+   "autor": "",
+   "categoria": "Vídeos",
+   "id": "2995eb01b902bf0d697271ac69c4d267",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
+   "resumo_original": "Treinador do PSG surpreende",
    "traduzido": false
   },
   {
@@ -1626,23 +1864,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Tres de los seis salarios más altos no juegan en el Valencia",
-   "link": "https://www.marca.com/futbol/valencia/2026/12/24/tres-seis-salarios-altos-juegan-valencia.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2ccc6ac0f53.jpeg",
-   "data": 1798099818,
-   "autor": "Darío Puig",
-   "categoria": "Valencia",
-   "id": "a6ca521db35e3b85d62bd34cdbb4f79e",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Tres de los seis salarios más altos no juegan en el Valencia",
-   "resumo_original": "El top está formado por Gayá, Guido y Guerra que juegan habitualmente mientras que Elliott, Diakhaby y Hugo Duro, no",
-   "traduzido": false
-  },
-  {
    "titulo": "The 100 best male footballers 2026: what we learned from the data",
    "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
    "resumo": "",
@@ -1813,23 +2034,6 @@
    "traduzido": true
   },
   {
-   "titulo": "Prestianni renueva con el Benfica",
-   "link": "https://www.marca.com/futbol/2026/12/24/prestianni-renueva-benfica.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2ccff03c235.jpeg",
-   "data": 1798098998,
-   "autor": "Enrique Bernaola",
-   "categoria": "Fútbol",
-   "id": "1d98127ce71180110f6918d1a6fe94c1",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Prestianni renueva con el Benfica",
-   "resumo_original": "El club lisboeta amplía el vínculo con el argentino frente al interés de varios grandes de Europa en contratarlo",
-   "traduzido": false
-  },
-  {
    "titulo": "Triunfo, tristeza e toalhas: o ano do futebol galês",
    "link": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -1861,23 +2065,6 @@
    "gb": false,
    "titulo_original": "Ataque do Famalicão começa a carburar",
    "resumo_original": "Minhotos marcaram oito golos nos últimos três jogos",
-   "traduzido": false
-  },
-  {
-   "titulo": "En Alemania ponen fecha al fichaje de Olise por el Real Madrid",
-   "link": "https://www.marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/i2rSU1hBFKfKMFYkp.jpeg",
-   "data": 1798097883,
-   "autor": "Enrique Bernaola",
-   "categoria": "Real Madrid",
-   "id": "ed3c7d2c6e189ee09fecf51ecbab66c4",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "En Alemania ponen fecha al fichaje de Olise por el Real Madrid",
-   "resumo_original": "Según Sky Sports Alemania, el francés llegará \"en 2027\"",
    "traduzido": false
   },
   {
@@ -2663,23 +2850,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Outra zebra! Crabtree acerta o alvo e surpreende Searle!",
-   "link": "https://www.skysports.com/watch/video/13627150/world-darts-championship-cam-crabtree-pins-81-on-the-bullseye-to-knockout-ryan-searle",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-crabtree-darts_7440740.jpg?20261223210324",
-   "data": 1798059180,
-   "autor": "",
-   "categoria": "Video",
-   "id": "d2feee4e5defec4054d5c2d8a9dc3100",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Another upset! Crabtree pins bullseye to stun Searle!",
-   "resumo_original": "Cam Crabtree takes out 81 on the bullseye to stun Ryan Searle and move into the third round of the World Darts Championship.",
-   "traduzido": true
-  },
-  {
    "titulo": "Jhon Durán torna-se coproprietário de clube colombiano",
    "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/jhon-duran-torna-se-coproprietario-de-clube-colombiano",
    "resumo": "Avançado do Benfica alia-se a grupo empresarial liderado por artista do seu país",
@@ -2765,23 +2935,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Cristiano Ronaldo conquista 36.º título da carreira e terceiro pelo Al Nassr",
-   "link": "https://www.record.pt/o-diario-de-cr7/detalhe/cristiano-ronaldo-conquista-36-titulo-da-carreira-e-terceiro-pelo-al-nassr",
-   "resumo": "Português está agora a 8 golos da marca dos 1.000",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-20-05-00-2483814.jpg",
-   "data": 1798056575,
-   "autor": "",
-   "categoria": "O diário de CR7",
-   "id": "9f0fa3c16f78ca476c51bd83658744b8",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Cristiano Ronaldo conquista 36.º título da carreira e terceiro pelo Al Nassr",
-   "resumo_original": "Português está agora a 8 golos da marca dos 1.000",
-   "traduzido": false
-  },
-  {
    "titulo": "Líder Lourosa travado pelo Portimonense no Algarve",
    "link": "https://www.noticiasaominuto.com/desporto/3104579/ii-liga-lider-lourosa-travado-pelo-portimonense-no-algarve#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "O líder Lusitânia de Lourosa perdeu na visita ao Portimonense por 1-0, num jogo da 15ª jornada da II Liga portuguesa de futebol, disputado hoje no Algarve.",
@@ -2799,23 +2952,6 @@
    "traduzido": false
   },
   {
-   "titulo": "O declínio da Federação Portuguesa de Futebol",
-   "link": "https://www.record.pt/opiniao/cronistas/marco-ferreira/detalhe/o-declinio-da-federacao-portuguesa-de-futebol",
-   "resumo": "Arbitragem sem filtros",
-   "imagem": null,
-   "data": 1798056000,
-   "autor": "",
-   "categoria": "Marco Ferreira",
-   "id": "7cc64a6ac9bf683bdbf6ba36c962b819",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "O declínio da Federação Portuguesa de Futebol",
-   "resumo_original": "Arbitragem sem filtros",
-   "traduzido": false
-  },
-  {
    "titulo": "Federações de modalidades reúnem-se para debater Código da Publicidade",
    "link": "https://www.noticiasaominuto.com/pais/3104571/federacoes-de-modalidades-coletivas-reunem-se-para-debater-codigo-da-publicidade#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "As federações de andebol, basquetebol, futebol, patinagem e voleibol vão reunir-se na segunda-feira para debater as alterações ao Código da Publicidade anunciadas pelo Governo, indicou à Lusa fonte da Federação Portuguesa de Voleibol.",
@@ -2830,23 +2966,6 @@
    "gb": false,
    "titulo_original": "Federações de modalidades reúnem-se para debater Código da Publicidade",
    "resumo_original": "As federações de andebol, basquetebol, futebol, patinagem e voleibol vão reunir-se na segunda-feira para debater as alterações ao Código da Publicidade anunciadas pelo Governo, indicou à Lusa fonte da Federação Portuguesa de Voleibol.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Benfica vence no Azerbaijão e assegura segunda fase da Taça Europeia de basquetebol",
-   "link": "https://www.record.pt/modalidades/basquetebol/detalhe/benfica-vence-no-azerbaijao-e-assegura-segunda-fase-da-taca-europeia-de-basquetebol",
-   "resumo": "Águias terminam no 2.º lugar do grupo",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-19-46-01-2483810.png",
-   "data": 1798055220,
-   "autor": "",
-   "categoria": "Basquetebol",
-   "id": "bef4b3247e7a4a48ca0046e2906a3597",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Benfica vence no Azerbaijão e assegura segunda fase da Taça Europeia de basquetebol",
-   "resumo_original": "Águias terminam no 2.º lugar do grupo",
    "traduzido": false
   },
   {
@@ -2898,23 +3017,6 @@
    "gb": false,
    "titulo_original": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
    "resumo_original": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s side. Yet this is a player Liverpool reportedly tried to sell in the summer. Gakpo has never seemed like a main character at Anfield, often being a useful…",
-   "traduzido": true
-  },
-  {
-   "titulo": "Ronaldo se aproxima do gol de número 1.000 no triunfo da Supercopa",
-   "link": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7440702.jpg?20261223190014",
-   "data": 1798052400,
-   "autor": "",
-   "categoria": "Liveblog",
-   "id": "272372a907cdbcaded191370b1668725",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
-   "resumo_original": "",
    "traduzido": true
   },
   {
@@ -4550,23 +4652,6 @@
    "traduzido": true
   },
   {
-   "titulo": "Muito melhor? Os dados de corrida que podem ajudar os times da Premier League a ir mais longe",
-   "link": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=140&quality=85&auto=format&fit=max&s=dfbc5f67dbc941a7960d480423e7f32a",
-   "data": 1797966011,
-   "autor": "Andrew Beasley",
-   "categoria": "Premier League",
-   "id": "77f365cb76179b1e55e400e71c568550",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Miles better? The running data that could help Premier League teams go the distance",
-   "resumo_original": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly and have poor physical data, a pundit will highlight this in their post-match analysis. Yet there is no real correlation between the kilometres a team log and where they finish in the Premier League…",
-   "traduzido": true
-  },
-  {
    "titulo": "Seis membros da equipe médica de Maradona são considerados culpados por contribuírem para sua morte",
    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -4683,23 +4768,6 @@
    "gb": false,
    "titulo_original": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
    "resumo_original": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Sam Kerr retorna ao Chelsea vinda do Gotham FC em uma transferência surpreendente",
-   "link": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/4c64ba8ada7d6d9095e3976c6edd982ed4980d3c/210_34_1615_1292/master/1615.jpg?width=140&quality=85&auto=format&fit=max&s=59fa7adb21836dd385382e1b09e95c08",
-   "data": 1797957124,
-   "autor": "Tom Garry",
-   "categoria": "Chelsea Women",
-   "id": "7134113b193045d611ea261896eb8c6a",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-   "resumo_original": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side. It was revealed on Monday that Chelsea were interested in bringing back the Australia striker , for whom she scored a club record-equalling 116 goals in all competitions during her six-and-a-half-year spell between 2020 and the summer of 2026. Continue reading...",
    "traduzido": true
   },
   {
@@ -5296,23 +5364,6 @@
    "titulo_original": "Podcast: Unsung heroes to superstars - the 2026 awards",
    "resumo_original": "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
    "traduzido": true
-  },
-  {
-   "titulo": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
-   "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals",
-   "resumo": "",
-   "imagem": "https://cdn.mos.cms.futurecdn.net/E8RRRouMKtv7zawLkvmSpH-1920-80.jpg",
-   "data": 1797926400,
-   "autor": "Chris Nee",
-   "categoria": "Quiz",
-   "id": "28978e5c71fa27f6f6267100cb6ffa3c",
-   "fonte_id": "fourfourtwo",
-   "fonte_nome": "FourFourTwo",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
-   "resumo_original": "Scoring goals is only half of the battle",
-   "traduzido": false
   },
   {
    "titulo": "Evra arrasa Bruno Fernandes e culpa-o pela saída de CR7 da seleção",
@@ -8392,40 +8443,6 @@
    "traduzido": true
   },
   {
-   "titulo": "Spurs tiveram um \"pênalti claro\" negado na derrota para o Liverpool – De Zerbi",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
-   "data": 1797712908,
-   "autor": "",
-   "categoria": "",
-   "id": "b44fba2a59785f5b06f02a2f9a47fa37",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-   "resumo_original": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-   "traduzido": true
-  },
-  {
-   "titulo": "McClaren assume o comando interino do Rotherham após a demissão de Bruce",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
-   "data": 1797712502,
-   "autor": "",
-   "categoria": "",
-   "id": "96ee407c4f660e97d63b3c8f6854a51e",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "McClaren takes interim charge of Rotherham after Bruce sacking",
-   "resumo_original": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-   "traduzido": true
-  },
-  {
    "titulo": "Liverpool vence Tottenham e entra provisoriamente no pódio da Liga inglesa",
    "link": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-vence-tottenham-e-entra-provisoriamente-no-podio-da-liga-inglesa_d1786795",
    "resumo": "O Liverpool subiu hoje provisoriamente ao terceiro lugar da Liga inglesa de futebol, ao vencer na receção ao Tottenham (2-1), na 16.ª jornada, quebrando uma série de dois jogos sem ganhar na competição.",
@@ -8869,13 +8886,13 @@
   },
   {
    "titulo": "Sporting Braga garante play-off da Liga Conferência",
-   "link": "https://www.rtp.pt/noticias/futebol-internacional/sporting-braga-garante-play-off-da-liga-conferencia_d1786236",
+   "link": "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-braga-garante-play-off-da-liga-conferencia_d1786236",
    "resumo": "O Sporting de Braga qualificou-se para o play-off de acesso aos oitavos de final da Liga Conferência de futebol, ao vencer por 4-2 na receção ao Egnatia, na sexta e última jornada da fase de liga.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/7d/7d4e3193a33d5742753a5ba6428a151f.jpg?w=350&q=50&auto=format",
    "data": 1797533602,
    "autor": "",
    "categoria": "Futebol Internacional",
-   "id": "2917df53558674b904fd81e68e610f4e",
+   "id": "c6040d9502b8fa9f98797a924b4fc19f",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
@@ -10327,23 +10344,6 @@
    "gb": false,
    "titulo_original": "Vitinha marca em vitória clara do PSG no dérbi de Paris",
    "resumo_original": "Um golo do português Vitinha aos 10 minutos, de grande penalidade, abriu hoje o marcador na vitória do PSG sobre o Paris FC, por 2-0, no dérbi parisiense da Liga francesa de futebol.",
-   "traduzido": false
-  },
-  {
-   "titulo": "FC Barcelona goleia em Málaga e continua imparável na Liga espanhola",
-   "link": "https://www.rtp.pt/noticias/futebol-internacional/fc-barcelona-goleia-em-malaga-e-continua-imparavel-na-liga-espanhola_d1785115",
-   "resumo": "O líder FC Barcelona somou hoje a sétima vitória consecutiva na Liga espanhola de futebol, ao golear em casa do Málaga, por 6-0, em jogo da 16.ª jornada.",
-   "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/53/53b1462df5a7485564ed136a6408654a.jpg?w=350&q=50&auto=format",
-   "data": 1797105495,
-   "autor": "",
-   "categoria": "Futebol Internacional",
-   "id": "922c304fb5b8af072a5efa63b9a6df4a",
-   "fonte_id": "rtp",
-   "fonte_nome": "RTP Notícias",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "FC Barcelona goleia em Málaga e continua imparável na Liga espanhola",
-   "resumo_original": "O líder FC Barcelona somou hoje a sétima vitória consecutiva na Liga espanhola de futebol, ao golear em casa do Málaga, por 6-0, em jogo da 16.ª jornada.",
    "traduzido": false
   }
  ]
