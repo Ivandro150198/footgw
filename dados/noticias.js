@@ -1,5 +1,5 @@
 window.FOOTGW = {
- "atualizado_em": 1798063811,
+ "atualizado_em": 1798079805,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 1,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@ window.FOOTGW = {
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 71,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "total": 74,
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -53,8 +53,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,7 +64,7 @@ window.FOOTGW = {
    "ok": false,
    "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 84,
-   "ultima_tentativa": 1798063811,
+   "ultima_tentativa": 1798079805,
    "ultimo_sucesso": 1797817056
   },
   "record": {
@@ -75,8 +75,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 4,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,8 +130,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 8,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1798063811,
-   "ultimo_sucesso": 1798063811
+   "ultima_tentativa": 1798079805,
+   "ultimo_sucesso": 1798079805
   }
  },
  "itens": [
@@ -178,6 +178,278 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "resumo_original": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
+   "traduzido": true
+  },
+  {
+   "titulo": "Ange Postecoglou vence troféu na primeira temporada com o Al-Nassr enquanto Ronaldo marca pênalti",
+   "link": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/eb15043e85f0bd25a9885b16fa3be957dc510300/613_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=32422a3cafa30c6ff113ccb320fbbbca",
+   "data": 1798076470,
+   "autor": "Australian Associated Press",
+   "categoria": "Football",
+   "id": "bcc778796cb59a526e7904e15444e0e7",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+   "resumo_original": "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning his first piece of Saudi Arabian silverware in less than six months. The Australian manager saw his Al-Nassr side lift the Saudi Super Cup title in Kuwait on Thursday (AEDT) in his first campaign at the helm of the Riyadh powerhouse, and the serial trophy winner did so with a little help from his superstar friend Cristiano Ronaldo. Continue reading...",
+   "traduzido": true
+  },
+  {
+   "titulo": "Las portadas del día",
+   "link": "https://www.marca.com/futbol/album/2026/12/24/portadas-dia.html",
+   "resumo": "",
+   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2c61be4cf74.jpeg",
+   "data": 1798070872,
+   "autor": "Delfín Melero Castillo",
+   "categoria": "Fútbol",
+   "id": "7b8283aa72b7773c6239728424b88902",
+   "fonte_id": "marca",
+   "fonte_nome": "Marca",
+   "idioma": "es",
+   "gb": false,
+   "titulo_original": "Las portadas del día",
+   "resumo_original": "Así vienen los periódicos deportivos de este jueves 24 de diciembre de 2026.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Sporting SAD anuncia conversão obrigatória dos VMOC emitidos em 2010",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/sporting-sad-anuncia-conversao-obrigatoria-dos-vmoc-emitidos-em-2010",
+   "resumo": "Leões enviaram nota à Comissão do Mercado de Valores Mobiliários (CMVM)",
+   "imagem": "https://cdn.record.pt/images/2026-10/img_220x220uu2026-10-27-16-12-04-2470839.jpg",
+   "data": 1798070487,
+   "autor": "",
+   "categoria": "Sporting",
+   "id": "79c16f924e974903af814265d7855d76",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Sporting SAD anuncia conversão obrigatória dos VMOC emitidos em 2010",
+   "resumo_original": "Leões enviaram nota à Comissão do Mercado de Valores Mobiliários (CMVM)",
+   "traduzido": false
+  },
+  {
+   "titulo": "Russell Hoult, goleiro e herói da \"grande fuga\" do West Brom, morre aos 54 anos",
+   "link": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&quality=85&auto=format&fit=max&s=52ddbc2e1b33fd74314b1649b63f7f07",
+   "data": 1798068361,
+   "autor": "Press Association and Guardian sport",
+   "categoria": "West Bromwich Albion",
+   "id": "e6c1db1d7f29e7c2902855b7cc7c8efc",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+   "resumo_original": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in September 2023, before learning in August 2024 that he had stage four bile duct cancer. Tributes poured in from across English football following the news, led by West Brom, where he spent the defining years of his career. Continue reading...",
+   "traduzido": true
+  },
+  {
+   "titulo": "Tobías Andrada interessa ao Benfica e 'fórmula Enzo' pode ser solução",
+   "link": "https://www.noticiasaominuto.com/desporto/3104629/tobias-andrada-interessa-ao-benfica-e-formula-enzo-pode-ser-solucao#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Benfica está à procura de uma maneira de contratar o novo médio prodígio da Argentina, com Tobías Andrada a estar nos planos dos encarnados para o mercado de janeiro. A imprensa argentina desta quarta-feira dá conta de que o centrocampista do River Plate está no radar do clube da Luz há alguns meses e uma proposta pode mesmo vir a ser formalizada ao longo do defeso de inverno.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2c5026836f7.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjE0MH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6NzQ0LCJjcm9wWSI6MH19",
+   "data": 1798067802,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "a0d7b71442082888028dcba1a1642ee5",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Tobías Andrada interessa ao Benfica e 'fórmula Enzo' pode ser solução",
+   "resumo_original": "O Benfica está à procura de uma maneira de contratar o novo médio prodígio da Argentina, com Tobías Andrada a estar nos planos dos encarnados para o mercado de janeiro. A imprensa argentina desta quarta-feira dá conta de que o centrocampista do River Plate está no radar do clube da Luz há alguns meses e uma proposta pode mesmo vir a ser formalizada ao longo do defeso de inverno.",
+   "traduzido": false
+  },
+  {
+   "titulo": "A crónica do Tondela-Benfica B, 2-2: empate dramático com oferta de Natal",
+   "link": "https://www.record.pt/futebol/futebol-nacional/2--liga/detalhe/a-cronica-do-tondela-benfica-b-2-2-empate-dramatico-com-oferta-de-natal",
+   "resumo": "Encarnados empataram perto do final após má abordagem de Carlão",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-23-05-41-2483870.jpg",
+   "data": 1798067160,
+   "autor": "",
+   "categoria": "2ª Liga",
+   "id": "a8b76147b9dfc97b01314a8b16b9cd8f",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "A crónica do Tondela-Benfica B, 2-2: empate dramático com oferta de Natal",
+   "resumo_original": "Encarnados empataram perto do final após má abordagem de Carlão",
+   "traduzido": false
+  },
+  {
+   "titulo": "A temporada de Barkley terminou depois de ele ter sido colocado na lista de jogadores lesionados dos Eagles",
+   "link": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-saquon-barkley-philadelphia_7440792.jpg?20261223233803",
+   "data": 1798066800,
+   "autor": "",
+   "categoria": "Liveblog",
+   "id": "90c4cfe29a38a7885c34b1b87b20d5bb",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Barkley's season over after being placed on injured reserve by Eagles",
+   "resumo_original": "",
+   "traduzido": true
+  },
+  {
+   "titulo": "Notícias da Premier League: Iraola descarta os rumores de que Ngumoha vai para o Bayern; Arteta cauteloso em apressar Saka",
+   "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=140&quality=85&auto=format&fit=max&s=fb388e253dd60e8899d29232e1dd62ee",
+   "data": 1798066691,
+   "autor": "Guardian sport",
+   "categoria": "Premier League",
+   "id": "c494d4c9bd46ea7e498b486dc6ffa329",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+   "resumo_original": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
+   "traduzido": true
+  },
+  {
+   "titulo": "Campeonato Mundial de Dardos: resultados mais recentes e programação confirmada da terceira rodada",
+   "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/07/1920x1080/skysports-darts-world-matchplay_7295929.jpg?20260712133213",
+   "data": 1798066200,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "b6e89663d56188efdd44b78a7facc3db",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "World Darts Championship: Latest results and confirmed third-round schedule",
+   "resumo_original": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
+   "traduzido": true
+  },
+  {
+   "titulo": "Nuno Santos presente até nos bastidores na vitória do Sporting frente ao Estoril",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/nuno-santos-presente-ate-nos-bastidores-na-vitoria-do-sporting-frente-ao-estoril",
+   "resumo": "No balneário, Luis Suárez pediu aos companheiros de equipa a vitória para dedicar ao canhoto",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-22-30-05-2483856.jpg",
+   "data": 1798065840,
+   "autor": "",
+   "categoria": "Sporting",
+   "id": "daead55ed52ddd0df8ff73280b69f4fc",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Nuno Santos presente até nos bastidores na vitória do Sporting frente ao Estoril",
+   "resumo_original": "No balneário, Luis Suárez pediu aos companheiros de equipa a vitória para dedicar ao canhoto",
+   "traduzido": false
+  },
+  {
+   "titulo": "Maxi Araújo força saída do Sporting e terá acordo fechado com o AC Milan",
+   "link": "https://www.noticiasaominuto.com/desporto/3104618/maxi-araujo-forca-saida-do-sporting-e-tera-acordo-fechado-com-o-ac-milan#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O futuro de Maxi Araújo no Sporting pode estar mais perto de chegar a um fim. A imprensa internacional desta quarta-feira dá conta de um aparente acordo fechado entre os representantes do jogador e... o AC Milan, de Ruben Amorim.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2c48d29c175.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjQ2fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5NjAsImNyb3BIZWlnaHQiOjE3MDcsImNyb3BYIjoxMDM5LCJjcm9wWSI6MH19",
+   "data": 1798065516,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "981d36b93c2877d3eded4f0f1e00b4ea",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Maxi Araújo força saída do Sporting e terá acordo fechado com o AC Milan",
+   "resumo_original": "O futuro de Maxi Araújo no Sporting pode estar mais perto de chegar a um fim. A imprensa internacional desta quarta-feira dá conta de um aparente acordo fechado entre os representantes do jogador e... o AC Milan, de Ruben Amorim.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Lecce contacta Paulo Sousa",
+   "link": "https://www.record.pt/internacional/paises/italia/detalhe/lecce-contacta-paulo-sousa",
+   "resumo": "Clube italiano aponta a mira ao treinador português após a 'nega' de Fabio Cannavaro",
+   "imagem": "https://cdn.record.pt/images/2025-10/img_220x220uu2025-10-17-23-35-09-2396967.jpg",
+   "data": 1798065164,
+   "autor": "",
+   "categoria": "Itália",
+   "id": "7fe439aa1c7486bc026039bcd6c79718",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Lecce contacta Paulo Sousa",
+   "resumo_original": "Clube italiano aponta a mira ao treinador português após a 'nega' de Fabio Cannavaro",
+   "traduzido": false
+  },
+  {
+   "titulo": "Vítor Pinto: «Não há ninguém que olhe para o Prestianni e ache que é um epifenómeno, tipo estrela cadente»",
+   "link": "https://www.record.pt/multimedia/record-na-hora/detalhe/vitor-pinto-nao-ha-ninguem-que-olhe-para-o-prestianni-e-ache-que-e-um-epifenomeno-tipo-estrela-cadente",
+   "resumo": "Subdiretor de Record sobre renovação do argentino com o Benfica",
+   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-22-18-33-2483852.jpg",
+   "data": 1798064700,
+   "autor": "",
+   "categoria": "Record na Hora",
+   "id": "bcf7c5803a21cbeec2e9e9a89a97ca82",
+   "fonte_id": "record",
+   "fonte_nome": "Record",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Vítor Pinto: «Não há ninguém que olhe para o Prestianni e ache que é um epifenómeno, tipo estrela cadente»",
+   "resumo_original": "Subdiretor de Record sobre renovação do argentino com o Benfica",
+   "traduzido": false
+  },
+  {
+   "titulo": "Benfica B salva registo impressionante ao empatar perto do fim em Tondela",
+   "link": "https://www.noticiasaominuto.com/desporto/3104616/benfica-b-salva-registo-impressionante-ao-empatar-perto-do-fim-em-tondela#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Benfica B foi até ao Estádio João Cardoso defrontar o Tondela, depois da sua equipa principal ter eliminado os beirões da Taça de Portugal. Nesta noite fria de quarta-feira, a turma da casa acabou por deixar escapar a vitória na partida referente à décima quinta jornada da II Liga, depois de Martim Ferreira fazer o 2-2 já perto do fim.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2c482b60928.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo5MjYsImNyb3BIZWlnaHQiOjUyMSwiY3JvcFgiOjAsImNyb3BZIjoxfSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjoyOTQsImNyb3BIZWlnaHQiOjUyMiwiY3JvcFgiOjE0MywiY3JvcFkiOjB9fQ==",
+   "data": 1798064191,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "0d9d5c61f4f1518f5a3fe3419a24f69c",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Benfica B salva registo impressionante ao empatar perto do fim em Tondela",
+   "resumo_original": "O Benfica B foi até ao Estádio João Cardoso defrontar o Tondela, depois da sua equipa principal ter eliminado os beirões da Taça de Portugal. Nesta noite fria de quarta-feira, a turma da casa acabou por deixar escapar a vitória na partida referente à décima quinta jornada da II Liga, depois de Martim Ferreira fazer o 2-2 já perto do fim.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Jornais: Manchester United associado a \"sósia de Mick Jagger\"",
+   "link": "https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "data": 1798064100,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "97d1462de7066266d360552ae9c8f5ec",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+   "resumo_original": "The top stories and transfer rumours from Thursday's newspapers...",
+   "traduzido": true
+  },
+  {
+   "titulo": "Van Gerwen vence Barry enquanto QUATRO cabeças de chave têm saídas surpreendentes do Ally Pally",
+   "link": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-michael-van-gerwen_7440782.jpg?20261223224350",
+   "data": 1798063440,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "1f4061ec98518b2d171f08d2ed68880b",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
+   "resumo_original": "Michael van Gerwen claimed a battling 3-1 victory over Keane Barry to reach the third round of the World Darts Championship, as more seeds suffered shock early exits.",
    "traduzido": true
   },
   {
@@ -232,6 +504,23 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
+   "titulo": "Woods poderia jogar um calendário estendido do PGA Tour depois de obter a isenção",
+   "link": "https://www.skysports.com/golf/news/12040/13627158/tiger-woods-could-play-extended-pga-tour-schedule-in-2027-after-taking-up-career-money-exemption",
+   "resumo": "",
+   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods-hero_7440757.jpg?20261223215032",
+   "data": 1798062600,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "8dd1b57e31948ed683c7e1920da6743d",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Woods could play extended PGA Tour schedule after taking up exemption",
+   "resumo_original": "Tiger Woods is to use his top-25 career money exemption to play on the PGA Tour next year as he considers an extended schedule following a long break from the game.",
+   "traduzido": true
+  },
+  {
    "titulo": "Abanão sempre reservado para a 2.ª parte: Sporting nunca foi a vencer para o intervalo na Liga",
    "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/abanao-sempre-reservado-para-a-2-parte-sporting-nunca-foi-a-vencer-para-o-intervalo-na-liga",
    "resumo": "Resultado contra o Estoril vincou tendência com o treinador de 53 anos nos verdes e brancos",
@@ -249,7 +538,24 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Man Utd push for January Nunez deal - Thursday's gossip",
+   "titulo": "Rogers se junta a Bellingham ao receber a mais alta honraria do conselho",
+   "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg",
+   "data": 1798062037,
+   "autor": "",
+   "categoria": "",
+   "id": "c0922e239525532cfe7ea68490330eec",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Rogers joins Bellingham in receiving council's highest honour",
+   "resumo_original": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Manchester United pressiona por acordo com Núñez em janeiro – rumores desta quinta-feira",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png",
@@ -263,7 +569,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Man Utd push for January Nunez deal - Thursday's gossip",
    "resumo_original": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Surpresa? União de Santarém empata Casa Pia em jogo particular",
@@ -281,6 +587,23 @@ window.FOOTGW = {
    "titulo_original": "Surpresa? União de Santarém empata Casa Pia em jogo particular",
    "resumo_original": "O Casa Pia, da I Liga portuguesa de futebol, empatou hoje 1-1 com a União de Santarém, da Liga 3, num jogo-treino realizado no Estádio Pina Manique, em Lisboa, a aproveitar a breve pausa natalícia.",
    "traduzido": false
+  },
+  {
+   "titulo": "\"Isso é mágico!\" – Barry consegue quatro finalizações de mais de 100 pontos contra MvG!",
+   "link": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg",
+   "resumo": "",
+   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-keane-v2_7440767.jpg?20261223220311",
+   "data": 1798061820,
+   "autor": "",
+   "categoria": "Video",
+   "id": "0227863cc36c64341dc4fce9ca46e170",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "'That's magic!' - Barry takes out four ton-plus finishes against MvG!",
+   "resumo_original": "Keane Barry pinned four ton-plus finishes in his second-round match against Michael van Gerwen.",
+   "traduzido": true
   },
   {
    "titulo": "Sporting atropelado em casa na despedida da FIBA Europe Cup",
@@ -334,7 +657,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "West Brom 'great escape' hero Hoult dies aged 54",
+   "titulo": "Hoult, herói da \"grande fuga\" do West Brom, morre aos 54 anos",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg",
@@ -348,13 +671,13 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "West Brom 'great escape' hero Hoult dies aged 54",
    "resumo_original": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "World Darts Championship LIVE! Heta leads Chisnall after MVG beats Barry",
+   "titulo": "Crabtree comemora a vitória surpreendente no Ally Pally | \"Quero ser como Wade!\"",
    "link": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
    "resumo": "",
-   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-damon-heta_7434159.jpg?20261215224805",
+   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-cam-crabtree-world-championship_7436851.jpg?20261218193814",
    "data": 1798060080,
    "autor": "",
    "categoria": "Liveblog",
@@ -363,9 +686,9 @@ window.FOOTGW = {
    "fonte_nome": "Sky Sports",
    "idioma": "en",
    "gb": false,
-   "titulo_original": "World Darts Championship LIVE! Heta leads Chisnall after MVG beats Barry",
+   "titulo_original": "Crabtree celebrates Ally Pally upset | 'I want to be like Wade!'",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Prestianni radiante com a renovação pelo Benfica: «Queremos ganhar todas as competições»",
@@ -400,6 +723,23 @@ window.FOOTGW = {
    "titulo_original": "Riestra: \"Dirigir al Sporting no es una tarea fácil, pero sí muy gratificante\"",
    "resumo_original": "El presidente ejecutivo del equipo asturiano admite que el ascenso está \"más lejos\" de lo previsto",
    "traduzido": false
+  },
+  {
+   "titulo": "Outra zebra! Crabtree acerta o alvo e surpreende Searle!",
+   "link": "https://www.skysports.com/watch/video/13627150/world-darts-championship-cam-crabtree-pins-81-on-the-bullseye-to-knockout-ryan-searle",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-crabtree-darts_7440740.jpg?20261223210324",
+   "data": 1798059180,
+   "autor": "",
+   "categoria": "Video",
+   "id": "d2feee4e5defec4054d5c2d8a9dc3100",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Another upset! Crabtree pins bullseye to stun Searle!",
+   "resumo_original": "Cam Crabtree takes out 81 on the bullseye to stun Ryan Searle and move into the third round of the World Darts Championship.",
+   "traduzido": true
   },
   {
    "titulo": "Jhon Durán torna-se coproprietário de clube colombiano",
@@ -504,7 +844,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "El AEK 'anula' en el 97' el gol de Joel Roca y empatan ante Olympiacos",
+   "titulo": "El AEK 'anula' en el 97' el gol de Joel Roca y empata ante Olympiacos",
    "link": "https://www.marca.com/futbol/2026/12/23/aek-anula-97-gol-joel-roca-empatan-olympiacos.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2c2510092d4.jpeg",
@@ -516,7 +856,7 @@ window.FOOTGW = {
    "fonte_nome": "Marca",
    "idioma": "es",
    "gb": false,
-   "titulo_original": "El AEK 'anula' en el 97' el gol de Joel Roca y empatan ante Olympiacos",
+   "titulo_original": "El AEK 'anula' en el 97' el gol de Joel Roca y empata ante Olympiacos",
    "resumo_original": "El equipo de Imanol Alguacil es el segundo de la liga griega; AEK, tercero",
    "traduzido": false
   },
@@ -569,23 +909,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Federações de modalidades reúnem-se para debater Código da Publicidade",
    "resumo_original": "As federações de andebol, basquetebol, futebol, patinagem e voleibol vão reunir-se na segunda-feira para debater as alterações ao Código da Publicidade anunciadas pelo Governo, indicou à Lusa fonte da Federação Portuguesa de Voleibol.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-   "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=ed515288971ec731108c47c7c4bf4601",
-   "data": 1798055669,
-   "autor": "Guardian sport",
-   "categoria": "Premier League",
-   "id": "c494d4c9bd46ea7e498b486dc6ffa329",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-   "resumo_original": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’ Continue reading...",
    "traduzido": false
   },
   {
@@ -657,7 +980,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+   "titulo": "Ronaldo marca seu 992º gol e o Al-Nassr vence a Supercopa",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
@@ -671,7 +994,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
    "resumo_original": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "García Plaza, nominado a mejor entrenador del mes de diciembre",
@@ -725,7 +1048,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+   "titulo": "Cody Gakpo divide opiniões, mas é um jogador muito eficiente para o Liverpool.",
    "link": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&quality=85&auto=format&fit=max&s=8baabfd096748969234f3798ecf3f44b",
@@ -739,10 +1062,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
    "resumo_original": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s men. And yet, this is a player Liverpool reportedly tried to sell in the summer. Gakpo has never felt like a main character at Anfield, often being a useful…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
+   "titulo": "Ronaldo se aproxima do gol de número 1.000 no triunfo da Supercopa",
    "link": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7440702.jpg?20261223190014",
@@ -756,7 +1079,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Supertaça saudita dá 35.º título da carreira de Cristiano Ronaldo",
@@ -774,6 +1097,23 @@ window.FOOTGW = {
    "titulo_original": "Supertaça saudita dá 35.º título da carreira de Cristiano Ronaldo",
    "resumo_original": "O futebolista português Cristiano Ronaldo conquistou hoje, aos 41 anos, o 35.º título da carreira como sénior, ao ajudar o Al Nassr a vencer a Supertaça saudita, numa final com o Al Ahly (3-1), no Kuwait.",
    "traduzido": false
+  },
+  {
+   "titulo": "Quem são as estrelas da Premier League que estão apostando na vitória do Mundial?",
+   "link": "https://www.skysports.com/watch/video/13627136/world-darts-championship-who-are-these-premier-league-stars-backing-to-win-sid-waddell-trophy",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-world-predictions_7440703.jpg?20261223190329",
+   "data": 1798051980,
+   "autor": "",
+   "categoria": "Video",
+   "id": "6361b95a038790adc496603b1309a961",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Who are these Premier League stars backing to win Worlds?",
+   "resumo_original": "Mason Mount, Phil Foden and more give their predictions for who they think will win the 2027 World Darts Championship.",
+   "traduzido": true
   },
   {
    "titulo": "FC Porto abre portas do Dragão ao público para o primeiro treino de 2027",
@@ -895,7 +1235,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
+   "titulo": "Hitchens enfrentará Rodriguez no dia 5 de fevereiro, ao vivo no Sky Sports",
    "link": "https://www.skysports.com/boxing/news/12040/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-richard-hitchins_7440670.jpg?20261223170532",
@@ -909,7 +1249,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
    "resumo_original": "Undefeated former world champion Richardson Hitchins will take on Julian Rodriguez in a 10-round welterweight contest on Friday February 5, live on Sky Sports .",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Cristiano Ronaldo sigue haciendo historia: campeón de la Supercopa Saudí, gol 992... pero sale 'tocado'",
@@ -929,7 +1269,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Who is in Ballon d'Or contention at halfway point?",
+   "titulo": "Quem está na disputa pela Bola de Ouro na metade do caminho?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
@@ -943,7 +1283,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Who is in Ballon d'Or contention at halfway point?",
    "resumo_original": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El Oviedo trabaja en un mercado invernal con numerosos movimientos",
@@ -1231,7 +1571,7 @@ window.FOOTGW = {
    "idioma": "es",
    "gb": false,
    "titulo_original": "El Córdoba y un mercado invernal 'temido' y con pinta de movido",
-   "resumo_original": "La entidad cuenta como plan inicial reforzar la defensa y adelantar trabajo del verano, pero se teme el 'mareo' a sus mejores futbolistas",
+   "resumo_original": "El técnico se muestra confiado para obtener el primer triunfo bajo su mando ante el Mirandés",
    "traduzido": false
   },
   {
@@ -1252,7 +1592,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Oxford given January transfer fee restriction",
+   "titulo": "Oxford com restrição de taxa de transferência em janeiro",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg",
@@ -1266,7 +1606,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Oxford given January transfer fee restriction",
    "resumo_original": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El gol armero pierde altura... y aumenta de distancia",
@@ -1303,7 +1643,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
+   "titulo": "O'Neill espera que McGregor esteja em forma para o Old Firm e quer que Trusty fique",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9868/live/f5794f50-fee5-11f1-9f6b-0f12987c0a22.jpg",
@@ -1317,10 +1657,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
    "resumo_original": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "VOTE: Best Premier League goal of 2026",
+   "titulo": "VOTE: Melhor gol da Premier League de 2026",
    "link": "https://www.skysports.com/football/live-blog/12040/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/11/1920x1080/skysports-diego-gomez-brighton_7400919.jpg?20261108142157",
@@ -1334,10 +1674,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "VOTE: Best Premier League goal of 2026",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Arsenal must 'minimise risk' to Saka - Arteta",
+   "titulo": "O Arsenal deve \"minimizar o risco\" para Saka – Arteta",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
@@ -1351,7 +1691,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Arsenal must 'minimise risk' to Saka - Arteta",
    "resumo_original": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Mansão de Palmer foi arrombada enquanto o Chelsea jogava contra o Villa",
@@ -1422,7 +1762,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Sunderland's Brobbey suffers 'significant' injury setback",
+   "titulo": "Brobbey, do Sunderland, sofre um revés \"significativo\" por causa de uma lesão",
    "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg",
@@ -1436,10 +1776,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Sunderland's Brobbey suffers 'significant' injury setback",
    "resumo_original": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+   "titulo": "O New York Cosmos vai encerrar suas atividades em meio a salários não pagos e problemas com a propriedade",
    "link": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/c2397363c1a879a83eae414a2656ec6f99115430/703_0_4679_3744/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=15f680d822eb1818ffa4e951c988b299",
@@ -1453,7 +1793,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
    "resumo_original": "Club was latest successor to Pelé’s NASL home Seven clubs in USL have ceased operations this offseason For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former Newark, New Jersey, deputy mayor Baye Adofo-Wilson, announced on Wednesday that it will suspend operations, after lasting only a single season in the third-division USL League One. Seven USL clubs have now announced they will not field a men’s team in 2027 in what has amounted to the most tumultuous offseason in the organization’s 40-year history. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Los líderes de LaLiga",
@@ -1507,7 +1847,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+   "titulo": "Ekitike, recuperação de Bradley \"mais lenta do que o esperado\" – Iraola",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg",
@@ -1521,10 +1861,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
    "resumo_original": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Promes drug smuggling sentence extended",
+   "titulo": "Pena de Promes por tráfico de drogas é prorrogada",
    "link": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg",
@@ -1538,7 +1878,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Promes drug smuggling sentence extended",
    "resumo_original": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El Alavés, una amenaza sobre la bocina",
@@ -1555,23 +1895,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "El Alavés, una amenaza sobre la bocina",
    "resumo_original": "El meta de Las Palmas tuvo que pasar por el quirófano tras un choque fortuito con el delantero del Celta en el encuentro de la pasada jornada",
-   "traduzido": false
-  },
-  {
-   "titulo": "Unas navidades para rearmarse",
-   "link": "https://www.marca.com/futbol/atletico/2026/12/23/navidades-rearmarse.html",
-   "resumo": "",
-   "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2be632e6911.jpeg",
-   "data": 1798039227,
-   "autor": "Carlos Fernández",
-   "categoria": "Atlético",
-   "id": "edac4be2b84e4663a72cc6bdb91b7be0",
-   "fonte_id": "marca",
-   "fonte_nome": "Marca",
-   "idioma": "es",
-   "gb": false,
-   "titulo_original": "Unas navidades para rearmarse",
-   "resumo_original": "El Atlético espera recuperar efectivos tras el parón",
    "traduzido": false
   },
   {
@@ -1592,7 +1915,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
+   "titulo": "Paul empurra Doumbé enquanto os seguranças os separam durante uma briga na pesagem",
    "link": "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric-doumbe_7440611.jpg?20261223151455",
@@ -1606,10 +1929,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
    "resumo_original": "Jake Paul and Cedric Doumbe had to be separated in a physical altercation at the ceremonial weigh-ins ahead of their Christmas Eve clash.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+   "titulo": "Celtic vai defender \"vigorosamente\" O'Neill contra a acusação \"mal avaliada\" da SFA",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
@@ -1623,10 +1946,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
    "resumo_original": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Northampton sign son of former Arsenal midfielder Edu",
+   "titulo": "O Northampton contrata o filho do ex-meia do Arsenal, Edu",
    "link": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/41db/live/716fdce0-fedd-11f1-9964-5fae67907ab3.jpg",
@@ -1640,10 +1963,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Northampton sign son of former Arsenal midfielder Edu",
    "resumo_original": "Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
+   "titulo": "Últimas notícias do Liverpool: Iraola diz que Ngumoha não está incomodado com o interesse do Bayern",
    "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
@@ -1657,7 +1980,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Afonso Figueiredo apanhou susto no treino do FC Foz e esteve em coma induzido",
@@ -1694,7 +2017,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+   "titulo": "A casa de Cole Palmer foi assaltada durante a derrota do Chelsea para o Aston Villa",
    "link": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/769e017f2503d53e6167b38d73c6c739d8fabacb/347_0_2944_2357/master/2944.jpg?width=140&quality=85&auto=format&fit=max&s=e2e5e570f63c88bb698b4908606f7fa0",
@@ -1708,7 +2031,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
    "resumo_original": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday evening The Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery and a watch reported stolen. Surrey police said the burglary took place in Cobham at about 8.30pm on Monday. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Luis Enrique 'pede' Mourinho na Champions: \"Se falam mal de nós...\"",
@@ -1728,7 +2051,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+   "titulo": "\"Não vou ser um Grinch\" – os lados em conflito conseguirão aproveitar o Natal?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg",
@@ -1742,7 +2065,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
    "resumo_original": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "\"O Benfica tem algum favoritismo, mas o Sporting não tem nada a perder\"",
@@ -1762,7 +2085,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+   "titulo": "Maresca não se arrepende da venda de Trafford, apesar dos \"erros\" de Donnarumma",
    "link": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/34367ad87f61d9d84755c22de434ff5da1c5320d/369_55_2270_1817/master/2270.jpg?width=140&quality=85&auto=format&fit=max&s=b83d6abd1d184e9295d4c2ea65cc6460",
@@ -1776,10 +2099,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
    "resumo_original": "England keeper has excelled at Leeds after £45m move Manchester City coach has ‘no doubt’ Italian will improve Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manchester City’s manager defending his No 1 following his latest goal-causing error. Donnarumma was badly at fault when trying to build from the back against Hull on Saturday. The Italian passed the ball straight to Ilyas Ansah, who scored the visitors’ 86th-minute consolation in a 2-1 loss at the Etihad Stadium . That was Donnarumma’s fifth mistake leading to a goal this season. Trafford was sold to Leeds for £45m in August having rejoined…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Maresca happy with Donnarumma despite mistakes",
+   "titulo": "Maresca está satisfeito com Donnarumma, apesar dos erros",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg",
@@ -1793,10 +2116,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Maresca happy with Donnarumma despite mistakes",
    "resumo_original": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+   "titulo": "Ex-jogador de futebol holandês Quincy Promes condenado a oito anos de prisão por tráfico de drogas e esfaqueamento",
    "link": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/7767de23c5e80efedb7e345dfc2ef2c89fc61a4c/363_0_3568_2855/master/3568.jpg?width=140&quality=85&auto=format&fit=max&s=9a4be5edd5d9a4d2a8761f2b7c970242",
@@ -1810,10 +2133,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
    "resumo_original": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin during an argument. The 34-year-old former winger was found guilty by an Amsterdam court in 2024 of helping to smuggle 1,363kg (3,000lb) of cocaine from Brazil in 2020. The Amsterdam court of appeal sentenced him to seven years in prison for the drug trafficking offence, one year more than the six-year sentence handed down in February 2024, ruling that his “criminal involvement” had been proven. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+   "titulo": "\"Cala a boca e começa a pedalar\": os descartados da Lazio de Gattuso pedalam rumo à glória da Supercopa | Nicky Bandini",
    "link": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/887fbee22fc3a173e8b8838cc7bf3c1dad05dd67/502_0_6602_5283/master/6602.jpg?width=140&quality=85&auto=format&fit=max&s=1427c313afc185663d77ec712b42d1c7",
@@ -1827,7 +2150,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
    "resumo_original": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s tenure as manager, which many people assumed would be short. The Biancocelesti had played the final of that same competition in May but now could not even beat a Serie B team at home. From the outside, they looked like a club drowning in apathy and anger. The official attendance inside Rome’s 60,000-seater Stadio Olimpico was 5,528. Lazio’s fans were out on strike, the latest step in a long-running feud with the club’s owner, Claudio…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
@@ -1847,7 +2170,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Robinson: I nearly quit cricket but topping ICC rankings is surreal",
+   "titulo": "Robinson: Quase desisti do críquete, mas estar no topo do ranking da ICC é surreal",
    "link": "https://www.skysports.com/cricket/news/12040/13627075/ollie-robinson-nearly-quit-cricket-after-being-frozen-out-from-england-but-admits-becoming-top-ranked-bowler-is-surreal",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-ollie-robinson-england_7438282.jpg?20261220141442",
@@ -1861,7 +2184,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Robinson: I nearly quit cricket but topping ICC rankings is surreal",
    "resumo_original": "Ollie Robinson says it is \"surreal\" to have risen to the top of the Test bowling rankings but admits his ascendancy hasn't come without some 'dark days' where he contemplated giving up cricket.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Arbitragem do Sporting-Estoril desata polémica: \"Completamente ridículo\"",
@@ -1881,7 +2204,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Bolton defender Taylor charged with rape",
+   "titulo": "Zagueiro do Bolton, Taylor, é acusado de estupro",
    "link": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg",
@@ -1895,10 +2218,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Bolton defender Taylor charged with rape",
    "resumo_original": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+   "titulo": "Senne Lammens, do Manchester United, diz que o jogo contra o Forest é \"o mais importante de nossas vidas\"",
    "link": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/61068f9f4df73adc798b8e111d660a0be4235e35/386_0_3581_2865/master/3581.jpg?width=140&quality=85&auto=format&fit=max&s=2875bcefbb2fb5c4e50203ab8e85a24b",
@@ -1912,10 +2235,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
    "resumo_original": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spend Christmas at the foot of the Premier League table having managed a paltry 11 points from their opening 16 matches. It is the first time they will be bottom of the league on 25 December since 1936 but the captain, Bruno Fernandes, insisted they would stay up following Sunday’s spirited 3-2 loss at reigning champions Arsenal . Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Yafai fighting back from nightmare year to start world title charge",
+   "titulo": "Yafai se recupera de um ano de pesadelo para iniciar a disputa pelo título mundial",
    "link": "https://www.skysports.com/boxing/news/12040/13627065/galal-yafai-fighting-back-from-nightmare-year-to-start-world-title-charge-it-was-coming-together-then-came-crashing-down",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-galal-yafai-yafai_7440494.jpg?20261223120750",
@@ -1929,7 +2252,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Yafai fighting back from nightmare year to start world title charge",
    "resumo_original": "Galal Yafai is fighting back after a nightmare 18-month period.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "\"Lesado gravemente\". Académico arrasa arbitragem e pede audiência com FPF",
@@ -1949,7 +2272,24 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Carse avoids England ban following nightclub incident",
+   "titulo": "Os 100 melhores jogadores de futebol de 2026: faça suas perguntas à nossa equipe de futebol",
+   "link": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/e2a6a4eebf8bc0e0e7d5df3ba77c6057a2b80884/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=c748f6947a4ee196acedd5c09b308571",
+   "data": 1798027232,
+   "autor": "Marcus Christenson, Suzanne Wrack, Lauren MacDougall and Guardian moderators",
+   "categoria": "Football",
+   "id": "9871b91a0e4ec4c25d7f3de0499bcdf0",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "The 100 best footballers of 2026: put your questions to our football team",
+   "resumo_original": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 This year the Guardian once again gathered two impressive voting panels to name our best 100 male and female footballers in the world – and produce what we feel are the most accurate lists of all. You may not agree with all of the placings, though … Who is too high, who is too low and who should have made the cut? How does the voting work, and which players should we be watching in 2027? Continue reading...",
+   "traduzido": true
+  },
+  {
+   "titulo": "Carse evita proibição da Inglaterra após incidente em boate",
    "link": "https://www.skysports.com/cricket/news/12040/13627054/brydon-carse-avoids-england-ban-for-breaching-ecb-conduct-regulations-after-bowler-was-involved-in-nightclub-incident",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-brydon-carse_7433090.jpg?20261215103130",
@@ -1963,7 +2303,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Carse avoids England ban following nightclub incident",
    "resumo_original": "Brydon Carse has avoided a fine and a ban after accepting a charge for breaching the ECB's Professional Conduct Regulations following an incident outside a Derby nightclub in August.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "FC Porto ao ataque: \"Mais cartões? Podem arrumar a calculadora\"",
@@ -1983,7 +2323,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Ex-midfielder Barton in prison for Christmas as bail refused",
+   "titulo": "Ex-meia Barton na prisão no Natal após recusa de fiança",
    "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
@@ -1997,10 +2337,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Ex-midfielder Barton in prison for Christmas as bail refused",
    "resumo_original": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Barton to remain in prison for Christmas as bail application refused",
+   "titulo": "Barton permanecerá na prisão no Natal, pois o pedido de fiança foi recusado",
    "link": "https://www.skysports.com/football/news/12040/13627051/joey-barton-former-footballer-to-remain-in-prison-over-christmas-as-bail-application-refused",
    "resumo": "",
    "imagem": "https://e2.365dm.com/25/12/1920x1080/skysports-joey-barton-liverpool_7104580.jpg?20251208104745",
@@ -2014,10 +2354,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Barton to remain in prison for Christmas as bail application refused",
    "resumo_original": "Former footballer Joey Barton will remain in prison for Christmas after a bail application was refused.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+   "titulo": "McInnes está \"bastante confiante\" sobre o acordo com Penrice e sugere conversas com Bouanani",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png",
@@ -2031,7 +2371,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
    "resumo_original": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "\"Portugal? É uma mancha desnecessária na carreira de Cristiano Ronaldo\"",
@@ -2085,7 +2425,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+   "titulo": "O'Reilly concorda com a extensão do contrato enquanto se aproxima o veredicto do recurso do Manchester City",
    "link": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-nico-o-reilly-man-city_7440460.jpg?20261223115508",
@@ -2099,7 +2439,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "O'Reilly agrees contract extension as Man City appeal verdict looms",
    "resumo_original": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Queiroz e o dia em que Ronaldo assinou pelo Man. United: «Ferguson teve medo que eu o levasse e quis colocá-lo logo num avião»",
@@ -2289,7 +2629,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Whyte wants 'quick fight' with Fisher after KO win in comeback fight",
+   "titulo": "Whyte quer \"luta rápida\" com Fisher após vitória por nocaute na luta de retorno",
    "link": "https://www.skysports.com/boxing/news/12040/13626915/dillian-whyte-says-he-would-demolish-johnny-fisher-in-a-quick-fight-after-returning-with-a-first-round-ko-win",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-dillian-whyte-boxing_7440140.jpg?20261222211900",
@@ -2303,7 +2643,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Whyte wants 'quick fight' with Fisher after KO win in comeback fight",
    "resumo_original": "Dillian Whyte has questioned whether Johnny Fisher still wants a heavyweight showdown after he sharpened his skills with a first-round knockout win.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Sérgio Krithinas: «Trubin está num processo de ganhar confiança e dá um frango daqueles... O gesto técnico é todo fraco»",
@@ -2391,7 +2731,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Why a manager isn't just for Christmas",
+   "titulo": "Por que um gerente não é só para o Natal",
    "link": "https://www.bbc.co.uk/sounds/play/p0pvrvgl?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvrvm3.jpg",
@@ -2405,7 +2745,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Why a manager isn't just for Christmas",
    "resumo_original": "Hired, Fired and Under Pressure: management in the Scottish Premiership.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
@@ -2527,7 +2867,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Pope retained in Test squad for rest of SA series",
+   "titulo": "Pope permanece na equipe de Testes para o restante da série contra a África do Sul",
    "link": "https://www.skysports.com/cricket/news/12040/13626971/ollie-pope-retained-in-england-test-squad-for-remainder-of-south-africa-series",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/10/1920x1080/skysports-ollie-pope-england-cricket-training_7374509.jpg?20261011184416",
@@ -2541,7 +2881,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Pope retained in Test squad for rest of SA series",
    "resumo_original": "Ollie Pope has been retained in England's Test squad for the remainder of their Test series against South Africa.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Tiro no pé? Asneira de Trubin baralha contas de Marco Silva no Benfica",
@@ -2595,7 +2935,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "The lost art of nicknames, and why Brazilians are dropping them",
+   "titulo": "A arte perdida dos apelidos e por que os brasileiros estão deixando de usá-los",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg",
@@ -2609,10 +2949,10 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "The lost art of nicknames, and why Brazilians are dropping them",
    "resumo_original": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Flagg scores 29 points to seal win over Warriors",
+   "titulo": "Flagg marca 29 pontos para garantir a vitória sobre os Warriors",
    "link": "https://www.skysports.com/basketball/news/12040/13626963/nba-cooper-flagg-leads-dallas-mavericks-to-victory-over-golden-state-warriors-with-29-points-as-steph-curry-sits-out",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-cooper-flagg_7440249.jpg?20261223071430",
@@ -2626,7 +2966,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Flagg scores 29 points to seal win over Warriors",
    "resumo_original": "Cooper Flagg marked his 20th birthday with 29 points, seven rebounds and seven assists as the Dallas Mavericks claimed a 128-118 victory over an undermanned Golden State Warriors side without Stephen Curry.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Quem sou eu? E os outros quizzes de hoje",
@@ -2697,7 +3037,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Wilson seals win for New York in feisty first WTGL Final",
+   "titulo": "Wilson garante a vitória de Nova York na acirrada primeira final da WTGL",
    "link": "https://www.skysports.com/golf/news/12040/13626955/wtgl-yana-wilson-secures-victory-for-new-york-over-motor-city-in-feisty-start-to-finals",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-yana-wilson_7440231.jpg?20261223063912",
@@ -2711,7 +3051,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Wilson seals win for New York in feisty first WTGL Final",
    "resumo_original": "Yana Wilson brought the energy, a touch of sass and, most importantly, an 18-foot par putt for New York to seal a 4-1 victory over Motor City in a feisty opening to the WTGL Finals.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Sem loucuras. O plano traçado pelo FC Porto para o mercado de inverno",
@@ -2731,7 +3071,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Van Barneveld sends warning to Ally Pally hopefuls | 'I can still do damage!'",
+   "titulo": "Van Barneveld envia um aviso aos candidatos ao Ally Pally | \"Ainda posso causar problemas!\"",
    "link": "https://www.skysports.com/darts/news/12040/13626874/world-darts-championship-raymond-van-barneveld-warns-he-can-still-do-damage-to-worlds-best-after-reaching-third-round",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-raymond-van-barneveld_7440133.jpg?20261222204559",
@@ -2745,7 +3085,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Van Barneveld sends warning to Ally Pally hopefuls | 'I can still do damage!'",
    "resumo_original": "Raymond van Barneveld insists he can still ‘do some damage’ at the World Darts Championship, having reached the third round for the first time in three years",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Após a revisão: uma história clara e evidente da primeira década do VAR no futebol",
@@ -2833,40 +3173,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "As notas dos jogadores do Sporting: dois génios à solta deram vida ao leão",
-   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/as-notas-dos-jogadores-do-sporting-dois-genios-a-solta-deram-vida-ao-leao",
-   "resumo": "Entendimento entre Zalazar e Luis Guilherme fez estragos frente ao Estoril",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-01-00-47-2483690.jpg",
-   "data": 1797987669,
-   "autor": "",
-   "categoria": "Sporting",
-   "id": "47eb8b7e9fc62dc386afe4c1138c5212",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "As notas dos jogadores do Sporting: dois génios à solta deram vida ao leão",
-   "resumo_original": "Entendimento entre Zalazar e Luis Guilherme fez estragos frente ao Estoril",
-   "traduzido": false
-  },
-  {
-   "titulo": "Gonçalo Inácio ainda assustou na 1.ª parte do Sporting-Estoril",
-   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/goncalo-inacio-ainda-assustou-na-1-parte-do-sporting-estoril",
-   "resumo": "Central ficou queixoso depois de cair mal no relvado",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-00-52-40-2483689.jpg",
-   "data": 1797987176,
-   "autor": "",
-   "categoria": "Sporting",
-   "id": "8da5e224552d53e148567f852a734ddf",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Gonçalo Inácio ainda assustou na 1.ª parte do Sporting-Estoril",
-   "resumo_original": "Central ficou queixoso depois de cair mal no relvado",
-   "traduzido": false
-  },
-  {
    "titulo": "RAYE apresenta seu álbum vencedor do Mercury Prize com uma orquestra ao vivo",
    "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
    "resumo": "",
@@ -2882,23 +3188,6 @@ window.FOOTGW = {
    "titulo_original": "RAYE performs her Mercury Prize-winning album with a live orchestra",
    "resumo_original": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
    "traduzido": true
-  },
-  {
-   "titulo": "Jorge Jesus assistiu ao Sporting-Estoril na tribuna de Alvalade",
-   "link": "https://www.record.pt/multimedia/fotogalerias/detalhe/jorge-jesus-assistiu-ao-sporting-estoril-na-tribuna-de-alvalade",
-   "resumo": "Selecionador nacional presente",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-23-00-49-30-2483688.jpg",
-   "data": 1797986979,
-   "autor": "",
-   "categoria": "Fotogalerias",
-   "id": "e639dbd9022637a3717d62bca9ebc4fc",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Jorge Jesus assistiu ao Sporting-Estoril na tribuna de Alvalade",
-   "resumo_original": "Selecionador nacional presente",
-   "traduzido": false
   },
   {
    "titulo": "Ruiz deixa o Brighton após apenas quatro meses",
@@ -2918,23 +3207,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Paulo Fonseca: «Vamos ter espírito natalício e deixar a arbitragem de lado...»",
-   "link": "https://www.record.pt/multimedia/videos/detalhe/paulo-fonseca-vamos-ter-espirito-natalicio-e-deixar-a-arbitragem-de-lado",
-   "resumo": "Treinador do Sporting 'foge' às polémicas de arbitragem no jogo com o Estoril",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-22-23-59-42-2483677.jpg",
-   "data": 1797984120,
-   "autor": "",
-   "categoria": "Vídeos",
-   "id": "4c2cdd141e27751d9f78798897430d5b",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Paulo Fonseca: «Vamos ter espírito natalício e deixar a arbitragem de lado...»",
-   "resumo_original": "Treinador do Sporting 'foge' às polémicas de arbitragem no jogo com o Estoril",
-   "traduzido": false
-  },
-  {
    "titulo": "Académico critica arbitragem: \"Merecemos respeito\"",
    "link": "https://www.noticiasaominuto.com/desporto/3104066/i-liga-academico-de-viseu-critica-arbitragem-na-derrota-em-braga-e-exige-respeito#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "O Académico de Viseu condenou hoje o trabalho da equipa de arbitragem na derrota frente ao Sporting de Braga (3-2), decidida com um penálti do futebolista Ricardo Horta em tempo de compensação, na 15.ª jornada da I Liga.",
@@ -2949,23 +3221,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Académico critica arbitragem: \"Merecemos respeito\"",
    "resumo_original": "O Académico de Viseu condenou hoje o trabalho da equipa de arbitragem na derrota frente ao Sporting de Braga (3-2), decidida com um penálti do futebolista Ricardo Horta em tempo de compensação, na 15.ª jornada da I Liga.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Salvador Blopa revela o que Paulo Fonseca lhe pediu: «Ser eu mesmo»",
-   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/salvador-blopa-revela-o-que-paulo-fonseca-lhe-pediu-ser-eu-mesmo",
-   "resumo": "Jovem defesa dedicou o triunfo a Nuno Santos",
-   "imagem": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-22-23-59-49-2483678.jpg",
-   "data": 1797984073,
-   "autor": "",
-   "categoria": "Sporting",
-   "id": "2a90c4d9c83e7004784d326ec4965770",
-   "fonte_id": "record",
-   "fonte_nome": "Record",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Salvador Blopa revela o que Paulo Fonseca lhe pediu: «Ser eu mesmo»",
-   "resumo_original": "Jovem defesa dedicou o triunfo a Nuno Santos",
    "traduzido": false
   },
   {
@@ -3122,23 +3377,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Jornais: O atacante do Espanyol, Fernández, é um dos principais alvos do Manchester United para janeiro",
-   "link": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-   "resumo": "",
-   "imagem": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "data": 1797979860,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "c2ddfe0d697b36687417b3c54636663e",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-   "resumo_original": "The top stories and transfer rumours from Wednesday's newspapers...",
-   "traduzido": true
-  },
-  {
    "titulo": "Lazio acaba jejum de sete anos e vence Inter na Supertaça de Itália",
    "link": "https://www.noticiasaominuto.com/desporto/3104030/lazio-acaba-jejum-de-sete-anos-e-vence-inter-milao-na-supertaca-de-italia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "A Lazio, líder isolada do escalão principal, reconquistou hoje a Supertaça italiana de futebol sete anos depois, ao vencer o Inter Milão (2-1), campeão e detentor da Taça, na 39.ª edição, com dois golos do dinamarquês Gustav Isaksen.",
@@ -3222,23 +3460,6 @@ window.FOOTGW = {
    "titulo_original": "Sporting teve novo golo anulado frente ao Estoril e Alvalade reagiu assim",
    "resumo_original": "O Sporting-Estoril Praia teve um coro de assobios perto do apito para o intervalo, depois de os leões terem visto um segundo golo anulado nos primeiros 45 minutos da partida desta terça-feira.",
    "traduzido": false
-  },
-  {
-   "titulo": "Van Veen passa facilmente depois de Anderson, Van Barneveld volta aos velhos tempos",
-   "link": "https://www.skysports.com/darts/news/12040/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-gian-van-veen-henry-coates_7440144.jpg?20261222213600",
-   "data": 1797976800,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "00584f8c145d6585e1e9715e7df7c609",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Van Veen breezes through after Anderson, Van Barneveld roll back the years",
-   "resumo_original": "Gian van Veen raced into the third round of the World Darts Championship, as Gary Anderson and Raymond van Barneveld rolled back the years at the Alexandra Palace.",
-   "traduzido": true
   },
   {
    "titulo": "'Passadeira leonina' convidou Begraoui a marcar e Estoril já vence",
@@ -3513,57 +3734,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Previsões da PL: como seu time se sairá no Boxing Day?",
-   "link": "https://www.skysports.com/football/news/12040/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-   "data": 1797966000,
-   "autor": "",
-   "categoria": "Article/Blog",
-   "id": "f2d332333afc634e14adddca2d6c2017",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "PL Predictions: How will your team fare on Boxing Day?",
-   "resumo_original": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-   "traduzido": true
-  },
-  {
-   "titulo": "\"Inacreditável... uma honra\" - Athers revela encontro inesperado com Mandela",
-   "link": "https://www.skysports.com/watch/video/13626897/sky-sports-cricket-podcast-michael-atherton-reveals-his-unexpected-meeting-with-nelson-mandela",
-   "resumo": "",
-   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-mandela-cricket_7440083.jpg?20261222190342",
-   "data": 1797964800,
-   "autor": "",
-   "categoria": "Video",
-   "id": "775fd1787249e48afcd39c30e4b29da3",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "'Unbelievable...an honour' - Athers reveals unexpected meeting with Mandela",
-   "resumo_original": "Speaking on the Sky Sports Cricket Podcast, Michael Atherton opens up on his unexpected meeting with Nelson Mandela, during a previous trip to South Africa.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Hussain: Por que eu manteria Tribe na seleção inglesa para o segundo Teste",
-   "link": "https://www.skysports.com/cricket/news/12040/13626890/nasser-hussain-would-keep-asa-tribe-in-england-side-for-second-south-africa-test-after-debut-reminiscent-of-michael-vaughans",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-asa-tribe-england-mens-test-cricket_7440029.jpg?20261222163807",
-   "data": 1797964200,
-   "autor": "",
-   "categoria": "Article/Blog",
-   "id": "0121db32c5e95f8ee195725765171086",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Hussain: Why I'd keep Tribe in England side for second Test",
-   "resumo_original": "Nasser Hussain says Asa Tribe's Michael Vaughan-esque \"calmness and composure\" is why he would keep the batter in the England XI for the second Test against South Africa.",
-   "traduzido": true
-  },
-  {
    "titulo": "Seis membros da equipe médica de Maradona são considerados culpados por contribuírem para sua morte",
    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -3666,23 +3836,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Doumbé promete acabar com a carreira de boxe de Jake Paul",
-   "link": "https://www.skysports.com/boxing/news/12040/13626873/jake-paul-vs-cedric-doumbe-kickboxing-star-vows-to-end-pauls-boxing-career-ill-ko-him-in-the-third-or-fourth-round",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-cedric-doumbe-jake-paul_7394709.jpg?20261102110249",
-   "data": 1797958440,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "b5d259e3f077ecaada2cd7eeca1b5c00",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Doumbe vows to end Jake Paul's boxing career",
-   "resumo_original": "Cedric Doumbe has welcomed Jake Paul’s pledge to retire from the sport if the YouTuber turned prizefighter loses their Christmas Eve bout.",
-   "traduzido": true
-  },
-  {
    "titulo": "Tribunal mantém condenação de Rubiales por beijo na Copa do Mundo",
    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -3717,23 +3870,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "A lenda do clube, Kerr, retorna ao Chelsea feminino",
-   "link": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-   "resumo": "",
-   "imagem": "https://e2.365dm.com/24/06/1920x1080/sam-kerr-new-deal-kerr-chelsea_6580462.jpg?20240613113228",
-   "data": 1797957000,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "051d57249e0512c9a36de90e803ca647",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Club legend Kerr to rejoin Chelsea Women",
-   "resumo_original": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
-   "traduzido": true
-  },
-  {
    "titulo": "Southampton multado em £ 80 mil por comportamento \"inflamatório\" na partida contra o Boro",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -3748,23 +3884,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
    "resumo_original": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Brook sai da aposentadoria para lutar contra Eubank Jr. na categoria peso supermédio",
-   "link": "https://www.skysports.com/boxing/news/12040/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester",
-   "resumo": "",
-   "imagem": "https://e2.365dm.com/26/11/1920x1080/skysports-chris-eubank-jr-kell-brook_7408044.jpg?20261116184309",
-   "data": 1797956460,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "dc192523b7f418c961a4e0da62ca1502",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
-   "resumo_original": "Kell Brook will come out of retirement to fight Chris Eubank Jr in a super-middleweight contest on March 6 at the AO Arena in Manchester.",
    "traduzido": true
   },
   {
@@ -4089,6 +4208,23 @@ window.FOOTGW = {
    "titulo_original": "Supremo espanhol confirma condenação de Rubiales por beijo a Hermoso",
    "resumo_original": "O Tribunal Supremo de Espanha confirmou hoje a condenação do antigo presidente da federação espanhola de futebol Luis Rubiales por agressão sexual por causa do beijo não consentido à jogadora Jennifer Hermoso.",
    "traduzido": false
+  },
+  {
+   "titulo": "Mudando as regras do jogo | Dez anos da Season: \"Nossa missão é combater o aspecto masculino, branco e ultrapassado da cultura do futebol moderno\"",
+   "link": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/335822b042f6ceed0dff0d63108ba6dd31993275/347_790_1314_1051/master/1314.jpg?width=140&quality=85&auto=format&fit=max&s=d1bfe4af3917c42365d8f90dc6c936df",
+   "data": 1797942334,
+   "autor": "Suzanne Wrack",
+   "categoria": "Football fanzines",
+   "id": "598e56c6039268361b215b1ad7503b20",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+   "resumo_original": "Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine that mixed football and fashion “I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant. Conceived a decade ago by the diehard Chelsea fan Pennant – a creatively unfulfilled fashion industry intern at the time – the high-end, experimental and boundary-pushing zine this year reached its 10th anniversary. In that time 11 carefully crafted issues of the publication, which is a cross between a football fanzine and fashion magazine, have been painstakingly and lovingly produced. Continue…",
+   "traduzido": true
   },
   {
    "titulo": "David Squires fala sobre... o Papai Noel Haaland trazendo alegria ao mundo do futebol",
@@ -4737,6 +4873,23 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
+   "titulo": "Barça brilhante, liderança da Lazio e Bayern em quarto lugar: Football Weekly – podcast",
+   "link": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
+   "resumo": "",
+   "imagem": "https://i.guim.co.uk/img/media/394f9902ab39613f6b54a96c5bd5ab6c811eb111/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3bf4d311d679fa360f36cddf36639a13",
+   "data": 1797915656,
+   "autor": "Presented by Max Rushden with Nicky Bandini, Mark Langdon, Paul Watson and Sid Lowe. Produced by Luke Barry and Silas Gray and our executive producer is Joel Grove.",
+   "categoria": "Football",
+   "id": "2558b4c4a8a0d8b04a0ff0ed8dad7c8a",
+   "fonte_id": "guardian",
+   "fonte_nome": "The Guardian",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
+   "resumo_original": "Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: Sid joins from Spain to discuss Barcelona’s seemingly unassailable lead at the top of La Liga. Why are José Mourinho’s Madrid so strong in Europe but unable to catch Hansi Flick’s side? There’s a revolt against Javier Tebas and fresh talk of a breakaway league … Continue reading...",
+   "traduzido": true
+  },
+  {
    "titulo": "Alysson supera Estevão, enquanto o achado brasileiro de £ 10 milhões do Villa impressiona novamente",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -4785,23 +4938,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Who has made Troy's Premier League team of the week?",
    "resumo_original": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "traduzido": true
-  },
-  {
-   "titulo": "\"Uma situação delicada\": Alonso descontente com a defesa do Chelsea após derrota para o Aston Villa com 10 jogadores",
-   "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/1121c0b66c3cab7d29a60e970e77333bb3b74904/394_0_3750_3001/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=7f26cdf10d408899985fb61fcfc7f070",
-   "data": 1797896590,
-   "autor": "Jacob Steinberg at Stamford Bridge",
-   "categoria": "Chelsea",
-   "id": "af231640d1f63f84f98bf409ce743b7b",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-   "resumo_original": "Chelsea pay for errors from Acheampong and Estêvão Emery feels festive cheer: ‘This is my Christmas today’ Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to a 2-0 defeat at home to Aston Villa . A ruthless double from Alysson lifted 10-man Villa into seventh place and Alonso was honest about his side’s efforts during a disappointing first half. Chelsea, who are 10th, have conceded 29 goals in 16 games and were punished after errors from Josh Acheampong and Estêvão Willian. Estêvão was at fault for Villa’s second and Alonso focused on Acheampong losing the ball to Nicolas Jackson before Alysson, who has scored eight league goals already this season, made it 1-0.…",
    "traduzido": true
   },
   {
@@ -4992,23 +5128,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "A audiência de recurso do Manchester City \"terminou\", com o veredicto esperado para janeiro",
-   "link": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/8a0e3a338c8614db0d5b4fa65ef70e8e18af7912/665_119_4226_3380/master/4226.jpg?width=140&quality=85&auto=format&fit=max&s=9b03536c0687b58acc42e20d95d13a8f",
-   "data": 1797892858,
-   "autor": "Press Association",
-   "categoria": "Manchester City",
-   "id": "d074dbd280fad9888cd82175f77fc98f",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-   "resumo_original": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick told the newspaper that the hearing was “all finished” as he left the International Dispute Resolution Centre in London on Monday evening. Manchester City have been contacted for comment. Continue reading...",
-   "traduzido": true
-  },
-  {
    "titulo": "Aston Villa bate Chelsea em superioridade numérica com `bis` de Alysson",
    "link": "https://www.rtp.pt/noticias/futebol-internacional/aston-villa-bate-chelsea-em-superioridade-numerica-com-bis-de-alysson_d1787186",
    "resumo": "Um ‘bis’ do brasileiro Alysson garantiu hoje a vitória do Aston Villa na visita ao Chelsea, que jogou em superioridade numérica desde os 55 minutos da partida da 16.ª jornada da Liga inglesa de futebol.",
@@ -5057,23 +5176,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
    "resumo_original": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-   "traduzido": true
-  },
-  {
-   "titulo": "O gol de Alysson pune o Chelsea antes que o caos dos cartões vermelhos envolva o Aston Villa",
-   "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/686fe6bf51ab2a80416ca11faea6ce2a8722a5b8/629_161_3465_2773/master/3465.jpg?width=140&quality=85&auto=format&fit=max&s=fbe9af5da99fc3ae0afee53c16f41456",
-   "data": 1797890456,
-   "autor": "Jacob Steinberg at Stamford Bridge",
-   "categoria": "Premier League",
-   "id": "2d5e5bb8f4cf3f324434b5b114d9852e",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-   "resumo_original": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red card early in the second half. It was hard to argue with them claiming a fourth win from their last five league visits to Stamford Bridge after Chelsea dug their own grave with more shoddy defending. Josh Acheampong and Estêvão Willian were the callow duo at fault for both goals, although it is worth spending more time on the verve of Villa’s youthful attack. Johan Manzambi…",
    "traduzido": true
   },
   {
@@ -5330,40 +5432,6 @@ window.FOOTGW = {
    "titulo_original": "Dúvidas desfeitas. Já há onzes para o Famalicão-FC Porto",
    "resumo_original": "Famalicão e FC Porto têm encontro marcado para as 20h45 (hora de Portugal Continental) desta segunda-feira, no Estádio Municipal de Famalicão, onde o objetivo de ambos passa por partir para o Natal da melhor maneira possível.",
    "traduzido": false
-  },
-  {
-   "titulo": "Manchester United, não perca a esperança: os times na parte inferior da tabela no dia de Natal que escaparam do rebaixamento",
-   "link": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/55ef698d944826b36ec03e8f4c650d837730b5dc/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6c31a54acbf0a6d58f752066ced3b872",
-   "data": 1797880527,
-   "autor": "Michael Butler",
-   "categoria": "Premier League",
-   "id": "823946cbfb62324b79e70e529d9eab43",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
-   "resumo_original": "Only four clubs in United’s dire position have escaped relegation – and this is how they did it Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering at the bottom of the Premier League table at Christmas have avoided relegation. The good news is that all four of those plucky teams had 10 points on Christmas Day – and you have 11. So there’s hope! Here is a recap of those four survival stories, which Mauricio Pochettino could perhaps pin to the dressing‑room wall for United’s clash against Nottingham Forest on Sunday. Continue reading...",
-   "traduzido": true
-  },
-  {
-   "titulo": "Ollie Watkins dá um novo golpe no Manchester United ao descartar o retorno à Premier League",
-   "link": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-   "resumo": "",
-   "imagem": "https://i.guim.co.uk/img/media/5e7682ee7188e5f9afdd375cf712fcb7c3f674e6/0_146_2475_1980/master/2475.jpg?width=140&quality=85&auto=format&fit=max&s=c70f3f49702e5b00edcadcde675a8cb8",
-   "data": 1797880244,
-   "autor": "Jamie Jackson",
-   "categoria": "Transfer window",
-   "id": "e965f5b1e7c1e01fa02fff5a8d0423af",
-   "fonte_id": "guardian",
-   "fonte_nome": "The Guardian",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-   "resumo_original": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro League side Al-Hilal, in a blow to ­Mauricio Pochettino as the head coach looks to strengthen his side and get the club out of trouble at the bottom of the Premier League. United had targeted Watkins as a potential winter window signing, while recognising that completing a deal for the 30‑year‑old striker may prove difficult. Continue reading...",
-   "traduzido": true
   },
   {
    "titulo": "Burnley sob embargo de transferências por atraso nas contas",
@@ -7593,23 +7661,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Autogolo mais ridículo do ano? O erro garrafal do guarda-redes do Málaga",
-   "link": "https://www.noticiasaominuto.com/desporto/3102738/autogolo-mais-ridiculo-do-ano-o-erro-garrafal-do-guarda-redes-do-malaga#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A mais recente jornada da La Liga trouxe-nos, este domingo, aquele que será, porventura, o autogolo mais ridículo do ano em Espanha.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b28067b1aae5.webp",
-   "data": 1797785258,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "f061b932ba3e8d41ab03d2b57da7c06a",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Autogolo mais ridículo do ano? O erro garrafal do guarda-redes do Málaga",
-   "resumo_original": "A mais recente jornada da La Liga trouxe-nos, este domingo, aquele que será, porventura, o autogolo mais ridículo do ano em Espanha.",
-   "traduzido": false
-  },
-  {
    "titulo": "Brighton regressa ao terceiro lugar na Liga inglesa e United cai para último",
    "link": "https://www.rtp.pt/noticias/futebol-internacional/brighton-regressa-ao-terceiro-lugar-na-liga-inglesa-e-united-cai-para-ultimo_d1786939",
    "resumo": "O Brighton regressou hoje ao terceiro lugar da Liga inglesa de futebol, ao golear por 4-0 na receção ao Ipswich, em jogo da 16.ª jornada, que pode terminar com o histórico Manchester United mergulhado no último lugar.",
@@ -7624,40 +7675,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Brighton regressa ao terceiro lugar na Liga inglesa e United cai para último",
    "resumo_original": "O Brighton regressou hoje ao terceiro lugar da Liga inglesa de futebol, ao golear por 4-0 na receção ao Ipswich, em jogo da 16.ª jornada, que pode terminar com o histórico Manchester United mergulhado no último lugar.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Más notícias para Amorim. Pilar da defesa só volta na próxima época",
-   "link": "https://www.noticiasaominuto.com/desporto/3102734/ac-milan-informa-que-mario-gila-so-volta-aos-relvados-na-proxima-epoca#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O futebolista espanhol Mario Gila apenas irá regressar à competição na próxima temporada, depois de no sábado ter feito uma rotura total do tendão rotuliano do joelho esquerdo na partida com o Como, informou hoje o AC Milan.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b26c39bcb378.webp",
-   "data": 1797784483,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "4f345f1d62128f7a5bd2f96b576eac9f",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Más notícias para Amorim. Pilar da defesa só volta na próxima época",
-   "resumo_original": "O futebolista espanhol Mario Gila apenas irá regressar à competição na próxima temporada, depois de no sábado ter feito uma rotura total do tendão rotuliano do joelho esquerdo na partida com o Como, informou hoje o AC Milan.",
-   "traduzido": false
-  },
-  {
-   "titulo": "É mesmo futebol amador? Bordeaux quebra recorde de assistência em França",
-   "link": "https://www.noticiasaominuto.com/desporto/3102722/e-mesmo-futebol-amador-bordeaux-quebra-recorde-de-assistencia-em-franca#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Bordeaux, histórico clube do futebol francês, está afundado na 6.ª divisão gaulesa, mas nem por isso se pode queixar de falta de apoio. O jogo da tarde de sábado prova isso.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b28029ecd3c3.webp",
-   "data": 1797784255,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "8d6971badfbd9278854afa33886fd9e4",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "É mesmo futebol amador? Bordeaux quebra recorde de assistência em França",
-   "resumo_original": "O Bordeaux, histórico clube do futebol francês, está afundado na 6.ª divisão gaulesa, mas nem por isso se pode queixar de falta de apoio. O jogo da tarde de sábado prova isso.",
    "traduzido": false
   },
   {
@@ -8375,23 +8392,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "A porta está \"ainda mais fechada\" para a saída de Endrick – Mourinho",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
-   "data": 1797680560,
-   "autor": "",
-   "categoria": "",
-   "id": "b64054acd497926236145dee2a72e1bb",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Door 'even more closed' on Endrick exit - Mourinho",
-   "resumo_original": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-   "traduzido": true
-  },
-  {
    "titulo": "Para Vancouver, está em jogo mais do que apenas a MLS Cup — o futuro do Whitecaps também está em jogo.",
    "link": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps",
    "resumo": "",
@@ -8784,13 +8784,13 @@ window.FOOTGW = {
   },
   {
    "titulo": "Sporting Braga garante play-off da Liga Conferência",
-   "link": "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-braga-garante-play-off-da-liga-conferencia_d1786236",
+   "link": "https://www.rtp.pt/noticias/futebol-internacional/sporting-braga-garante-play-off-da-liga-conferencia_d1786236",
    "resumo": "O Sporting de Braga qualificou-se para o play-off de acesso aos oitavos de final da Liga Conferência de futebol, ao vencer por 4-2 na receção ao Egnatia, na sexta e última jornada da fase de liga.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/7d/7d4e3193a33d5742753a5ba6428a151f.jpg?w=350&q=50&auto=format",
    "data": 1797533602,
    "autor": "",
-   "categoria": "Liga Europa Conferência",
-   "id": "c6040d9502b8fa9f98797a924b4fc19f",
+   "categoria": "Futebol Internacional",
+   "id": "2917df53558674b904fd81e68e610f4e",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
@@ -9107,13 +9107,13 @@ window.FOOTGW = {
   },
   {
    "titulo": "Benfica empata em Koge e está no play-off da Champions feminina",
-   "link": "https://www.rtp.pt/noticias/futebol-internacional/benfica-empata-em-koge-e-esta-no-play-off-da-champions-feminina_d1785961",
+   "link": "https://www.rtp.pt/noticias/benfica/benfica-empata-em-koge-e-esta-no-play-off-da-champions-feminina_d1785961",
    "resumo": "O Benfica qualificou-se para o play-off de acesso aos quartos de final da Liga dos Campeões feminina de futebol, ao empatar 3-3 no reduto das dinamarquesas do Koge, na sexta jornada da fase de liga.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fd1585d1f0e16c90249a4acd38bb3a9c.JPG?w=350&q=50&auto=format",
    "data": 1797446809,
    "autor": "",
-   "categoria": "Futebol Internacional",
-   "id": "fb8f44bb450d61828202b912242e4544",
+   "categoria": "Benfica",
+   "id": "2d6b1fb4fe7c7397a770afff53ddf98b",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
@@ -9515,13 +9515,13 @@ window.FOOTGW = {
   },
   {
    "titulo": "Tottenham com olho em Portugal. Samu e Pavlidis na mira para janeiro",
-   "link": "https://www.rtp.pt/noticias/fc-porto/tottenham-com-olho-em-portugal-samu-e-pavlidis-na-mira-para-janeiro_d1785671",
+   "link": "https://www.rtp.pt/noticias/benfica/tottenham-com-olho-em-portugal-samu-e-pavlidis-na-mira-para-janeiro_d1785671",
    "resumo": "O Tottenham, emblema londrino, procura soluções urgentes para a falta de golos na Premier League e identifica os avançados de FC Porto e Benfica, Samu Aghehowa e Vangelis Pavlidis, como alvos prioritários.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/b1/b14b7d3426186439f940624e8d36a6ad.JPG?w=350&q=50&auto=format",
    "data": 1797353555,
    "autor": "",
-   "categoria": "FC Porto",
-   "id": "1dcb24e7a0e20688294abffc1b7213fd",
+   "categoria": "Benfica",
+   "id": "a97e62dfd35e18a7fa2329441fcdc134",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
