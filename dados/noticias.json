@@ -1,5 +1,5 @@
 {
- "atualizado_em": 1798147961,
+ "atualizado_em": 1798162984,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@
    "ok": true,
    "erro": null,
    "total": 1,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 69,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "total": 68,
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -53,8 +53,8 @@
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,7 +64,7 @@
    "ok": false,
    "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 83,
-   "ultima_tentativa": 1798147961,
+   "ultima_tentativa": 1798162984,
    "ultimo_sucesso": 1797817056
   },
   "record": {
@@ -75,8 +75,8 @@
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,8 +130,8 @@
    "ok": true,
    "erro": null,
    "total": 9,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1798147961,
-   "ultimo_sucesso": 1798147961
+   "ultima_tentativa": 1798162984,
+   "ultimo_sucesso": 1798162984
   }
  },
  "itens": [
@@ -178,6 +178,23 @@
    "gb": false,
    "titulo_original": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "resumo_original": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
+   "traduzido": true
+  },
+  {
+   "titulo": "Quem serão os vencedores e os perdedores do futebol em 2027? Previsões da BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+   "resumo": "",
+   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
+   "data": 1798153365,
+   "autor": "",
+   "categoria": "",
+   "id": "7688b0bc5f58cef7ded9a5cd7af3307e",
+   "fonte_id": "bbc",
+   "fonte_nome": "BBC Sport",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "resumo_original": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
    "traduzido": true
   },
   {
@@ -249,7 +266,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "titulo": "Arsenal volta a se interessar por Vinícius Jr. – Os rumores desta sexta-feira",
    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
@@ -263,10 +280,10 @@
    "gb": false,
    "titulo_original": "Arsenal back in for Vinicius Jr - Friday's gossip",
    "resumo_original": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "El Sevilla es el equipo con más anotadores de Europa",
+   "titulo": "O Sevilla é o time com mais artilheiros da Europa",
    "link": "https://www.marca.com/futbol/sevilla/2026/12/24/sevilla-equipo-anotadores-europa.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/19/6b26c13f89ba1.jpeg",
@@ -280,10 +297,10 @@
    "gb": false,
    "titulo_original": "El Sevilla es el equipo con más anotadores de Europa",
    "resumo_original": "Un total de 18 jugadores han visto portería en todas las competiciones hasta la fecha",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Los guardaespaldas de Mourinho",
+   "titulo": "Os guarda-costas de Mourinho",
    "link": "https://www.marca.com/futbol/real-madrid/2026/12/24/guardaespaldas-mourinho.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/6b29541402fb3.jpeg",
@@ -297,10 +314,10 @@
    "gb": false,
    "titulo_original": "Los guardaespaldas de Mourinho",
    "resumo_original": "El técnico se blindó con 10 defensas en plantilla y ha exprimido al máximo los recursos: 14 zagas distintas en 25 partidos",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Draper to skip Australian Open as comeback delayed",
+   "titulo": "Draper vai perder o Australian Open devido ao adiamento de seu retorno",
    "link": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-jack-draper-2026_7439782.jpg?20261222094339",
@@ -314,10 +331,10 @@
    "gb": false,
    "titulo_original": "Draper to skip Australian Open as comeback delayed",
    "resumo_original": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Bélgica felicita la Navidad con una pulla a Estados Unidos por el Mundial",
+   "titulo": "A Bélgica deseja um Feliz Natal com uma provocação aos Estados Unidos por causa da Copa do Mundo",
    "link": "https://www.marca.com/futbol/2026/12/24/belgica-felicita-navidad-pulla-estados-unidos-mundial.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d6327ceb04.jpeg",
@@ -331,10 +348,10 @@
    "gb": false,
    "titulo_original": "Bélgica felicita la Navidad con una pulla a Estados Unidos por el Mundial",
    "resumo_original": "Tras la polémica intervención de Trump para que la FIFA revisara la expulsión de Balogun",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+   "titulo": "O Manchester United pode olhar para o rival Forest em busca de uma estratégia de contratações sensata",
    "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/49e43348c23180683e47ac000b0324aac0bd5454/137_0_3091_2473/master/3091.jpg?width=140&quality=85&auto=format&fit=max&s=2c67fb2246951f6261c2850d41301b9d",
@@ -348,7 +365,7 @@
    "gb": false,
    "titulo_original": "Manchester United can look to rivals Forest for a sane recruitment strategy",
    "resumo_original": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi-final before being sold to Manchester City for a £100m profit . Learning from past mistakes, Forest understood that a defined strategy was important when it came to building a team, a transformation their opponents on Sunday, Manchester United, are yet to go through. They also know that searching…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "José Chieira: «O que eu quero saber não é o xG, é como chegamos lá»",
@@ -368,7 +385,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Disciplined England target statement series win to end year of chaos",
+   "titulo": "A Inglaterra, com disciplina, tem como objetivo vencer a série para encerrar um ano caótico",
    "link": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-ollie-robinson-harry-brook_7440972.jpg?20261224115358",
@@ -382,7 +399,7 @@
    "gb": false,
    "titulo_original": "Disciplined England target statement series win to end year of chaos",
    "resumo_original": "What a difference a year makes, eh?",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
@@ -402,7 +419,7 @@
    "traduzido": false
   },
   {
-   "titulo": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+   "titulo": "\"É tudo emoção\" – Hampden fica chateado com as decisões do clássico de Edimburgo",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ec37/live/29782f90-ff8d-11f1-9dfe-497ae87e6995.jpg",
@@ -416,7 +433,7 @@
    "gb": false,
    "titulo_original": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
    "resumo_original": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "«Que seja mais um ano verde e branco»: a mensagem de boas festas dos jogadores do Sporting",
@@ -436,7 +453,7 @@
    "traduzido": false
   },
   {
-   "titulo": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "titulo": "\"Quatro anos de altos e baixos\" – Richarlison deixa o Tottenham em uma negociação de £ 10 milhões",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
@@ -450,7 +467,7 @@
    "gb": false,
    "titulo_original": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
    "resumo_original": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "FC Porto faz treino diferente na véspera de Natal e até houve um troféu",
@@ -470,7 +487,7 @@
    "traduzido": false
   },
   {
-   "titulo": "El Premio José Luis Fernández en el deporte femenino ya es una realidad",
+   "titulo": "O Prêmio José Luis Fernández no esporte feminino já é uma realidade",
    "link": "https://www.marca.com/futbol/mas-futbol/2026/12/24/premio-jose-luis-fernandez-deporte-femenino-realidad.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d45e5ed8a5.jpeg",
@@ -484,10 +501,10 @@
    "gb": false,
    "titulo_original": "El Premio José Luis Fernández en el deporte femenino ya es una realidad",
    "resumo_original": "Trofeo a la ética, gobernanza y gestión financiera",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Raphinha, ante un regreso histórico con el Barça",
+   "titulo": "Raphinha, diante de uma virada histórica com o Barça",
    "link": "https://www.marca.com/futbol/barcelona/2026/12/24/raphinha-regreso-historico-barca.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2bd419879a2.jpeg",
@@ -501,10 +518,10 @@
    "gb": false,
    "titulo_original": "Raphinha, ante un regreso histórico con el Barça",
    "resumo_original": "Jugará su partido 200 en el derbi y en su mejor momento: lleva 29 goles, 24 en LaLiga",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+   "titulo": "David Moyes enfrenta um clube disfuncional enquanto nuvens negras se acumulam sobre o Everton",
    "link": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/6df6615176ac73e9530a06a8a0b99463631accfd/224_0_2237_1789/master/2237.jpg?width=140&quality=85&auto=format&fit=max&s=3ad222b7dc35c2a5e122b4bfc873a66d",
@@ -518,7 +535,7 @@
    "gb": false,
    "titulo_original": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
    "resumo_original": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in September have gathered. Everton may have reached a cup semi-final for the first time in 11 seasons since their last home game but, in what Moyes describes as the “bread and butter” of the Premier League…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
@@ -572,7 +589,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+   "titulo": "Boro, Moylan e Morrison em grande forma – Relatório de meio de temporada do Campeonato de Parkin",
    "link": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
@@ -586,10 +603,10 @@
    "gb": false,
    "titulo_original": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
    "resumo_original": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "El Málaga pone a Haitam en el mercado",
+   "titulo": "O Málaga coloca Haitam no mercado",
    "link": "https://www.marca.com/futbol/malaga/2026/12/24/malaga-pone-haitam-mercado.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d3c0243c1c.jpeg",
@@ -603,10 +620,10 @@
    "gb": false,
    "titulo_original": "El Málaga pone a Haitam en el mercado",
    "resumo_original": "El técnico del Girona analizó la derrota de su equipo contra el Alavés en Montilivi",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Así ve 2027 el superordenador: un histórico rozando el descenso y... ¿un Clásico en la final de la Champions?",
+   "titulo": "É assim que o supercomputador vê 2027: um histórico à beira do rebaixamento e... um Clássico na final da Champions?",
    "link": "https://www.marca.com/futbol/2026/12/24/asi-ve-2027-superordenador-historico-rozando-descenso-clasico-final-champions.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d3b2edda99.jpeg",
@@ -620,10 +637,10 @@
    "gb": false,
    "titulo_original": "Así ve 2027 el superordenador: un histórico rozando el descenso y... ¿un Clásico en la final de la Champions?",
    "resumo_original": "Pronostica el final de las cinco grandes ligas del continente y de la Copa de Europa",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "The big Boxing Day Scottish Premiership questions",
+   "titulo": "As grandes questões do Boxing Day da Scottish Premiership",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d24/live/2abde510-ff84-11f1-b462-6bbda1ac84cb.png",
@@ -637,10 +654,10 @@
    "gb": false,
    "titulo_original": "The big Boxing Day Scottish Premiership questions",
    "resumo_original": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Así fue el campeonato de España de freestyle que coronó a Diego Piquera, 'Pulga' como el mejor del país",
+   "titulo": "Assim foi o Campeonato Espanhol de Freestyle que coroou Diego Piquera, \"Pulga\", como o melhor do país",
    "link": "https://www.marca.com/futbol/2026/12/24/asi-campeonato-espana-freestyle-corono-diego-piquera-pulga-mejor-pais-video.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/i3Dsk1hBJhTHyN7jf.jpeg",
@@ -654,7 +671,7 @@
    "gb": false,
    "titulo_original": "Así fue el campeonato de España de freestyle que coronó a Diego Piquera, 'Pulga' como el mejor del país",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Oficial: Tottenham anuncia saída de Richarlison para o Trabzonspor",
@@ -708,7 +725,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Epic walk-ons, huge shocks and history making! - Memorable moments from Worlds so far",
+   "titulo": "Entradas épicas, grandes surpresas e momentos históricos! - Momentos memoráveis do Mundial até agora",
    "link": "https://www.skysports.com/watch/video/13626521/world-darts-championship-memorable-moments-so-far-from-2027-tournament",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-darts-worlds_7439364.jpg?20261221150254",
@@ -722,10 +739,10 @@
    "gb": false,
    "titulo_original": "Epic walk-ons, huge shocks and history making! - Memorable moments from Worlds so far",
    "resumo_original": "Take a look at some of the most memorable moments so far from the 2027 World Darts Championship.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "WATCH: 25 moments from 2026 you need to see again",
+   "titulo": "ASSISTA: 25 momentos de 2026 que você precisa rever",
    "link": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-video-joshua_7440705.jpg?20261223190953",
@@ -739,10 +756,10 @@
    "gb": false,
    "titulo_original": "WATCH: 25 moments from 2026 you need to see again",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "El Trabzonspor ficha a Richarlison",
+   "titulo": "O Trabzonspor contrata Richarlison",
    "link": "https://www.marca.com/futbol/premier-league/2026/12/24/trabzonspor-ficha-richarlison.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d32ab7639e.jpeg",
@@ -756,7 +773,7 @@
    "gb": false,
    "titulo_original": "El Trabzonspor ficha a Richarlison",
    "resumo_original": "Apenas jugaba en el Tottenham",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "«Está consciente e com o quadro clínico estável»: FC da Foz assinala \"evolução positiva\" de Afonso Figueiredo",
@@ -776,7 +793,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Laporte, en alerta por su rodilla",
+   "titulo": "Laporte, em alerta por causa do joelho",
    "link": "https://www.marca.com/futbol/athletic/2026/12/24/laporte-alerta-rodilla.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/06/6b159ec1307bc.jpeg",
@@ -790,7 +807,7 @@
    "gb": false,
    "titulo_original": "Laporte, en alerta por su rodilla",
    "resumo_original": "Aprovecha el parón navideño para seguir un tratamiento con plasma rico en plaquetas",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "José Chieira: «O algoritmo foi construído pelo Ruben Amorim sem ele saber»",
@@ -810,7 +827,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "titulo": "Previsões de Sutton x Michael Spearman, baterista do Everything Everything",
    "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
@@ -824,10 +841,10 @@
    "gb": false,
    "titulo_original": "Sutton's predictions v Everything Everything drummer Michael Spearman",
    "resumo_original": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Marruecos hace oficial la salida de Jorge Vilda",
+   "titulo": "Marrocos oficializa a saída de Jorge Vilda",
    "link": "https://www.marca.com/futbol/futbol-femenino/2026/12/24/marruecos-oficial-salida-jorge-vilda.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d227dc8450.jpeg",
@@ -841,10 +858,10 @@
    "gb": false,
    "titulo_original": "Marruecos hace oficial la salida de Jorge Vilda",
    "resumo_original": "Fue sustituido por el francés Eric Blahic",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Southampton have done enough talking - Scienza",
+   "titulo": "O Southampton já falou o suficiente – Scienza",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg",
@@ -858,7 +875,7 @@
    "gb": false,
    "titulo_original": "Southampton have done enough talking - Scienza",
    "resumo_original": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "FC Foz atualiza estado de saúde de ex-Sporting que se encontra internado",
@@ -895,7 +912,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Laporte recibe un tratamiento de plasma para tratar su rodilla derecha",
+   "titulo": "Laporte recebe tratamento com plasma para tratar o joelho direito",
    "link": "https://www.marca.com/futbol/athletic/2026/12/24/laporte-recibe-tratamiento-plasma-tratar-rodilla-derecha.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/09/6b19d2a420f2d.jpeg",
@@ -909,10 +926,10 @@
    "gb": false,
    "titulo_original": "Laporte recibe un tratamiento de plasma para tratar su rodilla derecha",
    "resumo_original": "El central queda \"pendiente de evolución\", a la espera de comprobar si puede reincorporarse al trabajo con sus compañeros a comienzos de la próxima semana",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+   "titulo": "Na lanterna no Natal: como o Manchester United está conseguindo reverter a situação do Leicester",
    "link": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327",
@@ -926,10 +943,10 @@
    "gb": false,
    "titulo_original": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
    "resumo_original": "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Cómo mataron a Maradona",
+   "titulo": "Como mataram Maradona",
    "link": "https://www.marca.com/futbol/2026/12/24/mataron-maradona.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d1a2f417a6.jpeg",
@@ -943,7 +960,7 @@
    "gb": false,
    "titulo_original": "Cómo mataron a Maradona",
    "resumo_original": "Los jueces culparon a seis profesionales de homicidio del astro argentino",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Fernando Roig brinda por un 2027 de éxitos: \"Que sea igual o mejor\"",
@@ -963,7 +980,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Tribe a doubt for England's Boxing Day Test against South Africa",
+   "titulo": "Tribe é dúvida para o Test Match do Boxing Day da Inglaterra contra a África do Sul",
    "link": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-asa-tribe-england-lions-cricket_7417863.jpg?20261127140118",
@@ -977,7 +994,7 @@
    "gb": false,
    "titulo_original": "Tribe a doubt for England's Boxing Day Test against South Africa",
    "resumo_original": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Dérbi à vista sem dores de cabeça: Sporting na máxima força continua preparação para o jogo com o Benfica",
@@ -997,7 +1014,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
+   "titulo": "Price, Clayton, Aspinall... por que o êxodo de nomes consagrados no Mundial?",
    "link": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-gerwyn-price-darts_7440981.jpg?20261224122634",
@@ -1011,7 +1028,7 @@
    "gb": false,
    "titulo_original": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
    "resumo_original": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why there have been so many upsets at this year's World Darts Championship.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
@@ -1031,7 +1048,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Barry to remain with England as Ipswich move off",
+   "titulo": "Barry permanece na Inglaterra enquanto o Ipswich sai",
    "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg",
@@ -1045,7 +1062,7 @@
    "gb": false,
    "titulo_original": "Barry to remain with England as Ipswich move off",
    "resumo_original": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El Betis aplaza a febrero la posible marcha de Manu Fajardo al Liverpool",
@@ -1065,7 +1082,7 @@
    "traduzido": false
   },
   {
-   "titulo": "EFL latest: Tomasson appointed Norwich City boss until end of season",
+   "titulo": "Últimas notícias da EFL: Tomasson nomeado técnico do Norwich City até o final da temporada",
    "link": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
    "resumo": "",
    "imagem": "https://e1.365dm.com/22/12/1920x1080/skysports-jon-dahl-tomasson_5988540.jpg?20221206170249",
@@ -1079,10 +1096,10 @@
    "gb": false,
    "titulo_original": "EFL latest: Tomasson appointed Norwich City boss until end of season",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+   "titulo": "Mudando as regras do jogo | O Brighton planeja um estádio feminino de referência com a esperança de que \"outros sigam o exemplo\"",
    "link": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/b472e0a9dcfdeca96c1257d5569466af850f8a8a/2025_907_3270_2616/master/3270.jpg?width=140&quality=85&auto=format&fit=max&s=e8c440f3353873d305de0b12c3f69e8e",
@@ -1096,7 +1113,7 @@
    "gb": false,
    "titulo_original": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
    "resumo_original": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two years sharing Gillingham’s Priestfield Stadium in Kent and way too long at the ramshackle Withdean Stadium back in Brighton. The years between their Goldstone exit and first game at the Amex featured…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Lewandowski, ¿la solución del Manchester United?",
@@ -1116,7 +1133,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Quiz: Can you guess our EFL festive footballers XI?",
+   "titulo": "Quiz: Você consegue adivinhar o nosso time titular de jogadores festivos da EFL?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
@@ -1130,10 +1147,10 @@
    "gb": false,
    "titulo_original": "Quiz: Can you guess our EFL festive footballers XI?",
    "resumo_original": "Can you guess our EFL Festive Footballer XI?",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+   "titulo": "O Norwich nomeia Tomasson até o final da temporada após o diagnóstico de câncer de Clement",
    "link": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=140&quality=85&auto=format&fit=max&s=d1d990541e811cadea23f0def36c4062",
@@ -1147,10 +1164,10 @@
    "gb": false,
    "titulo_original": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
    "resumo_original": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson told the club’s website in advance of the Boxing Day game at West Ham: “Before anything else, I want to send my very best wishes to Philippe and his family. His health is what matters most, and we are…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Liverpool favour Fajardo as new technical director",
+   "titulo": "O Liverpool prefere Fajardo como novo diretor técnico",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
@@ -1164,10 +1181,10 @@
    "gb": false,
    "titulo_original": "Liverpool favour Fajardo as new technical director",
    "resumo_original": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Norwich appoint Tomasson head coach in Clement's absence",
+   "titulo": "O Norwich nomeia Tomasson como técnico principal na ausência de Clement",
    "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
@@ -1181,10 +1198,10 @@
    "gb": false,
    "titulo_original": "Norwich appoint Tomasson head coach in Clement's absence",
    "resumo_original": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Brazil dream turns to nightmare for crisis-hit Indian football",
+   "titulo": "O sonho brasileiro se transforma em pesadelo para o futebol indiano afetado pela crise",
    "link": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=140&quality=85&auto=format&fit=max&s=b6a52c398ef874af379b2e15c63d2b23",
@@ -1198,7 +1215,7 @@
    "gb": false,
    "titulo_original": "Brazil dream turns to nightmare for crisis-hit Indian football",
    "resumo_original": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those headlines are still going strong as 2027 approaches. The game ended in a 4-0 defeat for India, a scoreline that was acceptable even if what has happened since seems less so. The All India Football…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "José Chieira: «No FC Porto contratávamos um jogador em 2 minutos. Posso contar como foi com o Alex Telles…»",
@@ -1218,7 +1235,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Who was 2026's biggest sporting superstar?",
+   "titulo": "Quem foi a maior estrela do esporte de 2026?",
    "link": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723",
@@ -1232,10 +1249,10 @@
    "gb": false,
    "titulo_original": "Who was 2026's biggest sporting superstar?",
    "resumo_original": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
+   "titulo": "Central de Transferências AO VIVO! Richarlison deixa o Tottenham para se juntar ao Trabzonspor",
    "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906",
@@ -1249,7 +1266,7 @@
    "gb": false,
    "titulo_original": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El Atlético brinda por la Navidad y desea un feliz 2027 a la familia rojiblanca",
@@ -1286,7 +1303,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Ipswich fail to reach agreement with England's Barry as new head coach",
+   "titulo": "O Ipswich não consegue chegar a um acordo com Barry, da Inglaterra, para ser o novo técnico principal",
    "link": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216",
@@ -1300,10 +1317,10 @@
    "gb": false,
    "titulo_original": "Ipswich fail to reach agreement with England's Barry as new head coach",
    "resumo_original": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+   "titulo": "O Ipswich cancela a contratação de Anthony Barry e retoma a busca por um novo técnico",
    "link": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/68d949f1414ee31d6d08350481dfc4b0ebb80629/253_79_2949_2360/master/2949.jpg?width=140&quality=85&auto=format&fit=max&s=184698d67621d4886716eed38b3b1d26",
@@ -1317,10 +1334,10 @@
    "gb": false,
    "titulo_original": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
    "resumo_original": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton . However the club have decided to pursue other options after becoming uncertain that Barry wanted to move to Portman Road. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Chelsea latest: Penders signs contract extension",
+   "titulo": "Últimas notícias do Chelsea: Penders assina extensão de contrato",
    "link": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
@@ -1334,7 +1351,7 @@
    "gb": false,
    "titulo_original": "Chelsea latest: Penders signs contract extension",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Vinícius Júnior oferece chuteiras aos jogadores da equipa B do Alverca",
@@ -1456,7 +1473,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Premier League stars name their team-mates 'firsts'!",
+   "titulo": "Estrelas da Premier League nomeiam seus colegas de equipe como \"os primeiros\"!",
    "link": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-firsts_7440965.jpg?20261224113118",
@@ -1470,10 +1487,10 @@
    "gb": false,
    "titulo_original": "Premier League stars name their team-mates 'firsts'!",
    "resumo_original": "Who is first on their phone after a game? Who is first to complain about the weather? Who would be first to argue with a ref? Premier League stars name their team-mates 'firsts'!",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+   "titulo": "Assuntos para conversar no Boxing Day: Gakpo é fundamental para o Liverpool, será este o momento de Solanke?",
    "link": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529",
@@ -1487,7 +1504,7 @@
    "gb": false,
    "titulo_original": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "\"Às vezes sinto um bocadinho a falta da exigência que havia no Benfica\"",
@@ -1524,7 +1541,7 @@
    "traduzido": false
   },
   {
-   "titulo": "'Right place for me' - winger Gassama extends Rangers stay",
+   "titulo": "\"O lugar certo para mim\" – o ponta Gassama estende sua permanência no Rangers",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
@@ -1538,10 +1555,10 @@
    "gb": false,
    "titulo_original": "'Right place for me' - winger Gassama extends Rangers stay",
    "resumo_original": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+   "titulo": "Chutes errados, mais faltas e super-reservas: os prêmios alternativos da Premier League para 2026",
    "link": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/4e0a28624683ea35ca58c9f7fe2c337746f41f02/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=253d847221ce8179a2040407006ce8fa",
@@ -1555,10 +1572,10 @@
    "gb": false,
    "titulo_original": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
    "resumo_original": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive. Here’s a look at five for the Premier League in 2026. Continue reading...",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+   "titulo": "O Arsenal tem decepcionado? Três grandes perguntas para os líderes da Premier League",
    "link": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/b66e2dd2242fa409a62dc20182415caf66f851c9/0_0_4171_3336/master/4171.jpg?width=140&quality=85&auto=format&fit=max&s=5a285369d0abe9da0ace2b7a68314e88",
@@ -1572,10 +1589,10 @@
    "gb": false,
    "titulo_original": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
    "resumo_original": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive title. So why does it all feel so underwhelming? Now that the Pep Guardiola and Jürgen Klopp eras in the Premier League are over, Arteta is English soccer’s most formidable managerial force. His Arsenal team are setting the standard and it’s difficult to imagine any other league rival getting close to…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "How will promotion race unfold over Christmas? - Championship Catch-up",
+   "titulo": "Como será a disputa pela promoção durante o Natal? – Recuperação no campeonato",
    "link": "https://www.skysports.com/football/news/12040/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7440423.jpg?20261223101116",
@@ -1589,7 +1606,7 @@
    "gb": false,
    "titulo_original": "How will promotion race unfold over Christmas? - Championship Catch-up",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "El Atleti felicita la Navidad con un mensaje claro: \"Para los que creen\"",
@@ -1660,7 +1677,7 @@
    "traduzido": false
   },
   {
-   "titulo": "'Green mamba' - South Africa expect snake of a pitch for second England Test",
+   "titulo": "\"Mamba-verde\" – A África do Sul espera um campo de jogo traiçoeiro para o segundo Teste contra a Inglaterra",
    "link": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-blow",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/10/1920x1080/skysports-south-africa-batsman_7380900.jpg?20261019165424",
@@ -1674,7 +1691,7 @@
    "gb": false,
    "titulo_original": "'Green mamba' - South Africa expect snake of a pitch for second England Test",
    "resumo_original": "South Africa captain Temba Bavuma is braced for another Centurion \"green mamba\" pitch as the world's top-ranked Test side attempt to level the series against England from Boxing Day.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Golos do Rio Ave chegam do banco",
@@ -1864,7 +1881,7 @@
    "traduzido": false
   },
   {
-   "titulo": "The 100 best male footballers 2026: what we learned from the data",
+   "titulo": "Os 100 melhores jogadores de futebol masculino de 2026: o que aprendemos com os dados",
    "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f73242dc5eaee707138004795d4145d3",
@@ -1878,10 +1895,10 @@
    "gb": false,
    "titulo_original": "The 100 best male footballers 2026: what we learned from the data",
    "resumo_original": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City…",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Harry Kane and the gamble that paid off to make him the best in the world",
+   "titulo": "Harry Kane e a aposta que valeu a pena para torná-lo o melhor do mundo",
    "link": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
    "resumo": "",
    "imagem": "https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=140&quality=85&auto=format&fit=max&s=8ac070a292c2e0b74dac07fbecdf2318",
@@ -1895,7 +1912,7 @@
    "gb": false,
    "titulo_original": "Harry Kane and the gamble that paid off to make him the best in the world",
    "resumo_original": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an inevitability since Harry Kane joined Bayern Munich. What is most certainly true, however, is that his move to Bavaria put him squarely on the road from respect to immortality, towards the recognition that he had long deserved. It has been an atypical route to elite-level appreciation. Had England’s summer ended in glory in New Jersey on 19 July rather than a day before in…",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Não foi só Bernardo Silva. Estes craques disseram 'não' ao Barcelona",
@@ -2068,7 +2085,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Wilson clutch again to lead New York to first WTGL title over Motor City",
+   "titulo": "Wilson volta a brilhar e leva Nova York ao primeiro título da WTGL sobre Motor City",
    "link": "https://www.skysports.com/golf/news/12040/13627176/wtgl-yana-wilson-delivers-another-clutch-putt-as-new-york-win-the-inaugural-title-with-victory-over-motor-city",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-danielle-kang-lydia-ko_7440824.jpg?20261224071717",
@@ -2082,7 +2099,7 @@
    "gb": false,
    "titulo_original": "Wilson clutch again to lead New York to first WTGL title over Motor City",
    "resumo_original": "Yana Wilson delivered another clutch putt as New York won the inaugural WTGL title with a 7-3 victory over Motor City on Wednesday night.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Murilo Souza à porta de duas marcas históricas no Gil Vicente",
@@ -2136,7 +2153,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Van Gerwen keeps pushing forward in 'weirdest World Championship ever'",
+   "titulo": "Van Gerwen continua avançando no \"Campeonato Mundial mais estranho de todos os tempos\"",
    "link": "https://www.skysports.com/darts/news/12040/13627122/michael-van-gerwen-impresses-in-weirdest-world-championship-ever-to-continue-title-challenge-at-alexandra-palace",
    "resumo": "",
    "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-van-gerwen-darts_7440795.jpg?20261223235944",
@@ -2150,10 +2167,10 @@
    "gb": false,
    "titulo_original": "Van Gerwen keeps pushing forward in 'weirdest World Championship ever'",
    "resumo_original": "Michael van Gerwen says winning matches is \"the best medicine\" after overcoming an eye issue to reach the third round in what he called the \"weirdest World Championship ever\".",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
+   "titulo": "O grande quiz do ano da Sky Sports: o quanto você consegue se lembrar de 2023?",
    "link": "https://www.skysports.com/football/news/12040/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
    "resumo": "",
    "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-eoy-quiz_7440320.jpg?20261223084351",
@@ -2167,10 +2184,10 @@
    "gb": false,
    "titulo_original": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
    "resumo_original": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports’ big quiz of the year!",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Take the Sky Sports football Christmas quiz!",
+   "titulo": "Participe do quiz de futebol de Natal do Sky Sports!",
    "link": "https://www.skysports.com/football/news/12040/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
    "resumo": "",
    "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419",
@@ -2184,10 +2201,10 @@
    "gb": false,
    "titulo_original": "Take the Sky Sports football Christmas quiz!",
    "resumo_original": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
-   "traduzido": false
+   "traduzido": true
   },
   {
-   "titulo": "Orie was meant to be the next AJ - then he walked away",
+   "titulo": "Orie deveria ser o próximo AJ – mas depois ele se afastou",
    "link": "https://www.skysports.com/boxing/news/12040/13627112/delicious-orie-was-meant-to-be-the-next-anthony-joshua-then-he-walked-away-it-was-gradual-then-sudden-the-fire-went-out",
    "resumo": "",
    "imagem": "https://e0.365dm.com/24/10/1920x1080/skysports-delicious-orie-olympics_6703078.jpg?20241001164605",
@@ -2201,7 +2218,7 @@
    "gb": false,
    "titulo_original": "Orie was meant to be the next AJ - then he walked away",
    "resumo_original": "Getting punched can make you think. Delicious Orie was training, sparring and being caught. It made him wonder why.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Five things you didn’t know about the Boxing Day 1963 scores",
@@ -2272,7 +2289,7 @@
    "traduzido": true
   },
   {
-   "titulo": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+   "titulo": "Yeboah, Asprilla, Wanchope – quem é o herói cult do seu clube?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
@@ -2286,7 +2303,7 @@
    "gb": false,
    "titulo_original": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
    "resumo_original": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Quickfire Quiz 274: Can you answer 10 questions in 90 seconds?",
@@ -5808,7 +5825,7 @@
    "traduzido": false
   },
   {
-   "titulo": "Famous fans celebrate 50 years of Aardman's animation magic",
+   "titulo": "Fãs famosos celebram 50 anos da magia da animação da Aardman",
    "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
    "resumo": "",
    "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/358a/live/3b36cd00-f9b5-11f1-b462-6bbda1ac84cb.jpg",
@@ -5822,7 +5839,7 @@
    "gb": false,
    "titulo_original": "Famous fans celebrate 50 years of Aardman's animation magic",
    "resumo_original": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Descubra a magia por trás de Wallace e Gromit e do Shaun, o Carneiro",
@@ -8426,23 +8443,6 @@
    "traduzido": false
   },
   {
-   "titulo": "Gakpo, com dois gols, lembra o Liverpool de sua qualidade na hora certa",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-   "resumo": "",
-   "imagem": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
-   "data": 1797717493,
-   "autor": "",
-   "categoria": "",
-   "id": "e27cd8028752630d9259317de162e545",
-   "fonte_id": "bbc",
-   "fonte_nome": "BBC Sport",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-   "resumo_original": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-   "traduzido": true
-  },
-  {
    "titulo": "Liverpool vence Tottenham e entra provisoriamente no pódio da Liga inglesa",
    "link": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-vence-tottenham-e-entra-provisoriamente-no-podio-da-liga-inglesa_d1786795",
    "resumo": "O Liverpool subiu hoje provisoriamente ao terceiro lugar da Liga inglesa de futebol, ao vencer na receção ao Tottenham (2-1), na 16.ª jornada, quebrando uma série de dois jogos sem ganhar na competição.",
@@ -8886,13 +8886,13 @@
   },
   {
    "titulo": "Sporting Braga garante play-off da Liga Conferência",
-   "link": "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-braga-garante-play-off-da-liga-conferencia_d1786236",
+   "link": "https://www.rtp.pt/noticias/futebol-internacional/sporting-braga-garante-play-off-da-liga-conferencia_d1786236",
    "resumo": "O Sporting de Braga qualificou-se para o play-off de acesso aos oitavos de final da Liga Conferência de futebol, ao vencer por 4-2 na receção ao Egnatia, na sexta e última jornada da fase de liga.",
    "imagem": "https://cdn-images.rtp.pt/icm/noticias/images/7d/7d4e3193a33d5742753a5ba6428a151f.jpg?w=350&q=50&auto=format",
    "data": 1797533602,
    "autor": "",
    "categoria": "Futebol Internacional",
-   "id": "c6040d9502b8fa9f98797a924b4fc19f",
+   "id": "2917df53558674b904fd81e68e610f4e",
    "fonte_id": "rtp",
    "fonte_nome": "RTP Notícias",
    "idioma": "pt",
