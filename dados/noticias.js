@@ -1,5 +1,5 @@
 window.FOOTGW = {
- "atualizado_em": 1798162984,
+ "atualizado_em": 1798186116,
  "fontes": {
   "nopintcha": {
    "nome": "Nô Pintcha",
@@ -9,8 +9,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 1,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "rtp": {
    "nome": "RTP Notícias",
@@ -19,9 +19,9 @@ window.FOOTGW = {
    "idioma": "pt",
    "ok": true,
    "erro": null,
-   "total": 68,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "total": 67,
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "minuto": {
    "nome": "Notícias ao Minuto",
@@ -31,8 +31,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "rfi": {
    "nome": "RFI África",
@@ -42,8 +42,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "bbc": {
    "nome": "BBC Sport",
@@ -53,8 +53,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 150,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "espn": {
    "nome": "ESPN Soccer",
@@ -64,7 +64,7 @@ window.FOOTGW = {
    "ok": false,
    "erro": "Formato de feed não reconhecido: no element found: line 1, column 0",
    "total": 83,
-   "ultima_tentativa": 1798162984,
+   "ultima_tentativa": 1798186116,
    "ultimo_sucesso": 1797817056
   },
   "record": {
@@ -75,8 +75,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 40,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "guardian": {
    "nome": "The Guardian",
@@ -86,8 +86,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "skysports": {
    "nome": "Sky Sports",
@@ -97,8 +97,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 30,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "bbc-africa": {
    "nome": "BBC Sport África",
@@ -108,8 +108,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 3,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "marca": {
    "nome": "Marca",
@@ -119,8 +119,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 25,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "africanews": {
    "nome": "Africanews",
@@ -130,8 +130,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 9,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   },
   "fourfourtwo": {
    "nome": "FourFourTwo",
@@ -141,8 +141,8 @@ window.FOOTGW = {
    "ok": true,
    "erro": null,
    "total": 20,
-   "ultima_tentativa": 1798162984,
-   "ultimo_sucesso": 1798162984
+   "ultima_tentativa": 1798186116,
+   "ultimo_sucesso": 1798186116
   }
  },
  "itens": [
@@ -179,6 +179,193 @@ window.FOOTGW = {
    "titulo_original": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "resumo_original": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "traduzido": true
+  },
+  {
+   "titulo": "Natal estragado? Fantasma do passado volta a atormentar Sporting",
+   "link": "https://www.noticiasaominuto.com/desporto/3096508/natal-estragado-fantasma-do-passado-volta-a-atormentar-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "Durante muitos anos, o Natal foi uma altura especialmente negativa para os adeptos do Sporting, que desesperavam perante mais uma época de insucesso, sobretudo, no campeonato. O longo jejum de títulos de campeão nacional vivido em entre 2002 e 2021 deixou vários fantasmas, entre eles um que atormenta a quadra natalícia. Pois bem, o pesadelo do passado está de regresso e, neste Natal, os adeptos leoninos já ouviram o treinador admitir publicamente, ainda antes do arranque de dezembro, que o Sporting estava arredado da luta pelo título.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b193310e07fe.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNDEzLCJjcm9wSGVpZ2h0IjoxMzU3LCJjcm9wWCI6NzYsImNyb3BZIjoyOH19",
+   "data": 1798185657,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "0cac510d322e78482dd023f4f0e5c3d6",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Natal estragado? Fantasma do passado volta a atormentar Sporting",
+   "resumo_original": "Durante muitos anos, o Natal foi uma altura especialmente negativa para os adeptos do Sporting, que desesperavam perante mais uma época de insucesso, sobretudo, no campeonato. O longo jejum de títulos de campeão nacional vivido em entre 2002 e 2021 deixou vários fantasmas, entre eles um que atormenta a quadra natalícia. Pois bem, o pesadelo do passado está de regresso e, neste Natal, os adeptos leoninos já ouviram o treinador admitir publicamente, ainda antes do arranque de dezembro, que o Sporting estava arredado da luta pelo título.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Sporting estourou o cofre. As últimas 'prendas no sapatinho' da I Liga",
+   "link": "https://www.noticiasaominuto.com/desporto/3104222/sporting-estourou-o-cofre-as-ultimas-prendas-no-sapatinho-da-i-liga#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "É dia de Natal, e, pese embora o futebol português viva uma (curta) pausa, não será de estranhar que, um pouco por todo o país, dirigentes e treinadores continuem a esboçar potenciais transferências para o mercado de inverno.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_69c64f6602384.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjc2OCwiY3JvcEhlaWdodCI6MTM2NiwiY3JvcFgiOjYyMywiY3JvcFkiOjcyfX0=",
+   "data": 1798185640,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "45e26e8393f5218ceb621df048a2b7a3",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Sporting estourou o cofre. As últimas 'prendas no sapatinho' da I Liga",
+   "resumo_original": "É dia de Natal, e, pese embora o futebol português viva uma (curta) pausa, não será de estranhar que, um pouco por todo o país, dirigentes e treinadores continuem a esboçar potenciais transferências para o mercado de inverno.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Todos bailam... menos um. Ala esquerda mexe com o mercado do FC Porto",
+   "link": "https://www.noticiasaominuto.com/desporto/3104213/todos-bailam-menos-um-ala-esquerda-mexe-com-o-mercado-do-fc-porto#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "A inauguração do mercado de transferências de inverno aproxima-se a passos largos, e, pese embora a prioridade do FC Porto passe por segurar as principais 'jóias' , como é o caso de Diogo Costa, Victor Froholdt ou Samu Aghehowa, não está descartada a hipótese de levar a cabo ajustes cirúrgicos em certas zonas do terreno.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2b9c3a4b98f.webp",
+   "data": 1798185627,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "edf7bb34d8d9e5c7f3f1470ccd81aece",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Todos bailam... menos um. Ala esquerda mexe com o mercado do FC Porto",
+   "resumo_original": "A inauguração do mercado de transferências de inverno aproxima-se a passos largos, e, pese embora a prioridade do FC Porto passe por segurar as principais 'jóias' , como é o caso de Diogo Costa, Victor Froholdt ou Samu Aghehowa, não está descartada a hipótese de levar a cabo ajustes cirúrgicos em certas zonas do terreno.",
+   "traduzido": false
+  },
+  {
+   "titulo": "As histórias que definiram o esporte em 2026",
+   "link": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
+   "data": 1798185600,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "acb11b40b0ce71a1de7ff8dab123a00e",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "The stories that defined sport in 2026",
+   "resumo_original": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
+   "traduzido": true
+  },
+  {
+   "titulo": "\"É só o começo\". Ex-colega prevê Benfica a ganhar milhões com Prestianni",
+   "link": "https://www.noticiasaominuto.com/desporto/3104944/e-so-o-comeco-ex-colega-preve-benfica-a-ganhar-milhoes-com-prestianni#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "Gianluca Prestianni tem sido um dos motores do Benfica na presente época desportiva e viu esse rendimento em campo ser recompensado com uma renovação de contrato que foi oficializada pelo clube da Luz nos últimos dias.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6af0fe7290c92.webp",
+   "data": 1798184794,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "8cf2ab0f45c8ef5772fa69b55726ebd3",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "\"É só o começo\". Ex-colega prevê Benfica a ganhar milhões com Prestianni",
+   "resumo_original": "Gianluca Prestianni tem sido um dos motores do Benfica na presente época desportiva e viu esse rendimento em campo ser recompensado com uma renovação de contrato que foi oficializada pelo clube da Luz nos últimos dias.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Que se passou aqui? João Félix roubou camisola a João Pinheiro e festejou",
+   "link": "https://www.noticiasaominuto.com/desporto/3104943/que-se-passou-aqui-joao-felix-roubou-camisola-a-joao-pinheiro-e-festejou#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O Al Nassr conquistou nos últimos dias a Supertaça da Arábia Saudita ao vencer o Al Ahli, de Francisco Trincão, por 3-1, com um golo de Cristiano Ronaldo, mas o que salta à vista é o festejo hilariante de João Félix, que assistiu nesse jogo.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2e192384435.webp",
+   "data": 1798183238,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "1dfd4ba74340ed1b2580e3cbe247445a",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Que se passou aqui? João Félix roubou camisola a João Pinheiro e festejou",
+   "resumo_original": "O Al Nassr conquistou nos últimos dias a Supertaça da Arábia Saudita ao vencer o Al Ahli, de Francisco Trincão, por 3-1, com um golo de Cristiano Ronaldo, mas o que salta à vista é o festejo hilariante de João Félix, que assistiu nesse jogo.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Rafa Silva guarda memória amarga em vésperas do Benfica-Sporting",
+   "link": "https://www.noticiasaominuto.com/desporto/3104369/rafa-silva-guarda-memoria-amarga-em-vesperas-do-benfica-sporting#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
+   "resumo": "O dérbi entre Benfica e Sporting aproxima-se a passos largos e Marco Silva continua a contas com várias dores de cabeça, com Rafa Silva a ser uma das dúvidas para o jogo da 16.ª jornada da I Liga agendado para terça-feira. No entanto, o contexto histórico também assume protagonismo nesta equação, uma vez que o internacional português é o único resistente da última derrota caseira das águias frente ao grande rival de Lisboa.",
+   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2bd06bdb623.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNDc4LCJjcm9wSGVpZ2h0IjoxMzk0LCJjcm9wWCI6NDIsImNyb3BZIjoyNX19",
+   "data": 1798182385,
+   "autor": "",
+   "categoria": "Desporto",
+   "id": "5c689bbe09cf49783f8e8895859b3071",
+   "fonte_id": "minuto",
+   "fonte_nome": "Notícias ao Minuto",
+   "idioma": "pt",
+   "gb": false,
+   "titulo_original": "Rafa Silva guarda memória amarga em vésperas do Benfica-Sporting",
+   "resumo_original": "O dérbi entre Benfica e Sporting aproxima-se a passos largos e Marco Silva continua a contas com várias dores de cabeça, com Rafa Silva a ser uma das dúvidas para o jogo da 16.ª jornada da I Liga agendado para terça-feira. No entanto, o contexto histórico também assume protagonismo nesta equação, uma vez que o internacional português é o único resistente da última derrota caseira das águias frente ao grande rival de Lisboa.",
+   "traduzido": false
+  },
+  {
+   "titulo": "Steyn acredita que a África do Sul vencerá a Inglaterra por 2 x 1, apesar da goleada em Joanesburgo",
+   "link": "https://www.skysports.com/cricket/news/12040/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-dale-steyn-south-africa-test-cricket_7440963.jpg?20261224111417",
+   "data": 1798182000,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "f78c3be5eb6d044aae51814039e06905",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing",
+   "resumo_original": "South Africa fast-bowling great Dale Steyn has backed his country to come from behind and beat England 2-1 in the three-Test series.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Van Veen, \"muito perigoso\", está \"confiante\" de que vai impedir Littler de vencer pela terceira vez consecutiva",
+   "link": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-gian-van-veen-darts_7440687.jpg?20261223181701",
+   "data": 1798182000,
+   "autor": "",
+   "categoria": "News Story",
+   "id": "4ba593929585aa3b70b21e8e2eefa2bc",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
+   "resumo_original": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.",
+   "traduzido": true
+  },
+  {
+   "titulo": "As melhores tentativas da temporada 2026 da Super League!",
+   "link": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
+   "resumo": "",
+   "imagem": "https://e0.365dm.com/26/11/1920x1080/skysports-rugbyleague-superleague_7396882.jpg?20261104131310",
+   "data": 1798178400,
+   "autor": "",
+   "categoria": "Video",
+   "id": "8358262900eab6f9034a8abe3e99aec9",
+   "fonte_id": "skysports",
+   "fonte_nome": "Sky Sports",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Best tries from the 2026 Super League season!",
+   "resumo_original": "Check out the top tries from the 2026 Super League season.",
+   "traduzido": true
+  },
+  {
+   "titulo": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
+   "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
+   "resumo": "",
+   "imagem": "https://cdn.mos.cms.futurecdn.net/u6FAsbwetbdqr3oznBESvf-1920-80.png",
+   "data": 1798178400,
+   "autor": "Chris Nee",
+   "categoria": "Quiz",
+   "id": "70456405bbeb9e8e6c9654a03504c2a2",
+   "fonte_id": "fourfourtwo",
+   "fonte_nome": "FourFourTwo",
+   "idioma": "en",
+   "gb": false,
+   "titulo_original": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
+   "resumo_original": "Tackle these 10 football trivia questions about strikers, champions, music and more!",
+   "traduzido": false
   },
   {
    "titulo": "Quem serão os vencedores e os perdedores do futebol em 2027? Previsões da BBC Sport",
@@ -963,7 +1150,7 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Fernando Roig brinda por un 2027 de éxitos: \"Que sea igual o mejor\"",
+   "titulo": "Fernando Roig brinda a um 2027 de sucesso: \"Que seja igual ou melhor\"",
    "link": "https://www.marca.com/futbol/villarreal/2026/12/24/fernando-roig-brinda-2027-exitos-sea-igual-mejor.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d1796a081e.jpeg",
@@ -977,7 +1164,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Fernando Roig brinda por un 2027 de éxitos: \"Que sea igual o mejor\"",
    "resumo_original": "El técnico da por conseguida la permanencia virtual y busca retos mayores",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Tribe é dúvida para o Test Match do Boxing Day da Inglaterra contra a África do Sul",
@@ -1065,7 +1252,7 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "El Betis aplaza a febrero la posible marcha de Manu Fajardo al Liverpool",
+   "titulo": "O Betis adia para fevereiro a possível transferência de Manu Fajardo para o Liverpool",
    "link": "https://www.marca.com/futbol/betis/2026/12/24/betis-aplaza-febrero-posible-marcha-manu-fajardo-liverpoo.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/07/24/6a6355859ae33.jpeg",
@@ -1079,7 +1266,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "El Betis aplaza a febrero la posible marcha de Manu Fajardo al Liverpool",
    "resumo_original": "El director deportivo informó al club hace varias semanas del interés del conjunto inglés",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Últimas notícias da EFL: Tomasson nomeado técnico do Norwich City até o final da temporada",
@@ -1116,7 +1303,7 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Lewandowski, ¿la solución del Manchester United?",
+   "titulo": "Lewandowski, a solução do Manchester United?",
    "link": "https://www.marca.com/futbol/premier-league/2026/12/24/lewandowski-solucion-manchester-united.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2cd7bb43723.jpeg",
@@ -1130,7 +1317,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Lewandowski, ¿la solución del Manchester United?",
    "resumo_original": "Paul Scholes, una leyenda en Old Trafford, cree que sería el refuerzo ideal para sacar del pozo al actual colista de la Premier",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Quiz: Você consegue adivinhar o nosso time titular de jogadores festivos da EFL?",
@@ -1269,7 +1456,7 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "El Atlético brinda por la Navidad y desea un feliz 2027 a la familia rojiblanca",
+   "titulo": "O Atlético brinda ao Natal e deseja um feliz 2027 à família rojiblanca",
    "link": "https://www.marca.com/futbol/atletico/2026/12/24/atletico-brinda-navidad-desea-feliz-2027-familia-rojiblanca.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2d07ca90afd.jpeg",
@@ -1283,7 +1470,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "El Atlético brinda por la Navidad y desea un feliz 2027 a la familia rojiblanca",
    "resumo_original": "El Betis resistió ante el líder, se pone quinto provisional de LaLiga y sueña con la Champions",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Nuno Mendes homenageado: futebolista eternizado em mural no Bairro da Boavista e distinguido com Chave de Honra",
@@ -1405,7 +1592,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo",
+   "titulo": "Mercado de transferências de inverno, ao vivo | Contratações, dispensas e notícias de última hora hoje ao vivo",
    "link": "https://www.marca.com/futbol/mercado-fichajes/2026/12/24/6b2cfaa706320bee02413514.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/17981099875756.jpeg",
@@ -1419,7 +1606,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo",
    "resumo_original": "Sigue en directo todas las novedades del mercado",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "\"This shirt is like a favourite film – each time you watch it or take a look you notice something you hadn’t seen before\" Luton Town Home 1979-80 – The Shirt's A Bit Special #6",
@@ -1456,7 +1643,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Lamine no descansa en Navidad: \"Me vais a tocar los...\"",
+   "titulo": "Lamine não descansa no Natal: \"Vocês vão me encher o...\"",
    "link": "https://www.marca.com/futbol/barcelona/2026/12/24/lamine-descansa-navidad-me-vais-tocar-video.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/i2roY1hBFOJgQitbU.jpeg",
@@ -1470,7 +1657,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Lamine no descansa en Navidad: \"Me vais a tocar los...\"",
    "resumo_original": "",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "Estrelas da Premier League nomeiam seus colegas de equipe como \"os primeiros\"!",
@@ -1524,7 +1711,7 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica",
+   "titulo": "Seis pessoas morrem atingidas por um raio durante uma partida de futebol na África do Sul",
    "link": "https://www.marca.com/futbol/2026/12/24/seis-personas-mueren-fulminadas-rayo-durante-partido-futbol-sudafrica.html",
    "resumo": "",
    "imagem": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/24/6b2ceca30dbfa.jpeg",
@@ -1538,7 +1725,7 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica",
    "resumo_original": "Otras dieciséis resultaron heridas durante un partido de fútbol disputados en la provincia de Limpopo, en el norte del país",
-   "traduzido": false
+   "traduzido": true
   },
   {
    "titulo": "\"O lugar certo para mim\" – o ponta Gassama estende sua permanência no Rangers",
@@ -2646,23 +2833,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Van Gerwen vence Barry enquanto QUATRO cabeças de chave têm saídas surpreendentes do Ally Pally",
-   "link": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace",
-   "resumo": "",
-   "imagem": "https://e0.365dm.com/26/12/1920x1080/skysports-michael-van-gerwen_7440782.jpg?20261223224350",
-   "data": 1798063440,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "1f4061ec98518b2d171f08d2ed68880b",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
-   "resumo_original": "Michael van Gerwen claimed a battling 3-1 victory over Keane Barry to reach the third round of the World Darts Championship, as more seeds suffered shock early exits.",
-   "traduzido": true
-  },
-  {
    "titulo": "Sérgio Krithinas: «Seria um tiro nos pés para o Sporting perder Luis Suárez»",
    "link": "https://www.record.pt/multimedia/record-na-hora/detalhe/sergio-krithinas-seria-um-tiro-nos-pes-para-o-sporting-perder-luis-suarez",
    "resumo": "Diretor executivo de Record analisa oferta do Everton rejeitada pelos leões",
@@ -2678,23 +2848,6 @@ window.FOOTGW = {
    "titulo_original": "Sérgio Krithinas: «Seria um tiro nos pés para o Sporting perder Luis Suárez»",
    "resumo_original": "Diretor executivo de Record analisa oferta do Everton rejeitada pelos leões",
    "traduzido": false
-  },
-  {
-   "titulo": "Woods poderia jogar um calendário estendido do PGA Tour depois de obter a isenção",
-   "link": "https://www.skysports.com/golf/news/12040/13627158/tiger-woods-could-play-extended-pga-tour-schedule-in-2027-after-taking-up-career-money-exemption",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods-hero_7440757.jpg?20261223215032",
-   "data": 1798062600,
-   "autor": "",
-   "categoria": "News Story",
-   "id": "8dd1b57e31948ed683c7e1920da6743d",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Woods could play extended PGA Tour schedule after taking up exemption",
-   "resumo_original": "Tiger Woods is to use his top-25 career money exemption to play on the PGA Tour next year as he considers an extended schedule following a long break from the game.",
-   "traduzido": true
   },
   {
    "titulo": "Abanão sempre reservado para a 2.ª parte: Sporting nunca foi a vencer para o intervalo na Liga",
@@ -2765,23 +2918,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "\"Isso é mágico!\" – Barry consegue quatro finalizações de mais de 100 pontos contra MvG!",
-   "link": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg",
-   "resumo": "",
-   "imagem": "https://e2.365dm.com/26/12/1920x1080/skysports-keane-v2_7440767.jpg?20261223220311",
-   "data": 1798061820,
-   "autor": "",
-   "categoria": "Video",
-   "id": "0227863cc36c64341dc4fce9ca46e170",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "'That's magic!' - Barry takes out four ton-plus finishes against MvG!",
-   "resumo_original": "Keane Barry pinned four ton-plus finishes in his second-round match against Michael van Gerwen.",
-   "traduzido": true
-  },
-  {
    "titulo": "Sporting atropelado em casa na despedida da FIBA Europe Cup",
    "link": "https://www.record.pt/modalidades/basquetebol/detalhe/sporting-atropelado-em-casa-na-despedida-da-fiba-europe-cup",
    "resumo": "Leões perderam por 40 pontos (64-104) na receção aos turcos do Esenler Erokspor",
@@ -2830,23 +2966,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "West Brom 'great escape' hero Hoult dies aged 54",
    "resumo_original": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-   "traduzido": true
-  },
-  {
-   "titulo": "Crabtree comemora a vitória surpreendente no Ally Pally | \"Quero ser como Wade!\"",
-   "link": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
-   "resumo": "",
-   "imagem": "https://e1.365dm.com/26/12/1920x1080/skysports-cam-crabtree-world-championship_7436851.jpg?20261218193814",
-   "data": 1798060080,
-   "autor": "",
-   "categoria": "Liveblog",
-   "id": "591a63b3c907144ba862e87565b58662",
-   "fonte_id": "skysports",
-   "fonte_nome": "Sky Sports",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "Crabtree celebrates Ally Pally upset | 'I want to be like Wade!'",
-   "resumo_original": "",
    "traduzido": true
   },
   {
@@ -5247,23 +5366,6 @@ window.FOOTGW = {
    "traduzido": false
   },
   {
-   "titulo": "“Why did we believe we could beat them? Were we stupid?\" - Trevor Sinclair on Brazil's brilliant 2002 squad",
-   "link": "https://www.fourfourtwo.com/person/why-did-we-believe-we-could-beat-them-anyway-were-we-stupid-trevor-sinclair-explains-why-england-could-not-live-with-brazils-2002-world-cup-stars",
-   "resumo": "",
-   "imagem": "https://cdn.mos.cms.futurecdn.net/2oAoSzDgkPcMBWtemWnhs3-1920-80.jpg",
-   "data": 1797930000,
-   "autor": "Steven Chicken",
-   "categoria": "Person",
-   "id": "ae35bd9e5f8ffc4e126097985d99a1c3",
-   "fonte_id": "fourfourtwo",
-   "fonte_nome": "FourFourTwo",
-   "idioma": "en",
-   "gb": false,
-   "titulo_original": "“Why did we believe we could beat them? Were we stupid?\" - Trevor Sinclair on Brazil's brilliant 2002 squad",
-   "resumo_original": "The former England winger has little regret about the quarter-final defeat – and admits Cafu has always had his number",
-   "traduzido": false
-  },
-  {
    "titulo": "Novo troféu à vista? O registo de CR7 na véspera da Supertaça saudita",
    "link": "https://www.noticiasaominuto.com/desporto/3103558/cristiano-ronaldo-soma-25-golos-e-25-trofeus-em-38-finais#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
    "resumo": "Pelo clube árabe, o avançado de 41 anos só conseguiu ganhar uma final, a da Taça da União das Associações do Futebol Árabe (UAFA), sobre a qual se levantaram duvidas sobre se seria uma prova oficial, tendo perdido depois quatro consecutivas.",
@@ -7304,23 +7406,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "FC Porto arrasa Conselho de Arbitragem e lembra Benfica e Marco Silva",
-   "link": "https://www.noticiasaominuto.com/desporto/3102836/fc-porto-arrasa-conselho-de-arbitragem-e-lembra-benfica-e-marco-silva#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O FC Porto reagiu este domingo à intenção do Conselho de Arbitragem (CA) da Federação Portuguesa de Futebol (FPF) de apresentar queixa contra Francesco Farioli, a propósito das recentes declarações do treinador italiano que falou em \"coisas estranhas\".",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b1f2225f1165.webp",
-   "data": 1797806896,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "9a846e39b2cd4c4c907c832bc8fc078d",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "FC Porto arrasa Conselho de Arbitragem e lembra Benfica e Marco Silva",
-   "resumo_original": "O FC Porto reagiu este domingo à intenção do Conselho de Arbitragem (CA) da Federação Portuguesa de Futebol (FPF) de apresentar queixa contra Francesco Farioli, a propósito das recentes declarações do treinador italiano que falou em \"coisas estranhas\".",
-   "traduzido": false
-  },
-  {
    "titulo": "Real Madrid, de José Mourinho, vence Deportivo com ‘bis’ e assistência de Kylian Mbappé",
    "link": "https://www.rtp.pt/noticias/futebol-internacional/real-madrid-de-jose-mourinho-vence-deportivo-com-bis-e-assistencia-de-kylian-mbappe_d1786993",
    "resumo": "Dois golos e uma assistência do aniversariante Kylian Mbappé permitiram hoje ao Real Madrid, treinado pelo português José Mourinho, vencer na visita ao Deportivo da Corunha (3-0), na 17.ª jornada da Liga espanhola de futebol.",
@@ -7335,23 +7420,6 @@ window.FOOTGW = {
    "gb": false,
    "titulo_original": "Real Madrid, de José Mourinho, vence Deportivo com ‘bis’ e assistência de Kylian Mbappé",
    "resumo_original": "Dois golos e uma assistência do aniversariante Kylian Mbappé permitiram hoje ao Real Madrid, treinado pelo português José Mourinho, vencer na visita ao Deportivo da Corunha (3-0), na 17.ª jornada da Liga espanhola de futebol.",
-   "traduzido": false
-  },
-  {
-   "titulo": "Borevkovic faz borrada nos descontos e Vitória empata com o Santa Clara",
-   "link": "https://www.noticiasaominuto.com/desporto/3102827/borevkovic-faz-borrada-nos-descontos-e-vitoria-empata-com-o-santa-clara#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Vitória SC voltou a perder pontos na I Liga e, na noite deste domingo, empatou a uma bola na visita ao terreno do Santa Clara, num jogo que foi válido para a décima sexta jornada do campeonato português. Os minhotos estiveram a vencer, mas uma grande penalidade nos descontos acabou por ditar a igualdade final.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b284f79a8dc8.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjM5Nn19",
-   "data": 1797805557,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "159ea1cdb2c6345287c913580f9a1e3e",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Borevkovic faz borrada nos descontos e Vitória empata com o Santa Clara",
-   "resumo_original": "O Vitória SC voltou a perder pontos na I Liga e, na noite deste domingo, empatou a uma bola na visita ao terreno do Santa Clara, num jogo que foi válido para a décima sexta jornada do campeonato português. Os minhotos estiveram a vencer, mas uma grande penalidade nos descontos acabou por ditar a igualdade final.",
    "traduzido": false
   },
   {
@@ -7389,23 +7457,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Atalanta e Napoli empatam-se e continuam a meio da tabela em Itália",
-   "link": "https://www.noticiasaominuto.com/desporto/3102823/atalanta-e-napoli-empatam-se-e-continuam-a-meio-da-tabela-em-italia#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "A Atalanta recuperou hoje de duas desvantagens para empatar 2-2 em casa com o Napoli, beneficiando o Bologna que ficou mais confortável no oitavo lugar, à 16.ª jornada da Liga italiana de futebol.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b284ebde522a.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjI4fX0=",
-   "data": 1797804029,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "0d30109e98e06e14af8ca983ca820d36",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Atalanta e Napoli empatam-se e continuam a meio da tabela em Itália",
-   "resumo_original": "A Atalanta recuperou hoje de duas desvantagens para empatar 2-2 em casa com o Napoli, beneficiando o Bologna que ficou mais confortável no oitavo lugar, à 16.ª jornada da Liga italiana de futebol.",
-   "traduzido": false
-  },
-  {
    "titulo": "Bundesliga",
    "link": "https://www.bbc.co.uk/iplayer/episode/l0059717?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -7423,23 +7474,6 @@ window.FOOTGW = {
    "traduzido": true
   },
   {
-   "titulo": "Bis de Mbappé deixa Mourinho a sorrir e aproxima Real Madrid do Barcelona",
-   "link": "https://www.noticiasaominuto.com/desporto/3102817/bis-de-mbappe-deixa-mourinho-a-sorrir-e-aproxima-real-madrid-do-barcelona#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Real Madrid voltou a sorrir fora de portas ao vencer, na noite deste domingo, na viagem até ao terreno do Deportivo da Corunha, por três bolas a zero, num jogo que foi válido para a jornada 17 do escalão máximo do futebol espanhol.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2848f3e1a2a.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjB9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjk2MCwiY3JvcEhlaWdodCI6MTcwNywiY3JvcFgiOjY1MSwiY3JvcFkiOjB9fQ==",
-   "data": 1797803521,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "0b7b7c8a3e574a0bdaff9f716759c1cb",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Bis de Mbappé deixa Mourinho a sorrir e aproxima Real Madrid do Barcelona",
-   "resumo_original": "O Real Madrid voltou a sorrir fora de portas ao vencer, na noite deste domingo, na viagem até ao terreno do Deportivo da Corunha, por três bolas a zero, num jogo que foi válido para a jornada 17 do escalão máximo do futebol espanhol.",
-   "traduzido": false
-  },
-  {
    "titulo": "O Arsenal tem o ponta Nusa na mira enquanto Arteta busca reforçar o ataque",
    "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
    "resumo": "",
@@ -7455,23 +7489,6 @@ window.FOOTGW = {
    "titulo_original": "Arsenal eye winger Nusa as Arteta bids to boost attack",
    "resumo_original": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
    "traduzido": true
-  },
-  {
-   "titulo": "Oficial: Gary O'Neil demitido do comando técnico do Ipswich",
-   "link": "https://www.noticiasaominuto.com/desporto/3102814/gary-oneil-demitido-do-comando-tecnico-do-ipswich-apos-4-0-no-brighton#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O treinador Gary O'Neil foi demitido do comando técnico do Ipswich, anunciou hoje o 19.º e penúltimo classificado da Liga inglesa de futebol, horas depois da derrota na visita ao Brighton (4-0), na 16.ª jornada.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b2843f307154.webp",
-   "data": 1797800928,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "86eef95d36830b0809671f1d0940d565",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Oficial: Gary O'Neil demitido do comando técnico do Ipswich",
-   "resumo_original": "O treinador Gary O'Neil foi demitido do comando técnico do Ipswich, anunciou hoje o 19.º e penúltimo classificado da Liga inglesa de futebol, horas depois da derrota na visita ao Brighton (4-0), na 16.ª jornada.",
-   "traduzido": false
   },
   {
    "titulo": "Gary O’Neil demitido do comando técnico do Ipswich",
@@ -7574,23 +7591,6 @@ window.FOOTGW = {
    "titulo_original": "Forest withstand nervy finish to earn win over Everton",
    "resumo_original": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
    "traduzido": true
-  },
-  {
-   "titulo": "Atlético de Madrid vence Celta de Vigo e regressa aos triunfos na La Liga",
-   "link": "https://www.noticiasaominuto.com/desporto/3102799/atletico-de-madrid-vence-celta-de-vigo-e-regressa-aos-triunfos-na-liga-espanhola#utm_source=rss-desporto&utm_medium=rss&utm_campaign=rssfeed",
-   "resumo": "O Atlético de Madrid regressou hoje às vitórias na Liga espanhola de futebol, ao derrotar fora o Celta de Vigo (2-0), na 17.ª jornada, quebrando uma série de três jogos sem vencer na prova.",
-   "imagem": "https://media-manager.noticiasaominuto.com/640/naom_6b28381a27a52.webp",
-   "data": 1797797969,
-   "autor": "",
-   "categoria": "Desporto",
-   "id": "afe064cd6ad8c55138107de12a2546f9",
-   "fonte_id": "minuto",
-   "fonte_nome": "Notícias ao Minuto",
-   "idioma": "pt",
-   "gb": false,
-   "titulo_original": "Atlético de Madrid vence Celta de Vigo e regressa aos triunfos na La Liga",
-   "resumo_original": "O Atlético de Madrid regressou hoje às vitórias na Liga espanhola de futebol, ao derrotar fora o Celta de Vigo (2-0), na 17.ª jornada, quebrando uma série de três jogos sem vencer na prova.",
-   "traduzido": false
   },
   {
    "titulo": "O Birmingham venceu o West Ham e encerrou uma sequência de cinco derrotas",
